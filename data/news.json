@@ -1,6 +1,20 @@
 {
 "items": [
 {
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oZ01MdlpKQWM4Rkl2UURGQVFrS0hOWjBnQkR1NVcySEF5THVkX2JZci1ibHN1V3Q1NlUxcVhlVjRLOTJmX0ZHeXBRNno5VE9iQ2h5TmttNURDVmtZNHA1Rm5KQ3hmZEhHZjJXN1hBNW0zWXlFVVE?oc=5",
+"title": "ヨルダン川西岸で教会や修道院3カ所に放火 ユダヤ人入植者が襲撃、キリスト教徒地区でも",
+"nationality": "",
+"publisher": "産経ニュース",
+"pref": "",
+"topic": "放火",
+"detected_at": "2026-12-01T13:58:18+00:00",
+"collected_at": "2026-12-01T14:20:01+00:00",
+"source_url": "https://www.sankei.com/article/20261201-RWDLJRG4OBNKFFE6GMAPAIXTE4/",
+"image": "https://www.sankei.com/resizer/v2/WTIMMMDWC5KIDPWX67CCCAQCUQ.jpg?auth=591aa269ad7783812d4b5e901e2500c69a568dc466057d4a3f9f63bda451b422&quality=50&smart=true&width=1200&height=675",
+"description": "イスラエルメディアは1日、同国が占領するヨルダン川西岸の教会と修道院計3カ所でユダヤ人入植者による放火や襲撃があったと報じた。西岸では入植者によるパレスチナ住民への暴力や建物の破壊が激化している。住民の多くはイスラム教徒だが、キリスト教徒…",
+"thumb_checked": "2026-12-01T14:25:38+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aRW1SLVNxeTZQbTFNWDdrVVREY0dPY1FjeWVnX0lGUFo3VjNjU3Y3V2dFamFzMU15MjBOSmw4eGc0ZGhINTg4V2EzbFhYZmEzRkZ2WTVPdFhiYmlxX3l5S05va1dyVFFMNTdodXdlRDNkWlJZOTJiVTZoaFJwWTA?oc=5",
 "title": "「住んでいる土地バカにされ、仕事の不満相まって殺害し理不尽極まりない」…愛知・一宮の女子高生殺人事件で２３年求刑",
 "nationality": "",
@@ -64,6 +78,20 @@
 "source_url": "https://kahoku.news/articles/JY76Q2O3F1KHN.html",
 "image": "https://kahoku.news/images/2026/12/01/JY76Q2O3F1KHN/001_size7.jpg?timestamp=20261201223250",
 "thumb_checked": "2026-12-01T13:32:51+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fSGxJVXN6MlFTZTNXWXlUSHJKcGVpVTg1azVCclRDWHB2NnFlTmxpZThxZXVUUldtWVhPcjBnVGtwQXBhZE05RHEwa1VvTkNJQ1RtQ1owMGR3RHJxTTBNTV83bF8xdW45VTdabUwzOU9vUQ?oc=5",
+"title": "営業禁止エリアでマッサージ店装い性的サービスか 中国籍の女ら逮捕 警視庁",
+"nationality": "中国籍",
+"publisher": "テレ朝NEWS",
+"pref": "東京都",
+"topic": "性犯罪",
+"detected_at": "2026-12-01T13:05:21+00:00",
+"collected_at": "2026-12-01T14:18:47+00:00",
+"source_url": "https://news.tv-asahi.co.jp/news_society/articles/000552009.html",
+"image": "https://news.tv-asahi.co.jp/articles_img/000552009_1200.jpg",
+"description": "東京・杉並区で風俗営業が禁止されている地域で個室マッサージ店を装い、性的なサービスをしていたとして中国籍の女2人が逮捕されました。 中国籍の林小娟容疑者（51）ら2人は先月、杉並区で個室マッサージ店",
+"thumb_checked": "2026-12-01T14:25:43+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90d0dIZTVYMm5iY0tzYjdfYlIycHNMS0JRRXkxbVB6MEpWNHdpTEF6QWl2ajRKTVl3TWZaRVBpMUZ3Z2FzNjA3dFkyeUdOWUM0?oc=5",
@@ -257,6 +285,20 @@
 "collected_at": "2026-12-01T13:14:42+00:00",
 "source_url": "https://www.jiji.com/jc/article?k",
 "thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FbHVZQS1GRWIxNW5aUDM0ZTVZZGF3dW91OERLQmF5V0NQaHZ3RktwdWcxUktURXhvNFQtRkdoVzRwOFVlNUNSaXhENHVUMGRwYk04U0RTQnZzNFlpeUE?oc=5",
+"title": "住居侵入容疑でベトナム国籍の男逮捕 鯖江署など",
+"nationality": "ベトナム籍",
+"publisher": "福井新聞社",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-01T12:24:00+00:00",
+"collected_at": "2026-12-01T14:18:47+00:00",
+"source_url": "https://www.fukuishimbun.co.jp/articles/-/2761170",
+"image": "https://fki.ismcdn.jp/mwimgs/c/3/-/img_c3502e4ad3492096d1b28a5370c4c4bd227377.jpg",
+"description": "鯖江署と県警機動警察隊は１２月１日、住居侵入の疑いでベトナム国籍の住居不定、職業不詳の男（２３）を現行犯逮捕した。",
+"thumb_checked": "2026-12-01T14:25:48+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zem81SU4teHdhcnBpVXlHV3pXMHRiNEktUW9fa3d4dHlma0VSOFRKdUZ6TFJQVlZIdU05UTE5UmJaZERQWE5vLVhGQmFaQ1U3R2tDU3RlNWc5alEyeHRnWE9YNVoyR0U?oc=5",
@@ -773,6 +815,20 @@
 "thumb_checked": "2026-12-01T14:06:01+00:00"
 },
 {
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MNEdXM2NuMFhKVVpHQnExQjFmbDEzb19sZWkzZm0tNGxiMTRtZlpuWXVhbUVFYW1jc1dLdmNNMmRUSHA0cVBVVmp1Ni1abXkzNnBKRFpONUhSbjhlU1dNUkxFTjduWFdkaHFhVHJZVlNPMEZRd1FJMUJCVlVwYTA?oc=5",
+"title": "「落書きを見に来た」神奈川・藤沢の小学校に乗用車で侵入 容疑で男逮捕、卒業生か（カナロコ by 神奈川新聞）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "神奈川県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-01T11:31:02+00:00",
+"collected_at": "2026-12-01T14:18:47+00:00",
+"source_url": "https://news.yahoo.co.jp/articles/80577253a6a328d9a7e90832cfa48a55ee2bf7e6",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-01325201-kana-000-1-view.jpg?exp=10800",
+"description": "神奈川県警藤沢署は１日、建造物侵入の疑いで、藤沢市鵠沼松が岡２丁目、無職の男（５３）を逮捕した。 逮捕容疑は、同日午前８時２５分から３０分ごろまでの間、正当な理由なく乗用車で同市鵠沼桜が岡の市立鵠洋",
+"thumb_checked": "2026-12-01T14:25:52+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZGxRXzJHR1dUMXQ2aENpbm1ucmJEQ1A4NmkwWFVJVlVtNEQ5cFRxWHhxZmNXRXNOemllREY4RE9xcVlDVW5UMkViXzVHNDJRMWhyMUFuWjAyTWl1SThfS3V2M0J0REk1Y1E2bElxcm5hYXZvNDlGVGdsVTZUbHc?oc=5",
 "title": "「現場は訪れた」も否認…義母殺害容疑で逮捕の男（３８）を殺人罪で起訴（TKUテレビ熊本）",
 "nationality": "",
@@ -1229,7 +1285,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T10:31:00+00:00",
 "collected_at": "2026-12-01T13:57:43+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://topics.smt.docomo.ne.jp/article/kfb/region/kfb-17096621",
+"image": "https://img.topics.smt.news.goo.ne.jp/picture/kfb/m_kfb-17096621.jpg",
+"description": "母親の遺体を放置して年金などをだまし取った女 拘禁刑3年の実刑判決（ふくしまNEWS）自宅に母親の遺体を放置して年金などをだまし取った罪に問われている女に拘禁刑3年の実刑判決が言い渡されました。 いわき市の無…",
+"thumb_checked": "2026-12-01T14:25:57+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZSk5QYTRrVDJHVjkza1lMOWhsVlc5ZHRDdmtzdTNXNkZfbUYzVkdoakdQZWJ5MFZVdm1KaTFwaGM3SEM1STFodWl4a3lmWm5YSUg0NWdtNHVsc0ZJVjhaQzZCWGdRckkwM3M2NF9IaXRweUJRY0lBXzZ5TmtQNXM?oc=5",
@@ -1254,6 +1314,18 @@
 "thumb_fail": 3
 },
 {
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RcDc5NnEwT0NJTjZUOHhCRzgxNlFKSFZubGNtMDYxY21wTmIzSHVYeGdYMlQtNGlhaUJWaGwzeTN6ZnlsWlN1MW5QTkhWYVFLcndPR0VXd2xDQmZRS3pmTjZUMk5MRUU2aGlRQm1B?oc=5",
+"title": "岐阜市のアパート放火疑いでトルコ国籍の男を再逮捕 11月に大麻の使用疑いで逮捕",
+"nationality": "トルコ籍",
+"publisher": "Excite エキサイト",
+"pref": "岐阜県",
+"topic": "放火",
+"detected_at": "2026-12-01T10:30:00+00:00",
+"collected_at": "2026-12-01T14:20:01+00:00",
+"source_url": "http://www.excite.co.jp/news/article/ctv_1500444421335810948/",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hZ1o5ZUkwN0E4RDRVUEZGNFVwdnlLdlcxalRNcWRieVJqaTRlUUllNEZfTTU2a2VBejNMb2lhU3NhWkM2eGVCaTBkR0drclE2cDBXZFVlLXh5b0pSMXNDU29zWlZ5RlRpSldSaUhTWTdJemx4M2h3elFuY1NjMmc?oc=5",
 "title": "岐阜市のアパート放火疑いでトルコ国籍の男を再逮捕 11月に大麻の使用疑いで逮捕（中京テレビＮＥＷＳ）",
 "nationality": "トルコ籍",
@@ -1273,7 +1345,11 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T10:28:16+00:00",
 "collected_at": "2026-12-01T13:26:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://news.web.nhk/newsweb/na/nd-20261201de84504",
+"image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84504/20261201de84504_E0000230666_1_l.jpg",
+"description": "【NHK】ことし3月、熊本市の住宅で義理の母を殺害したとして、38歳の男の被告が殺人の罪で起訴されました。 起訴されたのは、西原村の清掃業、丹波慶和被告（38）です。 起訴状などによりますと、ことし3月、",
+"thumb_checked": "2026-12-01T14:26:05+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXJ0d0dqZ0J4RnVUc08yWU5kbW5HN0dvN3JjMmtsakJZUlZVYXNlV2JYYU1EWEtuTWgxUXZZSFpacGpPTUhvUU4tSkhhcXRuUUVqaE5RbTBNd09aYS1mV19YUUI2VS1nMFdkLWQ1MUNCSnpVNVYzMkpoLWF4NlVuZl9SUFBIY0E?oc=5",
@@ -1295,7 +1371,11 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T10:28:00+00:00",
 "collected_at": "2026-12-01T13:28:49+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://news.infoseek.co.jp/amp/article/knb_2026120104546781/",
+"image": "https://media.image.infoseek.co.jp/isnews/photos/knb/knb_2026120104546781_0-enlarge.jpg",
+"description": "マレーシアを拠点とする特殊詐欺グループで、電話をかけて相手をだます「かけ子」をしていた疑いで、きょう20代の男が逮",
+"thumb_checked": "2026-12-01T14:26:08+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zX0dJaVU2ZWUwODFhb0p0Vmk1YmN6VS1DWG1McHBRUEJmZElXM2RLYUFiNnRSLUEtYjRsRmlqc1hqaUE4MnZUMnBGWE1IQQ?oc=5",
@@ -1353,7 +1433,11 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T10:25:00+00:00",
 "collected_at": "2026-12-01T13:59:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://news.ntv.co.jp/n/fbs/category/society/fs73ef4c0e07d24d1ab04549bcb0457573",
+"image": "https://image.gallery.play.jp/fbs-news/articles/e7d1a6f0ef394ab0a5a00e7a32564c66/55de86f9-445d-4106-bfe7-39233e9c62fa.jpg?w=1200",
+"description": "カンボジアを拠点とする詐欺グループのメンバー3人が、男女2人からおよそ9000万円をだまし取ったとして、再逮捕されました。",
+"thumb_checked": "2026-12-01T14:26:13+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM1loSV9qT2hmSEQ1OGhWeDEtOVh5d0tad3p6QmdXSjBReWlrWndEVFJkaEdRMExOVFVOejdDOEUwc25kRlNURDZUNWZKZUVaeUVWTndBYjNMUVpHSGZYcUJ5U1RmX3NVem1Bbkl6OWhPczVOc19uenV1S29zY1U2ZDRtYTZNN0U?oc=5",
@@ -1444,6 +1528,20 @@
 "thumb_fail": 3
 },
 {
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KajZuSW92Y0lkUmZkQU9XT3M5dWREM0VwVE9aazk0QTZERkZTcTVQLVJubWMtMVZIeWFia3pqRTNlSjdRNmk1bmdWcEM2WDZ5eUpPbzMyMmtGQkJJZmdhRERUTnNmMTJERENvbGs1QjdxUQ?oc=5",
+"title": "【速報】千葉市緑区の住宅で20代女性死亡 殺害容疑で36歳の男を逮捕 千葉県警",
+"nationality": "",
+"publisher": "テレ朝NEWS",
+"pref": "千葉県",
+"topic": "殺人・重大暴力",
+"detected_at": "2026-12-01T10:13:47+00:00",
+"collected_at": "2026-12-01T14:18:47+00:00",
+"source_url": "https://news.tv-asahi.co.jp/news_society/articles/000551968.html",
+"image": "https://news.tv-asahi.co.jp/articles_img/000551968_1200.jpg",
+"description": "千葉市緑区のアパートで22歳の女性を殺害したとして、千葉県市原市に住む富田雄輝容疑者（36）が逮捕されました。",
+"thumb_checked": "2026-12-01T14:26:17+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jSDJhY2lhMnlSRDBZYU1sQ0pCWTJha2FQel8wcnk3V2syeS03SmVmcVVxbk56MjEwc0NGQ3pPblRJRkNLX2pkODBjazhyTGt3VUhYeV9qZw?oc=5",
 "title": "名古屋･今池の風俗店事務所に押し入る…店員を工具で殴り現金41万円を奪ったか 21歳会社員の男ら3人を逮捕“トクリュウ”による犯行か 千種区",
 "nationality": "",
@@ -1452,7 +1550,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T10:13:00+00:00",
 "collected_at": "2026-12-01T13:57:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://newsdig.tbs.co.jp/articles/-/3126004",
+"image": "https://newsdig.ismcdn.jp/mwimgs/f/7/1200w/img_f744d2eecc00d73e4c26e17b190b3cfb235015.jpg",
+"description": "名古屋市千種区の事務所に押し入り、現金41万円を奪ったとして3人が逮捕されました。トクリュウとみられています。逮捕されたのは、徳島県に住む会社員の吉川仁ノ介容疑者（21）ら男3人です。警察によりますと3人…",
+"thumb_checked": "2026-12-01T14:26:22+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iQzhoNjA3TXpzenY0cEYzRUJxUEEyNkRLdm9LeTJaQ3cxUXFDYmRyNENHZGppTHFGU1Z0QThPMmFadWJjUFQ2MjZNQWNjQQ?oc=5",
@@ -1485,7 +1587,11 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T10:10:19+00:00",
 "collected_at": "2026-12-01T13:26:42+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://abema.tv/video/episode/89-93_s10_p63340",
+"image": "",
+"description": "",
+"thumb_checked": "2026-12-01T14:26:27+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yTTF0aGdmakVvVGZWdl9EZTVOLWV5U2VQMzByM0FiSHBGNFp2TS1RQ2pLSzdTSk44N0h5MzlmRmRtTklwMDQ1Qi0zQUV5bFVpZHJKSUp2dGxMMm1UNmdCOU5hR3lCaHM?oc=5",
@@ -1551,7 +1657,11 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T10:06:00+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://www.nnn.co.jp/articles/-/838928",
+"image": "https://nihonkai.ismcdn.jp/common/images/nnn/noimg_nnn.png",
+"description": "米子署は１日、傷害の疑いでいずれも米子市の３０代男と２０代男、指定暴力団山口組系組員の４０代男を逮捕した。逮捕容疑は５月３１日、同市内の路上などで鳥取県西部の３０代男性の襟首をつかんで投げ倒し、腹を…",
+"thumb_checked": "2026-12-01T14:26:31+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzJQd2k0VlNuX0FYNnRUZWwydk03X2VDZTJQODJYZkJnejJtcXYzS0hhRlItYzYyTXl3X2dpOGhuWG10T2hleHVOaHRWLTU4WllENzUyRFZNLWprbzE5LXRZalNVd0o2emtlajRuaWpvVndJVWQ3dm90bTBwZkNhWEdodV9SenA4QjBPOGZn?oc=5",
@@ -1584,7 +1694,11 @@
 "topic": "横領・汚職",
 "detected_at": "2026-12-01T10:03:13+00:00",
 "collected_at": "2026-12-01T13:59:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://www.sankei.com/article/20261201-JMWP433FYJNOZFWKORYI6PRFSM/",
+"image": "https://www.sankei.com/resizer/v2/OARPR52AOBK53ISHYAA6V7YQHI.jpg?auth=c0796fce3767927d55d41558a90dea136f0fa106fb947fa8629858dd72f36f6f&quality=50&focal=1689%2C1285&width=1200&height=675",
+"description": "奈良市のごみ焼却施設での大規模改修工事に伴う随意契約で県内の土木建設業者に便宜を図った見返りに現金20万円を受け取ったとして、県警捜査2課などは1日、収賄の疑いで、天理市西長柄町の奈良市環境部工場整備課長、森勇夫容疑者（53）を逮捕した。…",
+"thumb_checked": "2026-12-01T14:26:35+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKUi1ZMEc3R3dTYzk3QTZxMndIM1VVRlU4RmlTcEdzVzM1R2hkYW1jRVVtRkozUC0xcThFRndxMHd6Zk4tcEt2blZTOFo1dw?oc=5",
@@ -1617,7 +1731,11 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T10:00:00+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://www.saga-s.co.jp/articles/-/1841617",
+"image": "https://saga.ismcdn.jp/mwimgs/b/2/1200m/img_b2fdb8ceb836a2fb8d94c0939e34cba958228.jpg",
+"description": "白石署は1日、傷害の疑いで鹿島市のアルバイト従業員の少年（17）を逮捕した。 逮捕容疑は11月23日午後7時半ごろ、白石町のコンビニの駐車場で知人の10代男性に対し、両手拳で顔を複数回殴るなどして、両目などに3カ月以上のけがを負わせた疑い。同署によると、「自分がしたことなので仕方がないことだと思う」と容疑を認めている。…",
+"thumb_checked": "2026-12-01T14:26:40+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnU0JhMEpvVXZxTVByZmNTZUtpWEhJT3gzaWVXeF9HeFVUbWtUYXZsMksxVWEwWUg1YUlKZk9mOHAwWjVNdDhhc0oxLVBVamNVMFhNWUFpUzN5V3EtQ2NVcDhsRmtJQVhlTjBOcnJjYWRjUGJqb1VudzVRYW9jeUU?oc=5",
@@ -1628,7 +1746,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:59:00+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://news.yahoo.co.jp/articles/bdffe54e447da9a9f4f7ce5d673adbb4ce10a429",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-05767552-sp_ctv-000-2-view.jpg?exp=10800",
+"description": "今年10月、名古屋市熱田区の路上で女性がかばんをひったくられけがをした事件で、24歳の男が逮捕されました。窃盗と傷害の疑いで逮捕されたのは中川区の会社員、永尾来樹容疑者（24）です。警察によりますと",
+"thumb_checked": "2026-12-01T14:26:44+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iRjJnXzV1RHJGRnJ4SS1QclpseEo2MXBWREpmQjU0Mjk5c0xWdGFlVTFDY3ZfSE5BY0gxMm5YcFh1dXdNMjgxb0t3REVTYl85OFRZZTBHUHdTQTlmdl85SUFmdEpGZmFsaXpNV2l6RXkxZmFYQVBRcjl6M2ZzTm8?oc=5",
@@ -1639,11 +1761,15 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:59:00+00:00",
 "collected_at": "2026-12-01T13:57:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://news.ntv.co.jp/category/society/ct284d6e591b814f8a956a5c737d09ccfc",
+"image": "https://image.gallery.play.jp/ctv-news/articles/993a17bc0c8c4a09a1bfce7383154a66/5785f1f1-79ac-4901-9963-1d856dbcc33f.jpg?w=1200",
+"description": "今年10月、名古屋市熱田区の路上で女性がかばんをひったくられけがをした事件で、24歳の男が逮捕されました。",
+"thumb_checked": "2026-12-01T14:26:54+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByMVhUOGhkbHhaQXNqWWdZNjlFVzNjQzZwZGxLTmgxeDNtZ05FSnotRjNYSHptNGNZWEs5dzZXSFZfWEcyMEJFLTY0UkhkbDZYVUFzZTdvQQ?oc=5",
-"title": "【速報】千葉・緑区で20代の女性を殺害したとして知人の30代の男を逮捕 千葉県警",
+"title": "「娘と連絡取れず…」相談受けアパート確認し22歳女性の遺体見つかる 元交際相手の男を殺人容疑で逮捕 千葉県警",
 "nationality": "",
 "publisher": "TBS NEWS DIG",
 "pref": "千葉県",
@@ -1708,7 +1834,11 @@
 "topic": "横領・汚職",
 "detected_at": "2026-12-01T09:54:42+00:00",
 "collected_at": "2026-12-01T13:57:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://news.yahoo.co.jp/articles/43edcf5a31f77485cdfc827585b3b66fede836c1",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+"description": "奈良市発注のごみ処理センター修繕工事で、業者に便宜を図った見返りに現金20万円を受け取ったとして、奈良県警捜査2課は1日、収賄容疑で、同市工場整備課長の森勇夫容疑者（53）＝同県天理市西長柄町＝を逮",
+"thumb_checked": "2026-12-01T14:26:58+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRzlPN1VabkVfdWhqemc3aW41S0ZSdVFocGdwZTNkRFVzbWNwV1Q4ZzdnbnJVMUwwLUsweHVYTVJYNnRNUTViUFRCRUNUZ1lNSFQ0d3RxYy1ZNGZUVmljejRCbDJsWjBjQTVWeWNOLXZHVGxpVzJtajBUV0N1dVlySy1JcXN2Wmc?oc=5",
@@ -1774,7 +1904,11 @@
 "topic": "放火",
 "detected_at": "2026-12-01T09:52:00+00:00",
 "collected_at": "2026-12-01T13:58:16+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://topics.smt.docomo.ne.jp/article/afpbb/world/afpbb-3665163",
+"image": "https://img.topics.smt.news.goo.ne.jp/picture/afpbb/m_afpbb-3665163.jpg",
+"description": "イスラエル人入植者が西岸の教会に放火 米大使「テロリスト」と非難（AFPBB News）【AFP＝時事】イスラエルが占領するパレスチナ自治区ヨルダン川西岸のタイベ村とアブード村で1日未明、イスラエル人入植者による…",
+"thumb_checked": "2026-12-01T14:27:03+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZlRJU0xIWnFKandYeG9VWjV0UXdxTG9KUlpnSkp2YVFIcFBYNnZPMnYxVXZVam1OSWJQd01mcnhFV0lDbm9paTFGaEY2Vnh4bU5rUG5XM3VvVE9MeWxPN1JYa1ZnR3VxZlZVWm5XaVRVYmR1VXd2VkgzMGk2amM?oc=5",
@@ -1865,6 +1999,18 @@
 "thumb_fail": 3
 },
 {
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sQWpRX0R4aDNIWnBjdnlHX2xYdm1qZ0gzbkxSU29hNkFnYWdHZlhTNFVXMFNWUnE4b3NSaV9kbXplSlFWb2R2eGdnOVdiTDc2cGRJakdyQkdqazNSUEhYSWptYnZTUmRqZFpwQjN3?oc=5",
+"title": "所有する空き家3棟に放火→ブレーカーの漏電を装い火災共済金3400万円だまし取る 福島県の飲食店経営者ら男女4人を起訴 岩手",
+"nationality": "",
+"publisher": "Excite エキサイト",
+"pref": "岩手県",
+"topic": "放火",
+"detected_at": "2026-12-01T09:39:36+00:00",
+"collected_at": "2026-12-01T14:20:01+00:00",
+"source_url": "http://www.excite.co.jp/news/article/ibc_1500070220853314205/",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwTFJLMk9qVktqRjVBalBFZzVGei10dTBQQ3IweGw0VU15NGdfdEJWRnlxdDh3OEdPRnNNNTJKZ3c4czU3VVI0OXgxemV0QVdrNHhkMFhzSQ?oc=5",
 "title": "福岡県警本部 - ビデオ通話連続50時間、家族・警察への相談妨害か 海外拠点詐欺容疑で男女3人再逮捕 福岡県警",
 "nationality": "",
@@ -1873,7 +2019,11 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T09:36:46+00:00",
 "collected_at": "2026-12-01T13:57:59+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://www.nishinippon.co.jp/image/1108606/",
+"image": "https://www.nishinippon.co.jp/uploads/image/1845063/sns_f2ffc5f86b.jpg",
+"description": "福岡県警本部｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。九州・福岡の社会、政治、経済などのニュースを提供します。",
+"thumb_checked": "2026-12-01T14:27:10+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTXpRcTI4QUptVzkxVXJmanJWYTZ0ZUkxZktNWXNLLVhiXy1Ocmt1UGJBNzZqNm83bUp4VFVWZ2VZc0lGOXhKRTR0QzFTVmlITkZuUG9R?oc=5",
@@ -1928,7 +2078,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:35:00+00:00",
 "collected_at": "2026-12-01T13:28:12+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43T3ZDdE0xdDVmVWVwWERYZndaUTNGS3daT1Q3d21QSTZFd1VlRU9xa3k1QXc1YWxsV1lRN0k3OE14djBvUllMcmRaUnR0cjBzaDd5Zno0S2Rnb0lNQzYxTllYQmxSRjFGVV9QeXFn?oc=5",
@@ -2115,7 +2265,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:12:07+00:00",
 "collected_at": "2026-12-01T13:27:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://www.ehime-np.co.jp/article/news202612010221",
+"image": "https://www.ehime-np.co.jp/media/images/img/incident_accident.jpg",
+"description": "松山市の市道で乗用車を飲酒運転し市内の男性に衝突して逃走し死亡させたとして、自動車運転処罰法違反（過失致死）と道交法違反（ひき逃げ、酒気帯び運転）の罪に問われた同市の無職の男（５９）の論告求刑公判が……",
+"thumb_checked": "2026-12-01T14:27:15+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM2QtZDRUM0hoRmxzZVdQUVZJNnVicGtCeEp6WXdUd25VbV9oVjJiMEk3X3BYU1A5aFpmdEo4a1FOamNpaGJRaFJTcHpteHVmY3Jtd0l2ak1HSTdnY2lqZXVwWkQ3SVBiTDU1RWpiSnd1TGhwUUV0LURHTUdfSGp2cTZHbTVGSjQ?oc=5",
@@ -2192,7 +2346,11 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T09:10:00+00:00",
 "collected_at": "2026-12-01T13:26:36+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://topics.smt.docomo.ne.jp/amp/article/kyodo_nor/nation/kyodo_nor-2026120101001548",
+"image": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026120101001548.jpg",
+"description": "宝飾店強盗殺人で無期懲役判決 中国籍の29歳男、大阪地裁（共同通信） 大阪市の宝飾店で店員を牛刀で刺殺し、販売価格約6千万円の腕時計を奪ったとして強盗殺人罪などに問われた中国籍の后馭波被告（…",
+"thumb_checked": "2026-12-01T14:27:19+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vTW03aXZDQ0NNeHVhRlNhb3RIZ1dTMnpoNzFCUk1fR1MzTVcyVXBlT0JCc3pOQzgzMzlpTUdCX0lWTHdYMU9MR0NJaGFuQll0SkZnSWZScUM0TGhaSldVWUthMGtiRUF5LWhTbEhSY0tYVzhaT2c?oc=5",
@@ -2214,7 +2372,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:09:00+00:00",
 "collected_at": "2026-12-01T13:28:12+00:00",
-"thumb_fail": 2
+"thumb_fail": 2,
+"source_url": "https://topics.smt.docomo.ne.jp/amp/article/yomiuri/nation/yomiuri-20261201-GYT1T00287",
+"image": "https://img.topics.smt.news.goo.ne.jp/picture/yomiuri/m_yomiuri-20261201-GYT1T00287.jpg",
+"description": "患者の問診や健康に関する入力情報４８人分、富山赤十字病院から流出か…予約システムに不正アクセス（読売新聞） 富山赤十字病院（富山市牛島本町）は１日、医療情報サービス会社「メディカルノート」（東京）運営のウェブ予約システムが不正…",
+"thumb_checked": "2026-12-01T14:27:24+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zM3FCQ2xDRWs4TlAyUE5oM0ZtSzdTcFVwMVM0R2NKOTY3OVFjcHVkYUMxSkNMaHRjYjNzTlEyNlVJOFFYZU9HdXpFUHlNRzdXWEdxVHo4eXIzRWhTUUNpaUxWVGVPVW1OelNNN3U1VkhDZ2FxWnlFOFRzcWFlcW8?oc=5",
@@ -2225,7 +2387,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:07:55+00:00",
 "collected_at": "2026-12-01T13:57:59+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://news.yahoo.co.jp/articles/8474fc0d74e9e554f36b871dc14b8a4dafc2d813",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+"description": "徳島県阿波市発注の工事を巡り、前市長の町田寿人容疑者（69）らが詐欺容疑で逮捕された事件で、徳島県警は1日、別の市発注工事でも代金をだまし取ったとして、町田容疑者ら2人を同容疑で再逮捕した。 新たに",
+"thumb_checked": "2026-12-01T14:27:29+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ISTRRYVFMRUFmZFI4cEtkTzIxbkc0b2RFLWRTSlFlUVBrS2VoQXJzckROSkI3bTZxTTdPeHB3a3R1Smc0dmROUDBjOU5vOFpRc1FZbEVBai1vZw?oc=5",
@@ -2258,7 +2424,11 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T09:04:57+00:00",
 "collected_at": "2026-12-01T13:57:37+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://www.kyoto-np.co.jp/articles/-/1836592",
+"image": "https://kyoto-np.ismcdn.jp/mwimgs/c/9/1200wm/img_c901f275289c2fb8d8c46e0a134e547318513.jpg",
+"description": "日産自動車元会長カルロス・ゴーン被告（７２）＝金融商品取引法違反罪などで起訴＝の役員報酬を過少記載したとして、元代表取締役グレゴリー・ケリ…",
+"thumb_checked": "2026-12-01T14:27:34+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01cFZ0VGdqOWhTVUwwV1kwZVhEc3NLR3ZFSF9ZcWMwNC1aUUhkSDViQjA5VHpUc3U4WmdHWmVSOWhWOGtXaWpSTU1RTmczOTJNUGdubjJiX2s4cTFlRzNUeEpRWXZyX2NYNWswYmtMb1FKSk1nVVNF?oc=5",
@@ -2335,7 +2505,11 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T08:53:00+00:00",
 "collected_at": "2026-12-01T13:57:43+00:00",
-"thumb_fail": 1
+"thumb_fail": 1,
+"source_url": "https://topics.smt.docomo.ne.jp/article/ktv_news/region/ktv_news-31367?utm_source",
+"image": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
+"description": "大阪・ミナミの宝飾店で6300万円の腕時計を奪い店員の男性を殺害した罪に問われた中国籍の男に「無期懲役」判決 「心神耗弱」など主張の被告に「合理的な判断で残虐」と完全責任能力認定（カンテレNEWS）大阪・ミナミの宝飾店でおよそ6300万円の腕時計を奪い、店員の男性を殺害した罪に問われた中国籍の男に、大阪地方裁判所は無期…",
+"thumb_checked": "2026-12-01T14:27:39+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11NFZCOXdBRTgyQW1LZDdCS3pHT3hjUW1FdUFYZ0lrNF83LUo0Rl9nQWtxR0N3STVXNGxiakNBTGRPelJ5VGZObUZkUF8yemVJTUk3Z1ppWlNWQQ?oc=5",
@@ -2368,7 +2542,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T08:50:00+00:00",
 "collected_at": "2026-12-01T13:26:42+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOM2o5eWxpSFNCODVwZjRDOWtvSGtudlo2dVVIZzdEYXF5dXJneDExOEFDUUdTTDJVNUp2WHMydjJrcUd3NFBPYmhiUmJvc2lJY0Vzb3pHbXpvMTA1cnJaWkZZYlJIb3NjQ2FpamFjSmJDMnh4NTk5X1BJOU9WMDVtRVVta1RtbkcxZDRIbTdFSlY1NW1ZaVdUMk5Ic3daOXRvNUpMSXF6WFNDUEtjTnhrSG05eXNTQWVkaWt0RTFuYnhldTJNZk5aUEpMc1Z0V1F1TVFiLWZlci1TdlhfajJfaWpEMVdNU2c0V1ZNZXJGR2JRVTR4SHhyQ1l5eXhETFQxRkJLX0NzUzdyWEJqMWxYZkpPZmY3bHVKOVdLNWhwUnFBVUR3RlE3bW1RX2JFSm1ad3NNeFlfcWNRbjJELUxFcnM2X1hFV3pNUFFla0VIVUtRNE1zWGxmVHlOOURzalU2SmMzNnNqZ08wNWtiOGdxUU1zWWtWS29ZVGlvNjZ6aks0bmY5dDUzU1BuTQ?oc=5",
@@ -2379,7 +2553,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T08:50:00+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rbnYyaWwtUXZGcEFvS0o1REtHRjFESWdYYVd2T2dLYjdzUlk0VmF3eVBvU3kxTUpoSDd1WXpaSVpHTFlCWmNsSnY4QTBGM0lCUDVtaHlRR2FhUjYwT09VMXpoc0tZclJ6aXVhR0xjMElFa0MtOUxoODdYLU5BNWs?oc=5",
@@ -2489,7 +2663,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T08:40:37+00:00",
 "collected_at": "2026-12-01T13:27:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPempsZ0Q0eU54aDBveURyUXBTRWRQaFZnSGJ0NDlQN3NnRi04UkFZYUF5aUhoM0l5TXdjQjZyYVVhM2FyYU5rb0lydFV6R2UzMmRpbUN6ekZYMnBrMTVKeS1nOFdMcHNpUU1QR21BdVdJMlFYU2doYlZGS1AwVE5YQWNZWlR6cldYYnRLWThreTRrdk5YQ2MzYjVjRTNSamxXYlAxedIBqgFBVV95cUxPVDh6SGdpV25XaGs4TlJ5aF9qUWMyZU1mUHRDRTgzUG82TW8yZHRiQlM5a3NSbGdFc1oxejVfYkdEd0I4d0ZIbVhLSnlNZEtodnZwcTR4cHVJeGh6NU5vdlpsR0llRm5UUzhyNlVLQUtpOWEtMkt5S2xFRmVFUkx6UVB2YWFvUUVzRFhQVEpiQ0J4STR4dEpFZURVRDZZcnJRRHR5UmdLdFRldw?oc=5",
@@ -2511,7 +2685,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T08:40:00+00:00",
 "collected_at": "2026-12-01T13:58:43+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoMXhSeklpVndpWkhPaDBTWUtMOXdEaW1ncmxzekMyZmhHOXZ6d3BIUW1aMVRZek5HUmp5LTlTVjZQbmFxUnBHN3VDRHJEZ2RiMER3cU04UWFNenlUem5VdW5TNGgxem9rWm9jLWdzR0lFTDFOSEFYRFUyT01odnM?oc=5",
@@ -2645,6 +2819,17 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T08:29:00+00:00",
 "collected_at": "2026-12-01T13:57:37+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uN3FrYk55SWVVZDdtQnpaNHJQZkRZYk1IRm9zVk4xamdxU0t1S1NpSWJDZUdIOGVQSUhES1dYZlVNNlNibEtsbUtZQkZKZ3o1OFltV2pTWDN6dzRaX0MwdjNNOE9EMlNDZWJaNkhn?oc=5",
+"title": "大麻成分を使用した疑い 徳島市の専門学校生ら3人逮捕【徳島】",
+"nationality": "",
+"publisher": "Excite エキサイト",
+"pref": "徳島県",
+"topic": "薬物",
+"detected_at": "2026-12-01T08:28:00+00:00",
+"collected_at": "2026-12-01T14:21:54+00:00",
 "thumb_fail": 1
 },
 {
@@ -2780,6 +2965,17 @@
 "thumb_fail": 3
 },
 {
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kTlV5T01aUjhKX2NrVWhOekZScXd5RkhRYzFnZmlKMjdzVjhYLWdwU2hCaHBFY0xLcGVsdHd3Uk9PSGtJVHRqR0prYTlXaV9Pdk1zXzFYb3EwdDBxWXJLWlZQWjJlLXctQkFtYy02WEp4VTFGd2I3czBlSkhVQWc?oc=5",
+"title": "七尾市の施設で午前3時頃、20代女性にわいせつ疑い 56歳無職の男を逮捕「容疑を否認」（石川テレビ）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "石川県",
+"topic": "性犯罪",
+"detected_at": "2026-12-01T08:18:01+00:00",
+"collected_at": "2026-12-01T14:20:34+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03dUNZLTUyYmxyOWtKSkFZbGh5YXlILVJTTm9YU0pPZmZJWEdLZmtuaDdISWZQUHF3OF9WQTJZT2VFQXlIaHZfcXAya21vSThFODgzRnMzcw?oc=5",
 "title": "三軒茶屋駅で男性（56）殴られ死亡 傷害致死容疑で逮捕の32歳男「ヤバいと思って立ち去った」と供述 一度は帰宅もニュース見て都内の交番に出頭 警視庁",
 "nationality": "",
@@ -2801,7 +2997,7 @@
 "topic": "性犯罪",
 "detected_at": "2026-12-01T08:15:55+00:00",
 "collected_at": "2026-12-01T13:27:40+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SG9vVjI2bHhrSjBmc1dEdTJfTHc4ZHlCallXWXZSSERlU3JqdVVjVWpjTTJ1QW5CU2M3aWZwdC1rQTNUMmg5cUF5aTAtTE12RENfSEM3QTl0RVdpZmc?oc=5",
@@ -2884,7 +3080,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T08:00:32+00:00",
 "collected_at": "2026-12-01T13:57:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00Ylk1ckhLZEtrbzlDU19GdnhfZ1dYdDlpbS1NREZZN1NNX3M1N25KVnNCQ2Uya1NDczJoRkZNQlNidmU1bk1TTlBPb0cyNTYycDZJWVhGQ1dDUQ?oc=5",
@@ -2934,7 +3130,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T08:00:00+00:00",
 "collected_at": "2026-12-01T13:58:27+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFhTbndRaVZYR3NhVXVmZnpJZFNla1pSM2RTOU9PVVFuaGRUWE1ITDhrcTlDdXNaMWRSRFdnNzhZSjliRmd4RDR3Qlk4MmV4NWFKUVlNbkFudVE1S3BzSWh0N2hJb0xSQlU3S2xXOHhSYjRzNV82b0hBMGptdnpFWWJrYWJmb00?oc=5",
@@ -3070,7 +3266,7 @@
 "topic": "性犯罪",
 "detected_at": "2026-12-01T07:42:00+00:00",
 "collected_at": "2026-12-01T13:59:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13cmYxNTVNSENsU3Rpd0JlOGVaSmRVNm5YcUpQSDg0M011QkdNNDcyZFFfWnRGNXBNWm5wdUdwMGlXcXNwNE1xMVdLbFB6RXRH?oc=5",
@@ -3297,6 +3493,17 @@
 "nationality": ""
 },
 {
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOazZGeVJfOTQ3a2tfTDJOc1NPV0d0MlE2OGRGWU1HY0c1Uy1MU0sxUU9xcS1CbkJpQkVranF1RlVNaEJ1ZjVLbEhKN1ljUURsSUEzbEVlVlhGamZGNjdzQkZTYjBxd1FpR01VSWVkUmM5ZmdnSzUydnZ6NDZINk5SUV9NQ0JOZjZWZzNUdGp3?oc=5",
+"title": "「声出すな、抵抗するな」女子大生を暴行し強盗か 38歳の男を逮捕 埼玉・川越市(テレビ朝日系（ANN）)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "埼玉県",
+"topic": "強盗・窃盗",
+"detected_at": "2026-12-01T07:12:25+00:00",
+"collected_at": "2026-12-01T14:19:40+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50cFZQTllHbmQ3SXZOZDdGS2prVmgwSGtaTzF4NEFUc0l4T0FoS0tPXzNXcGVIbGs0Nk54UEVoUm8xcVdmbG1NR0N2QnNKRElqeTZVcjFpLURXRklvYUQ3UGx3SW1ic29hMXRrREl3a013QTNjZ2hFallkMVFGZ0k?oc=5",
 "title": "最大1万4097人の個人情報漏えいか マラソン大会のシステムに不正アクセス（福島民友新聞）",
 "nationality": "",
@@ -3305,7 +3512,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T07:10:36+00:00",
 "collected_at": "2026-12-01T13:28:12+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jd1pBNFRqZFN6VlVTWWFZdVpTU3NpTTQwZWV0d19xc09FaDQ1YjlNYVVRb3hKWUJhWTJvVzBEcm0xUnkzOHJZcWJtNHFtU0NPc2pUNzlnSDRzYm9CWlhVcnZWVFJZMldnRjJ5Nm5RNUw2NjJybWlta3NrcXVQcHc?oc=5",
@@ -3454,7 +3661,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T06:58:23+00:00",
 "collected_at": "2026-12-01T13:57:37+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGs2UHJ2VzlXUnFnVE9Xd3Rva3hLZUlwTHJMWTdlM1dIQzlUOE1mV3RSQjlTUERTNm94WENzbkI4UDhUb004V2VWN0RIMW9zRGI3WWFLYUt3RnVyUXpFeTlUVkRabk1fMjdKRHhrU2cxUlNzTnBQUm42TDVBSXlWWW41Q1FVQlhWMGI1TE5XT2JqVXFKN2NveW1kbU8zN1BHQWNMOUJvcFFVQm5ZMkRuMWM2Sk1zVGJFTkVOcml6Nm92NUluVWfSAXZBVV95cUxOU3k2d052Q1RNQ0sxa2xtX0pOTUxBU3ZPSWhpUkRwODkycUFIWUQxV3VSWlFUcFdDNFphM0M0T1FDdlBzUHkzZXNVNC1YWWR2bENzZXZtYmJIRFlhbEgtMHhFWno1UGZtNDQzUmtoWWxJYTZGYVZ3?oc=5",
@@ -3814,7 +4021,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T06:17:17+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rTURoMWhQcURNWnJNT3YwN08wVi15RlkxcUtYUHNXcnBUQk1Cd0tpc3hnSlhJbnJnbVpxYWppOEp0MVJMajFaREprSVo2ZWc?oc=5",
@@ -3937,7 +4144,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T06:06:00+00:00",
 "collected_at": "2026-12-01T13:26:47+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRmhwSmtNYlNzLUU1czM3VVl2T2p6WWlRNmFkXzBGYTBwTk5NbHBLNDBwdlYzZ3VQcUNucl9wZktJSENjbGNBODNlbGM0QVl2Q19sSjZYaTlKZm9WNzVpU1dJUVhydTZVdnRwd2NxZ1oxajAxY2NPNjJuWUdpVzg?oc=5",
@@ -4063,7 +4270,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T05:56:14+00:00",
 "collected_at": "2026-12-01T13:59:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTDJ5M0RKZkhJMXhBYmlyTl9GNFZrcm5jc2NkRGpJSUxtRm44VWI4bHZqRjc2d2YwLVhjOGdFUE5WNjdZbzZXaU9qa3lPVGc1X3ZJQUhLbFk2Q1k?oc=5",
@@ -4098,7 +4305,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T05:55:40+00:00",
 "collected_at": "2026-12-01T13:57:59+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByVG9yUEZKSDVwZHIyQVU0V0FJRXlmYlFpVWI5SWMwemlTVzMxOHpjdmNSOFcyVkZLbVk2NXFDZE40bzZxZXlsWnEzNmFGNFM4bGJuQ3pEOHFXM3lacmJZUkdZTktiN295NHpWUmdyM3BwYks3TmVOTWRMT3dSR2M?oc=5",
@@ -4146,7 +4353,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T05:55:37+00:00",
 "collected_at": "2026-12-01T13:58:43+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCT2FRR1pDRzlGSS1PT0lsMUVEWnhKdVBObzJocm40YmdmOFprbXVkandqU0pWNXE5TjlWWFJ5eDlzMS1jQW02NnVKV1p4TEl3UnQ2S24xc3FnQWtubV9LTHpqbXYxT1NKNUE?oc=5",
@@ -4426,7 +4633,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T05:25:06+00:00",
 "collected_at": "2026-12-01T13:26:42+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MQ1RIemRCbXZtV3JLQlNQQmYwcFZfckxkZGdKMklaOEdfZmZNTXJsWDZ2aFZDbGFsZGJJdmhTLXRTdXNSOU5XWUx6Ny1BMFQ4bTNBSEhn?oc=5",
@@ -4855,7 +5062,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T04:02:36+00:00",
 "collected_at": "2026-12-01T13:59:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DMDYwdnphTlA3Ylk3MGF2RGJlcnM4RFhXbzRLRU45a1FJMDRKV3FLMmtnTTlHYUtaeGo1QXAwN1l6MlhRNjVOcTFJNC1kb290b1hCRER4YU1qMkxNZmc?oc=5",
@@ -4965,7 +5172,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T03:42:00+00:00",
 "collected_at": "2026-12-01T13:27:19+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOTmZuNTdyVkFhVVA1RHBoeWlFbVk0WEtYUjNJcHE3ZnJ2Q2tUZV9WeTk1bUNuZEdxT3NVblhBY01ualpaMlRIYjlwYnA2MlEzLUpOWVlZUW1BUGNQRkxEaG9kYjE0d1FsNThGeEo3cE9fX2Vpa1d3a2J0bXVKV1FpcnNZRldMUGs4VUJBbFdMVk02a3NEYmlZczZ2RGdZWXpYMk5BRkgyZ0VGSThlUzh4dGtKUENIX3dyRm5mSnFjWHhUbS1WV1g2TmJTejhacEZ1R2pZWVlUMGZLT0h5anphUlJQbXhJN2YyYmxRQURPdHNSazFDLTR5ZXQ2b0FhbWxEcDU4eVppdWNsdi1FX1lwc3VwWVFoYl9XVGdFSjFnZGgzclpjMnVGSm9NYWtpWFF3a1V6VGt6akpqNVJMRGFwd2xUa3p0MElzMFlrRTVHeE9QSzJEQUUyTW9oOFRVYVNEZXlRVFFRcU1FX2F3U0VldmFzcTNock9DeWNDbDJfYzB1TmtPZ3Z4TzU5azhFUDRreTVKRmdYNnhWQWhCeUFfeVFOUURNY0RNcUp4NnNidy1vTE9BbFozN3JOdTdjZy1CLWxFbU9laURHbGE4RVZtWGNDMlRjeU8zRWVkZnI5RDdVdkJf?oc=5",
@@ -5134,7 +5341,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T03:27:15+00:00",
 "collected_at": "2026-12-01T13:27:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDNidzdJYnlNd3JCY0ZKbmVxM0hlelROaGpHT3A0VS1yX3ZnT2dNTmtJTjBia0R6WTFWOGc4dWlHNG9mSENKQVVUYld3dE94OUYwUzFXVTNKU2VLV1JtWG1aSUpJdDNSUUc2Qm9mMmwtakFDNG51cDh3anlFYjZZQw?oc=5",
@@ -5178,7 +5385,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T03:25:00+00:00",
 "collected_at": "2026-12-01T13:27:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45YXIzYm5jNF9sdUJZblg3VGttOFZ0M2FjTllTT3E5RV9UVVJ5RkcwNTRrWVdZZEpESWlUZ3M1emVid2hkNnAyM1NRT3FMdWRBUnZDRHlENnpoWGZ3X0IwNkg1ODFuN3dnY1Z0eUZMRkRya1ZIdjFlMnlSVGhFdG8?oc=5",
@@ -5345,7 +5552,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T03:09:00+00:00",
 "collected_at": "2026-12-01T14:00:16+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tQmZWNjVDSGhoU292Y0lUaF9OWHoyVnZHWG5YZk5aMHVMRGxCQUhtY21fRjdZa3N5MEU4djBCZGM3Mzh4NkFHNHZmNDBoMWZDb3Q0bTMwalkyYzZYbXlZb3p0aFFPQUpkTl9oWTh1VEVvM3Q3REFtNG5QM2pqaTA?oc=5",
@@ -5437,7 +5644,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-01T03:05:00+00:00",
 "collected_at": "2026-12-01T13:57:59+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QV25BOFcxdHphY2JXMVRtVlJGbVFrSlJua2p3VTRTMFdscG9QY3l3NGhtdWRHYzdtYWR5eTNUYWhmUjJxa0FkWV9vd2I1TURpd0pDb093d3ZOOGpndTR5bXdNNzdwWmpPU0VPbUFBQ2EwQ2tlVkHSAXZBVV95cUxOUFduQThXMXR6YWNiVzFUbVZSRm1Ra0pSbmtqd1U0UzBXbHBvUGN5dzRobXVkR2M3bWFkeXkzVGFoZlIycWtBZFlfb3diNU1EaXdKQ29Pd3d2TjhqZ3U0eW13TTc3cFpqT1NFT21BQUNhMENrZVZB?oc=5",
@@ -5574,7 +5781,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T02:49:00+00:00",
 "collected_at": "2026-12-01T13:28:12+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JWDkxVDVhQnlGYTJaN0tFeEVfU3dhVFc4bmN3bnJxVzBqQ3MzS2VrTUlzYi0xUUJHMWJCR014ZUlUdnUzaWlXSjZQZWpWem9GakVReEVuZWZuczc2M3c?oc=5",
@@ -5683,7 +5890,18 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T02:35:25+00:00",
 "collected_at": "2026-12-01T13:26:42+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDMzNNdW9LS0QxbnA4RlpsQ3FRTFliVWk2THdyTWVpUFhIQm9yZzZyY2ZCM1dpMEMyN1dEU1N3OUFrajB0X0tBUmZMVjhpQU9nY2FYT3VTR2g4TGNQWEEw?oc=5",
+"title": "「誰かに似ているという通報があれば」11月の指名手配犯捜査強化月間を前にJR静岡駅で情報提供呼びかけ 全国で約660人、県内15人＝静岡市葵区",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "静岡県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-01T02:34:38+00:00",
+"collected_at": "2026-12-01T14:20:23+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMcDNVWVNWR21YOXdXWXpjdC1xZ2JjMlZ0b2NiZ2ppUlhYc0MzQVFBSll5OXk2M19mNnBkbkk3eGFmTVZzYzE5MXE0SWlkTm0zZVNlU1hkX2JxREdMaXRrNXBhRnE3dXpPRVFVelRtem5UN2dOcUE?oc=5",
@@ -5760,7 +5978,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-01T02:30:00+00:00",
 "collected_at": "2026-12-01T13:57:43+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lUjEzOTQ4WjNBLXNWSmJFYkR4SGtjUmdKT1FvOHdfVm83dkh4ME4zOWZEaW9nZW9CMFRDdjhybEgzc2dmcFA0NnlVcHZTa0YzVkpqa19DVkFkd0FwYS1YYWFodXlqRmc?oc=5",
@@ -5892,7 +6110,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T02:10:46+00:00",
 "collected_at": "2026-12-01T13:27:40+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VTGpmcnZTenRSOEx4ckVxbV85NWtCd1AwWVZvb3l2anZZOXBKdFVvX3NjUV92Nld6WDhBVEpyMjh3SXZDbVJKcXNoeE0xMlVkR0dEbDNIVQ?oc=5",
@@ -6167,7 +6385,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T01:41:00+00:00",
 "collected_at": "2026-12-01T14:00:16+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jQkQ2bnFPN0NvQkc3MTZXVkd2cExxTnpucXJjSGNzVW8yR3NLSEZUQTRXdnhPMzBXUUpCU1JlcWVfT04zdGJEaVh0SGxFb3p5MG0yUk55MA?oc=5",
@@ -6222,7 +6440,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-01T01:37:00+00:00",
 "collected_at": "2026-12-01T13:28:12+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xd2htaE9Ta2FJYlVfQS05MVRNOUt4NFNiSVQ0TjZRMU5GNDJ0STZneFlYdDBVc2RLY0ptc0g4VnBCZlNsbUprQmhPYk54M1hwNkQtU0RnRlY0Z2lXOWFxU2xOME80a05WaERaVm5zamswUUdXZXd1TjRPR2lDTE0?oc=5",
@@ -6255,7 +6473,7 @@
 "detected_at": "2026-12-01T01:32:19+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSdm9JcEctNkVNM0ZOQW5rOUJwcWUxSk9keVhoN015OXQ0akFZRWFUZUI3b0pXOU02bkxlZWVfbEt4RXgwM0NTemVhNlpIb1ZYNTBhU2tjRnZjZENDTHIzcEpsOTNRZ2U5RW9LTDFpb01XWG5ObWhpVWVOdGJYR3c?oc=5",
@@ -6266,7 +6484,7 @@
 "detected_at": "2026-12-01T01:32:04+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmV2NUhjU2h0QzVJTDVfN251T3JWREIzeThtN1FvWUxlM0VFaE85T2pYM056b3NMeWtnVE43d3kyNU4xcUZoSG95TlloZWR3X3hhbVFhM1doY3IzN1RsVlJ1Sk8tUGIyQ253SGlkVG5iaG13a2M0RzI2ZmRMZEdXVDBzTTd0eXRESGhydUpR?oc=5",
@@ -6277,7 +6495,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-01T01:32:04+00:00",
 "collected_at": "2026-12-01T08:17:03+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMzlvUmVodF9BTzJOLTY4a296RlBZWXlCX1BtalY3UEN2dHV4dU9SXzA2V1U3TjZwNWdWaDBCZXJGS2YzWHI4Yi1ZM2dWaGdFQWZlOE5VYkxTZ2tiTEYtSS1JWHdzOW1xT0ZLZ3lVVDUtd205X1U0SHVENEdxWG8?oc=5",
@@ -6288,7 +6506,7 @@
 "detected_at": "2026-12-01T01:30:35+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
 "nationality": "中国籍",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqai1nNVdVSE45QktGbGFCSUhkTGFYUG5WUkY3ekVCb0dHa3h4SjUwOF9hclZXNktUWXNEVnduNVBSQkhhVGhRcXFfcXlZZw?oc=5",
@@ -6299,7 +6517,7 @@
 "detected_at": "2026-12-01T01:23:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KMV9EZTlFa0xUSGZFazhzMktYTHBUa0tZMkhaMVJVYlNSbU53dkpEUDVFT2xQVU5iV1BkVnZ1S2puUG5FbXVPTUlpV2M3ZTZjVVM2R1dIdw?oc=5",
@@ -6310,7 +6528,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-01T01:16:00+00:00",
 "collected_at": "2026-12-01T08:16:41+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lUlBPWWY5ZHFmSTk2Z0FIWGxfMDYxUXpsVTMyRmdOVUc0dlRjMkZ5aVVKMmE5bEQybU1MZ2lLbWlBUjR5S2ZRbGlpdFZBZWZsVHotMzdn?oc=5",
@@ -6321,7 +6539,7 @@
 "topic": "薬物",
 "detected_at": "2026-12-01T01:16:00+00:00",
 "collected_at": "2026-12-01T13:16:00+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ja3BRRTNLSXpNbFNXUmxCd1Y3a0JpOWNfTl9jdXduTjJubURVZGpCNFZDQ3Bidm1hckM2N0tESG1TOHVSM2lURDk1MU9iYnBvMEtsMnVZYmM?oc=5",
@@ -6332,7 +6550,7 @@
 "detected_at": "2026-12-01T01:13:00+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpY2tuVF9adjZoVXVaclRpaC1sVDNLX1hMTG9aZVJYSURSdXAxdTVvSG9fMW8zY3FEemkxX01lbHoyNmlKTnlDenVfdzZBTlVEMXdPeVE2eGdSV18td2RsN0VFb3JaQUNJbF9nRE9tWjJIaEZlYWZGbTRqNWIwRlE?oc=5",
@@ -6343,7 +6561,7 @@
 "detected_at": "2026-12-01T01:06:19+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1RRdS1jU1FkMEhRcHI4amtpNnJzMXJOcnBHNnkzTVIwSEhtekFMYVRXVWpOZ2Fud2RseU1yUTZraFBZa2QyNkNLVkFzY2UwOTR1Nm8tZHBCQjlpY1ZHQjNBTUZYcmoxN1BOTlBKZTZSR3pDRFBhSHZnZzRMcjJ5cnZNZzVoQnlwWGp2Tmxn?oc=5",
@@ -6354,7 +6572,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T01:06:19+00:00",
 "collected_at": "2026-12-01T08:16:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWEwtcWtMLVVmZ1lad1NoTTZCbFNoejhEcVd0TnhkSGpiaWNkcFJZdlBSSEtPTUhkTVloUlprZDBTcGlMT0tzcDNrRFdINXNvRGFIdUswTmtqbkFrbVFYV3NmcWtmcEYyalo5VEVzcGJFYWxFemZVM19UVG1HREZqVF9xMlZlbkw4Zm9pN1V5MUdRNlps?oc=5",
@@ -6365,7 +6583,7 @@
 "detected_at": "2026-12-01T01:06:08+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZ1kzcU96bnYtUDVmeDVRbzhleWFBczVqb1A4akpVdUd5T1BaMVZvQjNvb1JyYUN3bjNONFBNRm5PWnpGQWp2dEVvdENMRDZhMUJKNURPREZoSk5Db3ZHNVZFUXdfZnlGSmYzVlVkVm00N2E1Ujd3X3FieG5jWko5WUFqSjg0b2x1cFREMmVGc3k0bTRfOE9hWlZsM0pqS0d3MzY1a0pWeENad0FEbTdkY3BWcmltNjBObmg0enZuZ3JsQWduZFBaUVRXUFdRY2FwVXlpemtjZXhqcTVXQXRwWGdjaGx1U3N3aVItUE1wTzJpX0xoc1FnU01KZmYza2lSbGItQnB1SkxqN2ctUnBrbnB3SHFJRTY4bU1BeEFTeHFJa2F2cUhkZ1U3cDZLSWQxRmpxdGVYZWwydEtQak5RZU1zSzRUamQ0RkNIOU5FWUFyaWllaHhIaE5ZWWhVWnZz?oc=5",
@@ -6376,7 +6594,7 @@
 "detected_at": "2026-12-01T01:02:41+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNMXVtQks0MmdZeU91eThkN05UMFBRemRmVkctX0xwck43dHl2eml5R2FUOXZRYUR0NER0VUFYcVZwZklPeWdHYmkzY0lLbUZBSXRDTnlVUU9EZnU0ckxnY3M3OUZObkVIVmNQTkpCX1hfSkhUNm0wbnMtYnRCelVMYmp4M0h5M3NlWk80M1k3RHBXT1JUWU1xMTFqdEZqYmZCLS1kVzdTcFlyeEtfcC1VRHM0TWxGZXFJZ0o5bDNtOUtEWkMwdW9XWXNEbnFJUjlsMXFtaldPakdrR0h1ajVfa0RocDJaWUFPelNILWVCS0Y1czJMbjBVMEVKTGFESUZ3LWVRRE14VktyUExaOGRMdWFfa3VSSHpFdjBXdHdkLWFNOTUzTFVJanhBVzlGNEJOaWhGYUhPbnowN25FLVZqYWRVVExiekdzZVA0TTFfYmtoOXhGRmNFcWI2N3BQUQ?oc=5",
@@ -6387,7 +6605,7 @@
 "detected_at": "2026-12-01T01:02:31+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkRlcjhLamk0N0FjZ285bWNCLVp4NlJzd055X0txZXBKcnB1VWJXV1A3TlpFS2xJUWxtN003VzExSDMtODRGS2lHUXR5dm1hZWFiT25qVVVsNnFwNE5TcHVYZF9Wa3JrTFpBTWRiWlRfdlhWODZpemdGSkVpTUZRc1VKaEdpWHFLTzV3S2d3?oc=5",
@@ -6398,7 +6616,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-01T01:01:21+00:00",
 "collected_at": "2026-12-01T13:13:02+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xMzFRQlhxRFR4cDQzZ0Zod1ozM3J3UG9pbktaTnlsZTF3Qjc5a1ZPTlNUNTk0b3NnQTgtbGJ0NXdEYUc3b1cwTzl1MVAzdmRXNm45X1VB?oc=5",
@@ -6409,7 +6627,7 @@
 "detected_at": "2026-12-01T00:58:51+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkVXk1MXJNYU9aVTF1RnR5eTZuajkyc1VFZW1OVGRIb2hKTEVOMUp2a2FhR2REemNNTV9jSEs4NktPRVhHelhXYkZNRU15emV1dmc?oc=5",
@@ -6420,7 +6638,7 @@
 "detected_at": "2026-12-01T00:54:20+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RMTVGSDcwWGJTeC14S0RoVTZqMDdzLVZ2NUlrTF91SGc2R1laWXFqVWh5SHJOTGg1VWdoWFVLTTNWQjgyYkdyV3VZeGVTTTBLNEdLb25uOWxWbldFaHM0UGRSQ0FGQks3VjM1OE5OZmE?oc=5",
@@ -6431,7 +6649,7 @@
 "detected_at": "2026-12-01T00:49:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Lc3BrNDh0TUNVVC1yQXFQOG11LVV6RDVoVXBmZDBrM1NuM2dlWGNjLW5iVERVQzBYeUFsZmtKOVhCSXpkQkJ1UjhSVzhrN09LVWtWVU8xazlZbEE5VDUzY3ZSVzZQNTQySWRpRlc2ck9qYjdHNDNBaTY2VWdtcXc?oc=5",
@@ -6442,7 +6660,7 @@
 "detected_at": "2026-12-01T00:48:05+00:00",
 "collected_at": "2026-12-01T07:43:35+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SdWpXSHpJVGhZMG9TMFh3NjhDNEN2SFZzdVpvQm0ySzBzcWdFZXFTUUpTQ00tUUVqb0tVZlhIXzhUUldZX2RfRHZheUYyN09HRnA4M1Awck9tSl9fdWc?oc=5",
@@ -6452,7 +6670,8 @@
 "pref": "千葉県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T00:30:45+00:00",
-"collected_at": "2026-12-01T13:59:32+00:00"
+"collected_at": "2026-12-01T13:59:32+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54U2czaE5jMHhsLUhwcS1MaXRFZFdtd2JPVFFOVzlsRHFkS1Q5VDRLYUVjTW1sY1l5QTJCNC1uT3BDYXI1STlJWVd3TU1kSlk4Ni1kbFBQSzU4WlVvcXdJTFdjVGpORi1UUVRLdXBlel9mazFxNklEVmhOc0c2aGc?oc=5",
@@ -6463,7 +6682,7 @@
 "detected_at": "2026-12-01T00:30:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aNFR4M2c1OXhsQXBnX25uaG85WHZPOXlCQlJuYzBrQXZQRDUtS1JNZXRnT29tYXBWS3VjWERUY0gwbWJ6Q21TM19HZUpYRmZFam9SM3pFZW9LUnpyd3BBTWFnRllDNy1jazh2cEFQbw?oc=5",
@@ -6474,7 +6693,7 @@
 "detected_at": "2026-12-01T00:20:37+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DOElHWnVuZHNERVNmRWZ2ZUJnY0s2NF9tS1VWUDEwd09FTTQ1Qk1vdGZjTUs4TW0xVUluRjY5czdyTGowNV95bHJyd2hQVnE0WS1HV1ZYdHdENDJDel9wTGxfU0lBWlNuUW5qck1GWDFOZGJUaHEzUE55a9IBgAFBVV95cUxQaXl4dTE4QkEtX1U2MlNIbXpabWhNMHNvWWo2ZUJabHVNek1uby1SODd2dHJUWlpXMUtzSlRnNWNGN3FSM0pxTXBiTWhUZXpCUWNYMWxhYVl0NnZJb2IwM0hxRE5vWFFCT29kVlBEMVBzUmRRekRHN1hYT2hGLURGbQ?oc=5",
@@ -6485,7 +6704,7 @@
 "detected_at": "2026-12-01T00:19:00+00:00",
 "collected_at": "2026-12-01T07:41:04+00:00",
 "nationality": "",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rLWNiTWQzdlRDcldQRC1LRC1IT3VpUGVlWThNUlktTGxOcE5tWVdSdElJNFlRRkpVYTdhMENsTkVucmRHNkNTdWUwZ0VELTc1?oc=5",
@@ -6496,7 +6715,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T00:13:00+00:00",
 "collected_at": "2026-12-01T13:16:36+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNMDM2YzlyOE1xNVBxNjBOU3h4R2xfcjE4NWNkWVdDTFk2ckhKOXZtT0FrenU4a2tGNFdudVlEdWVfeUQ2eGMtbk82Y1NKbUdFanN3WjFocnIyVFdXQmfSAWNBVV95cUxOOGVjOWtWeUJmQkRaOWpydUc5SjhMTmF2bEp3bVBVNjlPRWZ0d2Z0Q0dTYzY4eUs4b0x0Z3Q1SXpHVTRkVklmVmtHN0kxMy1adHBKRXRVVEp0d3FQeTJYczZodk0?oc=5",
@@ -6507,7 +6726,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-01T00:13:00+00:00",
 "collected_at": "2026-12-01T13:16:36+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qRWMwNXBTMi1BTlRaV2p3bTVvcU9EeHJMZmJtczJLQ1U5RURNWWtZRmRxNEFjTmxpMjhwbVNZTG1sN2lXZUt3bTNQQQ?oc=5",
@@ -6518,7 +6737,7 @@
 "detected_at": "2026-12-01T00:12:45+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
 "nationality": "",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JcmVWT3FMVjRlWVV5ZXRpanRUSUZTZ0dRTTVXTXhjaktabi1qc2dnX09SWVRkbFY4SGNVQ0U4UjYzRlRyOGFEM2JRYVFrWk8tSkJBNy1R?oc=5",
@@ -6529,7 +6748,7 @@
 "detected_at": "2026-12-01T00:09:18+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
 "nationality": "",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IRUFEdGM5anZBVExMcmJXTE0xdERPenZ5VFZISFhzYXBOV2xNR2lJb201S2ZmVE9zZVRnYVFyOGpJSUFpdEhoUUlxdERNOHZtaFUybjA3NFhCU1dmbEZ1cEVXdDJvZ3N2RjhDT1R3?oc=5",
@@ -6540,7 +6759,7 @@
 "topic": "横領・汚職",
 "detected_at": "2026-11-30T23:59:00+00:00",
 "collected_at": "2026-12-01T13:15:55+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekFJaEVYdjY1OFNtRFBldzhkTGtLdTlPOHdZeGl1Qng0aW81dDNfYW1YZm1KcHhKdnNPOEU4ZkNGZXN6Qlg0ZEdFLXZvSE9XMFdERjZjTnd4LS1jU01fQ3Z2REVJOXpfUVVkNFZJSEI0bmg4VEJoZXlCWGNEc2c0dkFiaGNXUE1f?oc=5",
@@ -6550,7 +6769,19 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T23:55:15+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44TGpyTDFUbWlhOTBFYmFSdVB5NlZXUnhuNnZSdEdoUUlQRTExbDNHLVdaaGd1R19VTHE4cndGSGF4SlF3dW5RZml5TV9XVVMyR3IyMjNWRjl4ZW51Ul9wOWJmbW9mdXhfenFVdtIBbEFVX3lxTE44TGpyTDFUbWlhOTBFYmFSdVB5NlZXUnhuNnZSdEdoUUlQRTExbDNHLVdaaGd1R19VTHE4cndGSGF4SlF3dW5RZml5TV9XVVMyR3IyMjNWRjl4ZW51Ul9wOWJmbW9mdXhfenFVdg?oc=5",
+"title": "「教え子に性的暴行」ミュージカル俳優ナム・ギョンジュ、一審で懲役1年6月…陪審員が全員一致で有罪評決",
+"nationality": "",
+"publisher": "Infoseek",
+"pref": "",
+"topic": "性犯罪",
+"detected_at": "2026-11-30T23:50:27+00:00",
+"collected_at": "2026-12-01T14:21:01+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrS1NRSC1GOGxqZ3VQU09iYmVNVGdCa2RiUUNzcUthLXhxWWV3UzdjekRGd3Qtd3F4MWF1SVczTVlEQy1ZRnV0TENGUzBsbmc?oc=5",
@@ -6560,7 +6791,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:45:45+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVBfTjFtLWFKUUZwajEyb1FOYWZXMUZBN3dpMkVQclI3QmlpTHNNX2V6RGM3SzJRcHR6OEhiTjdYVGJEX2R3bVQ2UEh1eGtCQnFia3VBU0RPQ1JtYmNTek95QUhET3NCQ1pqb2pxOVVUWnFTMGNsb0o1YUF5STBXNGItZ0NlMTh6dk5RdlRn?oc=5",
@@ -6570,7 +6802,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:43:06+00:00",
 "collected_at": "2026-12-01T07:59:31+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZTVhNTMxT2twYjhvMWpraDNOVDFtTFZoTjQ2WS1rOE5wQldITkxzM09odklFOXN4VmtWMmFCOHRPZ0lNUE9UMUwzamUwTHRXQ3JwTlhDRmZBSWk4bE4temNBcld4UDAtc1hhN3dQdXA5UVREUlVjX3NBcE1WREU?oc=5",
@@ -6580,7 +6813,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T23:40:32+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sWWNBM0RWVUpOS1VCTkZ2NE1zSUtzZ1hYSUtXUVRwVkxZVVoxUGpQQlpOYmVZM1I4amo0Uk1uSF95X19qQlB4NHNOX01ic0U?oc=5",
@@ -6590,7 +6824,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:38:00+00:00",
 "collected_at": "2026-12-01T07:42:05+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWNHNTlVTEszVEhrQTM1WU40a3d4ZFNnMUZOdWhWR1JvbElpc2gtcy1LajVscGgzY0p2M1ZCQTlyaFZPVldWMlpYRnQ2MjN3a0RwelFRWW5UcVZ5b0wyY0dDR2NsZ0l3QXF4SVVTMnhaWk5SMjZXM1JicXFpaW9NcTlRbHlTbGhsTzJtdHln?oc=5",
@@ -6600,7 +6835,8 @@
 "pref": "埼玉県",
 "topic": "放火",
 "detected_at": "2026-11-30T23:34:46+00:00",
-"collected_at": "2026-12-01T13:27:09+00:00"
+"collected_at": "2026-12-01T13:27:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVG1rUEVmWXhXUm9ycDI4MUR6MlY5dzBvZWhDajF4aEpfcDUyRXozazVxYjhpbFd6UWNnM3M1ckFfZ3BpclgySml2bEdWMTZkVHQwdFZRQUxmdUVsVlE?oc=5",
@@ -6610,7 +6846,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T23:34:03+00:00",
 "collected_at": "2026-12-01T07:59:53+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ndEpEbGE2UWhVV3lyUWpZZDc0RkRkWU9oUnpMdHFUT0FNcXhDZ0dCZmRHVENQekt2b1dZMHpxVWFMN1dSU1ZfM2ZJRkRzUXMxVWZHSEpB?oc=5",
@@ -6620,7 +6857,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T23:34:00+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxORUhNNnpOb0hVOVc1Yk9BekFsMlVwdG9QQ1ZCcHpwSmVHaExZRkpKSTBYbU8zQ3RoQi1BTnZLaVhSaEgxaHNaN1BRVkpqc2k1MUg0S1pJaEQ3WnJNaUJTXzhzejFxRGlHYUYwdUZ0VFc1bHBCQ1c5UzJ4MHB5czctaWxlTDg3QzVMdHhuQVczWjE3YmJWZUdBb080Vk4xR0VMU0RTdzMweVR2cGgtUk5QTFM2ZmpBaDlKY0ExMmVjMWN4em04azlmaUtHUTNzdzdmdW5NazFkLW5yaXVxU1NRYjAzbGgwcEttM1phVUFqWW5ZaFdwTDFjemdzX2Y2ZGhUT2syVjFaSzROdkhla0F1LTNaUnBveWlrWnRkS09TM3dJTXBkQXFjQlFnbnMxQUVLVXI1OEY5LVI4T2dRbXpQSnJFU1Y3blBVRzVNWk5kNk5uNXJfcGlObzFtM0MtSFhvYTVOMWp1Z0pwWVo2NThlNkVOQVZRSHdjT2pwQk1nalhCUGQtUEVpX3diaVQ0UQ?oc=5",
@@ -6630,7 +6868,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T23:30:00+00:00",
 "collected_at": "2026-12-01T07:43:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeE1HbEF0di16dkpIcHE0SmY5d29fZ2tKdk94R2dUSDFzQS1rUkpsUzFLcHRtU3FvN19meV9jenkySHJudXZCMnpXZXJEUnRna1dVblhhRUY1TnRuSTd1YllyZzV3UjBsQ0JGdjNCeE5ZTzlBT1U5S0pUbk5Dc3JZYVkzUmItaHhm?oc=5",
@@ -6640,7 +6879,8 @@
 "pref": "",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T23:26:53+00:00",
-"collected_at": "2026-12-01T13:15:49+00:00"
+"collected_at": "2026-12-01T13:15:49+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWOS1HWWpCX1NUVVhXMnQ3WFpDX2Jsb1FBVkxXdG1aSmpGZzg2bC1hdG94UUhRWTdGSWNwamhyY25ZN3hhdjQ4WGhWTzVXQVU?oc=5",
@@ -6650,7 +6890,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:25:00+00:00",
 "collected_at": "2026-12-01T07:42:05+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wS1Q3NWtjblBpWThYT2hUZmtPSk1HRk5Ka0Q5UWd0S2JZbG5aYnh3ZHZ3UGx1amt1T0VaZmR1ZEp2ZGtWakxJUUV4a3F5TUdQa1d5VE1JdzkxVEk5R25Pcm5XTk9kUjk5SW1taDROel80Vlk1aWpnMjJhaFoxdFk?oc=5",
@@ -6660,7 +6901,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:23:52+00:00",
 "collected_at": "2026-12-01T07:59:31+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPVjF4NEtBaVVXZk1VRGhGaFdsRHNURFVpOUJ3bTdBUWxmNFVWY29SUnNPa3J5clVxclYxUEVqTy1RMml2UVl4QjFrbWw4QUlGVWpMLXp2YnRUZjZ4OHRwVjIyVU8xRER0Q3M4RUg1QXR5TVRQeUsxRkdQYVFvTWtPNzk5LWRRaVIySzYzTXJrZ2pPTmRVUllic0F2OHVXMjNxZ3pDQmk1VVhCWWx3dzM3U2NzTXh6ZHByZG0tNTlxazN5YUlLNWVSRHROd2FLSGZFMjBhT0JOOUxaMi14c2hydWMxN1NvWV9tSG91Q1FzajlLOGZVckd5d3EwQ3E5VHFHWWpnbC0zcUFGaFV4MnNGanQ0UnlfOE1udDdpVTRPZmJzY1lxUHpIR2NQYlVzOGxSZ0w1YktBUmFRSlVPaWhVSXNyX0RiQnlxQjYycGgyQjhJOWVjOG1Vd0VnVGZLWThWclM1SWI5SkN1dmlXaFg2RTZ5bkVxSW8tNEYzS3BJZlF0M0tzaGRFWTFTYjh0dw?oc=5",
@@ -6670,7 +6912,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T23:23:00+00:00",
 "collected_at": "2026-12-01T07:43:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RaVdYNDdPS0tPR25mYnRpYmVPVzNtam9yR3Z1YldaM1RCc0JITkw1OERSeVJfMEJSdjhTNERrc1V1RmtxcFhCNUVUa1FMb2xXcmo5djBxQXRCakdPa1RXQnBDalUzeGtl?oc=5",
@@ -6680,7 +6923,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T23:21:00+00:00",
 "collected_at": "2026-12-01T07:42:05+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nU2xNRFZqZjY4TW5XOFZBQ1M3SWNwOFJhblJNRHlKVEVtV2J1YnNHU09acEg1MjRvcVVaM2pmSzlpR21yb3I1MFZHdlF2WDFWYzdWUUNQZw?oc=5",
@@ -6690,7 +6934,8 @@
 "topic": "放火",
 "detected_at": "2026-11-30T23:16:00+00:00",
 "collected_at": "2026-12-01T07:41:53+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uU3JtcFJ6a1hZU1k5TmhTZ0JFRWxQcnV2b0EwaFhKRGVvNENsZkVQWXZCb0xwMGdJaFFBeTRIRWVPb3Q0RFVKV3JQNUZHOGlMbk5QemtpSkpvZGlHYU5j?oc=5",
@@ -6700,7 +6945,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T23:13:43+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NUUdPM3VRZ3dVYzZFN0NRQmxweDlvaU1rdWY0WmdxeXhRZjZ3Q2Vqc3ZlLWxGZlIzSGFhZXgyUjVyRWxIaGpyV1hIaVluSkJWUE1UdFl6R2QzQ0VfSGJ3Q1pTQmU4VWZGZTBoWUJB?oc=5",
@@ -6710,7 +6956,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T23:08:25+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZl9CMnA4c2gydS1kT0Q4UEhvSk5PelphZWhVY2Q1NC1jUTFPMGZxREdUT2MweHhfbGNDbkZuaUlFWTJiYS1TU3BWZFRFVWJSRG8wbHRrTG5SMlJXM2txQW5EVlZKRFFYQ1FiTWVJZmN3SHN1Q1p2M2pqeWxaczBpOWxOSDE4UklCS3VfR9IBjAFBVV95cUxQZl9CMnA4c2gydS1kT0Q4UEhvSk5PelphZWhVY2Q1NC1jUTFPMGZxREdUT2MweHhfbGNDbkZuaUlFWTJiYS1TU3BWZFRFVWJSRG8wbHRrTG5SMlJXM2txQW5EVlZKRFFYQ1FiTWVJZmN3SHN1Q1p2M2pqeWxaczBpOWxOSDE4UklCS3VfRw?oc=5",
@@ -6720,7 +6967,8 @@
 "pref": "千葉県",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T23:04:00+00:00",
-"collected_at": "2026-12-01T13:14:25+00:00"
+"collected_at": "2026-12-01T13:14:25+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkloNE5UeTltWm5yME8yV2tTVWR3VXpPaHd6cU9ST0hZeUZ5NENoOGZqS2JGMmdvT3BiRXJVenRlanVPbzNldjcxMjQ3dE9ldEFzYmJCa1ZyZVRKb1hTZkVwMVh2Zk8ta3pfcFFvN2toQ0ZhNGx1cVZUVF9rWXBqZzVQVVhBdFpGdnVDaDJIZ3U1bEdkcGYtbEZGZzVocEdmUC12clNCWjEwdVNaalVnUUp5Y0JuNXBtdzlxc1lCRDN6Q3RDbmFYZ1Z0REJpZjVZbnfSAYABQVVfeXFMUE84M2xhanhDSUF0cGszVnBtelMtMDF5eEt3c1JUaVlXOHpzU3VfeF9mUnVrZW05aVplblU2QlVqTUZ5UGFSMkk1Z0F0VTRUeFQ5VHZXUWJFQTNIekVQNjVxcExsZExxaEdpTDVqSTlpZ2JNVVRCV0JfcHlybVRVemI?oc=5",
@@ -6730,7 +6978,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T23:02:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jd0pyY2Zsa1RVSkt3QzNyWVQyanhkR1VRaFlGTVdGdVptR0lsU3d5WEhSUVEyN1pZZlVrUDNnVG5wWFhKa3hIWlczSWtJS2VPNXpoclJsNXBJM09OUFE?oc=5",
@@ -6740,7 +6989,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T23:01:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4OVRHNnFVTVFSalNUYTJ6XzMxRFVfUk9aVGpGNDM4VDhmOHBSb3NrSDJwU3JRSzB1MWgtbVQ3YUhEZVlKenBrS1V3Q3EwZkY3Y3B4QXVmUQ?oc=5",
@@ -6750,7 +7000,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T23:00:00+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83ZGdfaTZSdWRTN3RDZ3VwTG9XdDVJRXZwQi1HZWtLdWF5ZHRUdWQyWHFxck0zN05JYmczRDFQUmI1d20zTjF4U2tvTUgxVmhIMUZRejlyanV6dUJFZG51c0Y3U0pIUU1BaUk5bjk4ZzI5X2ZnbHprbnRUd040ZFU?oc=5",
@@ -6760,7 +7011,8 @@
 "pref": "茨城県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T23:00:00+00:00",
-"collected_at": "2026-12-01T08:16:41+00:00"
+"collected_at": "2026-12-01T08:16:41+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BTkpINTByZEJ1Mmd1SzlFeWRIbWFqQlJsc0wtd1dETWdzanZrcUFlRXgtcU04U1dnYVFvVDItREh1bGNfOWdyOEx1M3M2Q2RPR0NiTzk4YkdBUDZaRmNEOUQzMk81MkNZb1E?oc=5",
@@ -6770,7 +7022,8 @@
 "pref": "",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T22:55:42+00:00",
-"collected_at": "2026-12-01T08:32:39+00:00"
+"collected_at": "2026-12-01T08:32:39+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDQ5V1pRaXFRaGV2QmgtOGkzUmRWVFU5bTRCcUNfLXRvMTFQLTJHNDc2b3k2TlUyM1Y3NVhLNm1scllIbHVRdHRDeXFsRUdORWhkMlhiNjNhQXNBWGFoMDk1bzJVcmlPSFBOR2FwYzZqbzBmSUl2QS1MNF9qTDZ2eGRkeTQtNHhDTzdraWVB?oc=5",
@@ -6780,7 +7033,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:47:55+00:00",
 "collected_at": "2026-12-01T07:45:44+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54ckdBV3lGUVVZMXV4TXNEZ3FJSGtnTHVla2F1dnYyLWNfQzhBRlM1Slp4V090eVUwU2lGcXVZV0tmN1AyeHVFaFBWWQ?oc=5",
@@ -6790,7 +7044,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T22:45:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aS2xKTTgxbG11Wmhpa2FTMUU1eWY4YWgxZWs0Nzh6R3IwTVhjTzhYUkQ2bmM3RVFqa2hJb3hpWE93bHJkNWstWXF1LWR5SlBpT0RlanFERlRBYTdNMUV3cEhn0gFiQVVfeXFMTVpLbEpNODFsbXVaaGlrYVMxRTV5ZjhhaDFlazQ3OHpHcjBNWGNPOFhSRDZuYzdFUWpraElveGlYT3dscmQ1ay1ZcXUtZHlKUGlPRGVqcURGVEFhN00xRXdwSGc?oc=5",
@@ -6800,7 +7055,8 @@
 "pref": "岡山県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:45:00+00:00",
-"collected_at": "2026-12-01T13:16:36+00:00"
+"collected_at": "2026-12-01T13:16:36+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ybUdqVmIzeWF5LW5UQ2stRTJEWmFFSXNJdENKTTEwTFlyYTlPcFo1SmhtOXVlYjdvbVpsdjVLUXFkNGtwcEdPbWdYTjVYZw?oc=5",
@@ -6810,7 +7066,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:41:00+00:00",
-"collected_at": "2026-12-01T08:33:11+00:00"
+"collected_at": "2026-12-01T08:33:11+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XNXJoRlJ3MkE5RUpscFphMEZaMFM4NnhoM1A2Q0NnYUNWYS1hZEJPVC1rOFY5UzZZN2pza2piM0RPZkQ2NEh6WXhYMHF3NDYxV3B0dg?oc=5",
@@ -6820,7 +7077,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:40:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lcWM3TDJXVEZwUmFpRDFTeEZ1cEpFWmRka0VTeUdrblEwcWdITVhwREtEb00xRE1kSW5Kb0ZVc1dDaEx2NF9xZkdySkdLZmpVOUhjTkx2T05yVDZhMmM0?oc=5",
@@ -6830,7 +7088,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:39:00+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFF5WHpKR2tGWmpsMGFaQkJ2clNZV0huWlVMM29reC1FVU5QUHpXNGg3blNFcEoyaTVHWXRFcjFhSXBMTElWaWxkbTZvRWE5bFZlX0FpY1A5cm84eVo3TGpUTlNyNUt0bzdSQU9va1RRelotU1VpYThoLWRwUWgteHl0YkVtQi0xZnVpd2hB?oc=5",
@@ -6840,7 +7099,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:27:15+00:00",
-"collected_at": "2026-12-01T13:27:25+00:00"
+"collected_at": "2026-12-01T13:27:25+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OZk1wc1Q3M05DQWpVRklaMjhpc05VTm1pRjJ2U2sxeEtKd3dSYVdUSDJXZ015VlhfbGV2WkRKTmpyMEM0WUJxSDFUZU9WRjZFR1lCT1hTaUZQVC1fRTItWFFfM3Myc1RTQTlOa1dOeS1uYnNTQ3d1N0RaSDc0LVk?oc=5",
@@ -6850,7 +7110,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:17:45+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xb2FMMk0xLXdFZ2JKQWRaSkhvQ2hVQ1FMTEoxVlV1UDBRMjhwLXRTaTJVeGREMmhUNFBYUkxIcmtYQ2VBWVgzSkREWHROSVRPY2Z6OVR0a0xDX25vMjZvcGhlZEFfVEE?oc=5",
@@ -6860,7 +7121,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:17:06+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZnpqTHBYeEUxR0FZMzVzSFRQbm5fejd2QldVQVpMdTRhakxXM2FCRlpncGQwbVlKR1NuNFhuZGsxUzZEYm1udzZhZU9uQjY5UVllY1NXTThRajRHTTV2ZzlMU0QyQWo0cUNlQ3FhWmU2c1dxcXZkLWZMZjRSSGRxVTJra0VuWElaU2g5cHZR?oc=5",
@@ -6870,7 +7132,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:17:06+00:00",
 "collected_at": "2026-12-01T07:45:44+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zN0RlVFU4cnNUV2lpZExKSlAtcmw2cXBXRU1RNnEzMTJTOG9mM2gtcWJwdE5xWHktcXhSZ0RvUEIxdE1EV1I4SWktdXM?oc=5",
@@ -6880,7 +7143,8 @@
 "topic": "放火",
 "detected_at": "2026-11-30T22:16:41+00:00",
 "collected_at": "2026-12-01T07:41:53+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MMmNxVFpLcjc0WGVjZWJKS04zY3Fpa0JxdC1oaW5HY3RQbjNLVzFacGtIbGtlWEJvZWRNZ0ZrWW5ka2o2MFZCeVBFOA?oc=5",
@@ -6890,7 +7154,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:15:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBQTdaM1hWRmtvNmtOeUhhVDYtbFhVV1BiRnJrZC1WN1dyTjFwMmpvaElWS3NUQW9XVXpwc3hCVWF1aksxVHdfdDdSZklkdTNlY2FaZ093MWlLcTlqTUE?oc=5",
@@ -6900,7 +7165,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:15:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NVTl0bU9IY3JJdjFqa09TTU5FcGxMdXlaaVVpdktfdUNrMWlMVndKQnlpeEUzMHMyUzhGcW9ELTZWdDgzSzJzWGVha1JJdEFrU0pwM3VXek13Sld0WlpqY3F4LS1wWlk?oc=5",
@@ -6910,7 +7176,8 @@
 "pref": "千葉県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:02:34+00:00",
-"collected_at": "2026-12-01T08:16:41+00:00"
+"collected_at": "2026-12-01T08:16:41+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uTG1NODVvZ281V1U3SkQ1UVptUWdwdkRSc2ZzU0pzQUVaUENIR015NTNmNzlKdTZOSWhCRGp1cHdjVVF4c2t4dFh1TXgzWk5Pa2dXV3A4dHRzbThKZGRJZVNYYUROR0YwdkdrZ3I1R2QzWUhEZUF2VW9FX1ZkU2M?oc=5",
@@ -6920,7 +7187,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:00:37+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xaDZhYWh4N1ZzNUZseHo4NEN5SVBHTEtCdlRtZ1A4NjZ2NVJZU1lSUER1cUJSX1NhZDAyXzc3RXA5UUhxSUVqd0M2YlZkd0taRk1rSFFReURJN3VjeGEydHdUTTRHbkE?oc=5",
@@ -6930,7 +7198,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T22:00:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CWm91QmFmZkNSUnZha0xIdG9aT0dzZ0FEUVNvMWVEaW1TNDY4R3BVb3FRM1N2Q09VTjVvTjU5c0thYmxxM1RLbDNfSFdOVDVIcUJjMXJiOE1GS0draS1landOZ2EyeFF2anBScW9pbUIwN0JjUmJWR0hULTZRRVE?oc=5",
@@ -6940,7 +7209,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:58:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlNCNDVPZGRWU0ZvaEpzeFBzQzNYeHExVG5FU2ZtbS1oakhwNXhuV0EtV21YQXRGaGZTTEZsazBvQWltUVJNcjFHbmFUdFE0OHBZM21LenoxMFVFTVlKWlV2enVSRTl5TVBmUmJPc1lfVXZBeGxjcHdMVm50NzlVb2NJaURSR2JJc3c5UTVR?oc=5",
@@ -6950,7 +7220,8 @@
 "pref": "大分県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:54:27+00:00",
-"collected_at": "2026-12-01T08:17:40+00:00"
+"collected_at": "2026-12-01T08:17:40+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xMThJaEoydW1LSEpkT01aTkdQMTRBbWIzNmZ2ZmRnZlpWMUVEOFloOElZT3gwVFllTV9sTEZwZ3BScVNlaHRna0NSRDhhdlY1T1NkVFRRV21WRUgzNlRn?oc=5",
@@ -6960,7 +7231,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:54:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "http://www.shikoku-np.co.jp/national/social/article.aspx?id=20261201000033",
@@ -6970,7 +7242,9 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T21:45:00+00:00",
 "collected_at": "2026-12-01T06:06:42+00:00",
-"nationality": ""
+"nationality": "",
+"source_url": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Za09ZWXYwczhvVTlHN25ZUUpPM0YyY0M4T3pSdHZ4SUczWERkVjBZSEdDenFOV3Z3dnpSb3dreXFqS185LUJ1S3Mtd013THZYU3ZxOC1fX0FJMllZcE9SSS1jblVnRkFIZGpPWnlQVi1kbnlNSVFlTldka3RWbms?oc=5",
@@ -6980,7 +7254,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:37:19+00:00",
-"collected_at": "2026-12-01T13:57:37+00:00"
+"collected_at": "2026-12-01T13:57:37+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LVEJ5bk5Nemc0MWVGU2JVbk9jTWgtZDdTNC1BYmd0LTRsVGlCZkZlMHNva1RKNWlCSE5mcElsSmhxRno3VnJPY3dZQ0VaWTlFbVRnWDBPbUFnQThscl9UVnIzazBxZzhtY2xPdEN5dTRFbkhyUFE?oc=5",
@@ -6990,7 +7265,8 @@
 "pref": "千葉県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:34:22+00:00",
-"collected_at": "2026-12-01T13:14:52+00:00"
+"collected_at": "2026-12-01T13:14:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBETmRtTXBFaWtCcVVRa3prTWM0ZDhDd1Bscmtkd3k5SkswZ21LWk9PdlhTMHRlWEp5eDJJd2JRMzRtN3RNT2ZTRGc0bjRMQQ?oc=5",
@@ -7000,7 +7276,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:31:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93UHRTQnBzZkN3TWF3X195RVBoR3lIN2x0aEZQY2ZkUzNkLWpyYXlxWWdrZFJvU29RaTNkbnBUdmVOTkFXakdReS1hUElyNG1jdldsd1NoOC05Q25yb2Y4OGNPb0ZqdUpEZ0Q5OUJn?oc=5",
@@ -7010,7 +7287,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:26:24+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JQ1F4VlhscFF5RFZ2eUZsNUhESGNRanp4UHQ3VG1nUVFpbklXT1lpWE5TdFoxU1FYN1dOT010VEtKTDJuMGpqV1hLZ2dRdG5kaFE5clRERmhhV2s4R2JqV3NmSTlHM2dPa3VoeHJMdm8wSGxvX0ZvMk0wNEtxNzQ?oc=5",
@@ -7020,7 +7298,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T21:22:30+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbnhJbEtIczh6cmplUF8xdWVUdHI5SGM2LXpESVRISVdjZFZ6bVF6UmgxalpoMVJWdkFkYWpVVW5iUkJPTUtwOTgyZUhWQnJlYnhtV0ZCR3Azc3dzWWpoQU02Vk8ycG94M0FCWEUtcXNnSmNSSVVCdWx1MTVhQXZmQUQwTDhlTFMtU0wzQ0hR?oc=5",
@@ -7030,7 +7309,8 @@
 "pref": "千葉県",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T21:22:30+00:00",
-"collected_at": "2026-12-01T13:15:49+00:00"
+"collected_at": "2026-12-01T13:15:49+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90cC0zZmFDdURISDJNZHFaY1J2QXdneDZqRW9iek9qM1dDYjlHNnVzWno0cjJ5dWRnZlMzem9JeFpkb3oyTUV2aDJINFRGZw?oc=5",
@@ -7040,7 +7320,8 @@
 "pref": "千葉県",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T21:22:00+00:00",
-"collected_at": "2026-12-01T13:28:49+00:00"
+"collected_at": "2026-12-01T13:28:49+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSFBDTXFUdHdRM1VsZllKVnlnYWNraFo1eDdPWlpFYmRWVHVnVUxXZ0FwOVd6OFd5Z0dFaHVEV3l3MldRWEhTcS1iRmpNQXk1?oc=5",
@@ -7050,7 +7331,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:18:49+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0FKZGdkSjZwZml3V2VxWkhPekZwazZ3OU5wMFlnb2hhNVRkcjZGUGt1dWtXSGhaOFFZSHpKV3FWaUlrRkl6U2ZvV2ZCWk11M2toekhaZWRoYTF5VmFIeWl4cWsycWg3ZlZ6OWo5bVdOMXBvZ3JrdnhReTdpZmxxNlhNVEpRcS1WTjZTZ1Fn?oc=5",
@@ -7060,7 +7342,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:10:54+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNa2VKSkJLV1JMbVFjQUdfazlRb1ViQW9XanN1VW9rZFdCdDQ0cVhqWnBmOVB1aU9fRXp2ZWVLT0thbm52VGZ1a3NYOGsyZTZud2taZDRpTkdUSC1GODhiTTFFRmFDZTlSMEZWbUU4VVROMmZVQVE?oc=5",
@@ -7070,7 +7353,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T21:02:30+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVHo4eFpnX3BUMnF3OTNIZ3FKMWVXdUtIcF9VY21jNGlDbDFxNGJiZ0pxZ0JfcFpsZVhQX0d4WEU4ZUNRb2FQb0dWYktxNEJiUlRraEkySEJZUkdXZ1RZSlU1TDVHMkRIU0lkblEzNG4weGhpVTVVTVNBUF9XWGs?oc=5",
@@ -7080,7 +7364,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T21:02:19+00:00",
 "collected_at": "2026-12-01T07:41:09+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDZMWURZZ2Vibk9zdVpDQW5fd0Q2T3lfRkVWdU10N3hyN2NhQzczQlVSRWZpQ2VWdFBpOFZDZkFkQ0NMLTB6MF9jZ3BfcEV2cTVSZ1lNcWxORVVWUzdhV0k1Q0hIM2hkZUozZHZiZkR6c2FRZ1kzbGxEalNTRV9WR3VDX2VaaDN1QzJFUW1n?oc=5",
@@ -7090,7 +7375,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T21:02:19+00:00",
 "collected_at": "2026-12-01T07:41:09+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GUndWWXlBQ1VUWGtFME9tYzJ2emFock1xaWtIY3l3TGZLRlZmVDdqcUh1cXRfS1pmUTMtbml2Y1VOWnZEb1ZNMWt6LW9BQUNmV2kzTzdHeUJOLXVGZXh0TEM3TFppZEgwN0JYdWtxeHM2ZGtpLWpxcHZFd0N6Vlk?oc=5",
@@ -7100,7 +7386,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T21:00:40+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUndlNmtfdUpQVjZIRVVFSTBuLUdzcGxkaUZyUEdVTS1HbUMydEZrMkFmcDd1S0ozXzltUGtVTTQyM2VmNmgzS3NoSWlSY0p3TUU1QTh6R0FlcFB3eGhkWXYtajRtUkFlRmM0VmVJZzdaZko4YnZKNFctRFNYMFFpZFZKNzVSdGhTWDlr0gGLAUFVX3lxTE5Sd2U2a191SlBWNkhFVUVJMG4tR3NwbGRpRnJQR1VNLUdtQzJ0RmsyQWZwN3VLSjNfOW1Qa1VNNDIzZWY2aDNLc2hJaVJjSndNRTVBOHpHQWVwUHd4aGRZdi1qNG1SQWVGYzRWZUlnN1pmSjhidko0Vy1EU1gwUWlkVko3NVJ0aFNYOWs?oc=5",
@@ -7110,7 +7397,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T20:48:00+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yQXpSSDVyMXVMRU0yNnZHZjJoZ1JhTjF1OWVVbVFMRDVfeVpic2JESnpYNWZPaWpNR190dWdYaEhkNGM5UTV0ZGpIUVcwRmdnVHZxYXhMZ0dwczhwVGVCM096amRkVUdVUTVxVNIBckFVX3lxTE9adF9qZ28zdHZXU3g4bnpkb0ZfN1RrTDVPNVlqdFF5Z2NveXdEeWJXNnpCaU5GYVNJY2lZWnhMYWJiUThaaHZyUjB3bkNyX0hDb045YlVHQWVxX0duN1llc1BoenRqNk5Vc3FFb0tfWmwtUQ?oc=5",
@@ -7120,7 +7408,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:45:35+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaVcwRGZ4TlBHYmF2bUlaVG5wbmJzSVpmWnBVcUhuNVYwc2pGbnhFSDlLU2NxTER4eVRjOTZXc2VvSUVrTndRTU4zc25EdUotYzI2Z2Jfd2FPc3M?oc=5",
@@ -7130,7 +7419,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T20:42:58+00:00",
 "collected_at": "2026-12-01T07:43:52+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wSllDTDFJa3pRUjlSSVhkaDU0N3RUZVJOU3JqbTIyc2ZTVHVUT0dGX2Y5alVkSkFZV096T0Z2elllZUhVZ0xnNjR5b0NvWFBsRF9JSmc5RFdISDNZU2NMUDlxQ1d5MUpQUUxFOG9pdTg1T1lOS1Z2eTAtOHVveDg?oc=5",
@@ -7140,7 +7430,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:42:16+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTkNTZUQ2dnppamU1b2FhV3Zwbkxxa2xFMzNXYTE4VmZwSzBGU2RCZ0JyTElEeGN4RVRsRWtZZURZODhxcEVVTmIzaTdHbjVhNkJqTk9SWmtBTUQ1dExKXzV1RkZ4N1dUNXFzVGhB?oc=5",
@@ -7150,7 +7441,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:41:35+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82NWJGalpqRy1IbUp6YUZ6Rm1UcUdwM0hYMzltZGg2OERia2Mxc2hTQVduUTAwTTJwMDdFSmE2OVlmRV9ZN3RfaERxVG04clU?oc=5",
@@ -7160,7 +7452,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T20:28:00+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWcEl1czZTVmcxTEVHRGFGUVFBMFlXaXlINHg3RmpDRWpjRUJkQl9MM2VmWUdRYXhoZ08tNXBiemlodVZaTGszVE90ZXdiVXlrd25JblBn?oc=5",
@@ -7170,7 +7463,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T20:20:00+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZEFHbmpmeml2UTVxaGthbzY3SHRqeFJNOFZIU094Qm9tYzJtQjAzMTFQU202djRSWXV3NDhwd1QzRnV0d0lkaUpqWTVtZjdlSHVQTHh6MlA2RmFad2FQZ3hXaVpjR3psWHM4Y3VHLUFPQW1ZSzFIUk83S1NMVWM?oc=5",
@@ -7180,7 +7474,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:15:06+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvazFQZjdSQzhuYXQ5ZVhyLVpQS1phUk5makhtRlFZdzNvYTdKRG5mdl93azgwam9iQWVBRXRmQ3FKMURaVEg4WS03ejJzOHFyV3lCOA?oc=5",
@@ -7190,7 +7485,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:15:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LQnV3ZTRubUxza0hoaHYzNlJyaFBQbHF3b0RZbnBxM255UmtsNWtoQjF2TmR6NzdYQmxlS1dwY19odV9pZnFMX2dJYVdEWWVFdzFnRzY4RmtCSWlad0FLRjloNy16WUtMZlY5bWliaUxKT1lOQ24yVzdFc3FJcXc?oc=5",
@@ -7200,7 +7496,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T20:01:34+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54TzlsUkFNZURob1NoMUxLbXR2Z01vbFlxMGpwbFlrM2gxb2JVTkQ5OHpwT2d4Ti1KVlZ0Y0ZRd01BT3dNUnF0R25mNU1yOS01R3E4Wjgxc0ZrQWc?oc=5",
@@ -7210,7 +7507,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NbFcyd3d3TXlDeGJjdE0wSmJwSFFaanFGVF9WaEVhX1I1UlBQVlJJbkxBTEdWanV2Q1FDRzBkWFZyOHlycEQxX3QzdUt3aUNPbVBxVXFKclFEeDg?oc=5",
@@ -7220,7 +7518,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ya2NFaHR5blFVeG9jU0pIM1RHaXZGMGU2T0o1SlVJeVcwSndma05idWlKUDV5QjlaT09ha2o0dUtqQzY3ZUNsVkFVNkYwMVBNcWFsTUpIbGgwQkEzWjk3aEo0NA?oc=5",
@@ -7230,7 +7529,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52NUxLNlZDMjRtbFhraGlhOGxHM2xZQll2dGdGdG01ZG9ZS1RzbU1TTGJfd3VmLS15Uko1dEJSZ3BQbVQ1MndkdDg0dnM2Y3duNW4wSFFR?oc=5",
@@ -7240,7 +7540,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XdDlocHAwQ1l0OUhZYlA1akNRU3c4X2N0XzNNbi1ycnVuZU9pdEtvS2FKUFRTUkZ6cHRfd2RlbExtajhZS05kNURtbFNBOWttcEoxdXk2UQ?oc=5",
@@ -7250,7 +7551,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43d3FuN1U3VkhVaktmcV84NF9RaWZhc201N01PMEMwWFZwMFZXMTZpMzhCUmlPZWo0ZmhDdDV2U1RNMTNDaDZWcnZVVWFDOHVNYlZwTV9OaUZkZnM?oc=5",
@@ -7260,7 +7562,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:00:00+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KMEVGOEFTbDdRUUJUc0ZEWXV0VU1udkNCNHRtNkRkVzNHVEN1SkEzaU0yS2IyTDRVeVVrR2doS2ZWV05oaHlqaTh1a1pXdnBoSTF4bEx6NUw0MG55YUtuRQ?oc=5",
@@ -7270,7 +7573,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T20:00:00+00:00",
-"collected_at": "2026-12-01T13:27:25+00:00"
+"collected_at": "2026-12-01T13:27:25+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84bEpRVGVnWFFnSmRERllMbnNpV0hWR0NWalR2SlZFNC1RbzVmZnVLTUlPUnpsM3BGQmxrU1FveEZyMGpLTUZVVUxSSGhfZnN4MkZBVkQ3SEp1YzdPa0tj?oc=5",
@@ -7280,7 +7584,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T19:50:53+00:00",
 "collected_at": "2026-12-01T07:40:30+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84OUN4NDB4N1h1ZzA1MEFxbU1HNHdJS2pIRC1ZOE52Mlc0eldfOHdaTDZZXzhITDBNc21CMUh3V2RDSnNhekpZWWQtS0dWenR6c1hCOHhlTTVtVzdKdXBobDk1ejYzMW1JYkpCY29CSnhEeDZNSzBsMTJiRTdtQQ?oc=5",
@@ -7290,7 +7595,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T19:19:23+00:00",
-"collected_at": "2026-12-01T08:16:52+00:00"
+"collected_at": "2026-12-01T08:16:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHOVl3T0p0ZkNDUEZFVTlkYWxpLVAxcDJ0RzBZUlBhazRzaVE3dDdqUDlXdW5YWmdYRFBlT3Z1SzJzX2xodVVRUDdpWmNHUVdLdllYLU5KZUpodw?oc=5",
@@ -7300,7 +7606,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T19:00:00+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XblJsbWxzRG9MZVllalZUSExqSWNBa2VpZ3N6VzE4R2F5WG9iZV92SUM5MW9HeTgtTlVldnBFOFRsdVV4a041Ml96VVBQZFFnYTVnNmcxQVB2YUE?oc=5",
@@ -7310,7 +7617,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T19:00:00+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GcFdqamItUWJjalR5eEdBX3FfX0VGc3BnaXhiNEVRVkpHVTlNMzIza043eGJrUy1QSEM3WWMxZlk3S3dKUFptUWM0NXo3WFNPOUhQa3lrQlEtMlE?oc=5",
@@ -7320,7 +7628,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T19:00:00+00:00",
 "collected_at": "2026-12-01T07:42:21+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QSy1NZE1DeExmdjhQUzFlakltZEFaanJqcUpKZUg2ZkY5aklISmNRTnp1OGtTOVhib3B6REY5Y2VNdTF1SlpKWVdrbEhCOEZqVThONFdDRDNNUQ?oc=5",
@@ -7330,7 +7639,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T19:00:00+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKaURGRzRhdUxmbDdTZHlEdVlqV2M0X2xwZ014YWVIcHJVcW1oUVktMVNMQjQ2bW8zTWNCNUVmRGs0NXJKWkRDaHViNm00NnRjbHd0bnhaeVVsQQ?oc=5",
@@ -7340,7 +7650,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T19:00:00+00:00",
-"collected_at": "2026-12-01T13:13:24+00:00"
+"collected_at": "2026-12-01T13:13:24+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalhkWUVJbVRpeklpLVpjYWdQbWZwQXlTSzNWSmd1YkYyWnUxV3BpcEJXdF9qSXQyUVp0VlN2T2k1TC1EM2ZVNUpsbExHQXhGT0lQeFNqZVVLUUZodW9hemNzNjZ4NmxHbTNkWHZWRUlmczlNU2RZY2tSR1VrdGpUMldPX3pLdkNjQzFOUkU5bkt3VE9nakJLREFNZ0VRZXZxRXV3QU91LUozajJjTjJVOUg0c0g?oc=5",
@@ -7350,7 +7661,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T18:32:09+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjZ5NEJzNlF4YkZzT2M1X2JITkt0MnJCOFhqYk9rcjFIMDJ4QmZoMnVia0lUU1FubFRMSTRGdklfUnN2U2ptclRkSTd0V21IQU90RWxwcm4xaE1pS3I3OWRRUE45SXVuU0dZeGRWSGwwOUhvZW8zLTNPMWhMVndWcVItTlJuNTQwN1ZTbzdmX3NjNzJUcU55QkhCaUN5Z2s1Q2pMUXB0d0RxeUxFUGNvQ29nQlVSOUY4U1pR?oc=5",
@@ -7360,7 +7672,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T18:30:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SSEw0elhwXzh2aFpRbUxxNDRXbDBrcFI4VDRGSFNUcUM2c2FLcVpBeE8tRnZYd0tBdUQtelhEMlZ6SjFkZzFUOTZjWTNWTndNNlhuNldvVTBiM0VWSlJwYnFubTNkZnVzUkhOYVpSRGlWblVr?oc=5",
@@ -7370,7 +7683,8 @@
 "pref": "京都府",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T18:27:37+00:00",
-"collected_at": "2026-12-01T08:16:52+00:00"
+"collected_at": "2026-12-01T08:16:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDlUY3ZTWVl4OEUzVjlRVjRINWNpN255TGtrU203dEFiajJtUU9fSnRWTlo4R3VfZlREVldRR0daQW96YnRaSkxfU2JQdWg2c1VuSUtMUjlSV1VBMjl0dHE0Qkh6LW9HZHVVeFZCVHNOcHA3UGtZOTNZQUJ4dXNnck5ZMDMwN3dCYlRfMHFZM3pmd3B2RlJFc003OE4yT0xvTmZ2T08xVmxwR3hDS3haQg?oc=5",
@@ -7380,7 +7694,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T18:00:37+00:00",
 "collected_at": "2026-12-01T07:42:16+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPODhETklMTzVBdkh3bkxvVXFZU1ZUS294N1psbURIUHZBX2ZQT0gxYkhLS3pQeG5haWtEX0hybUc4QUNXb1dGTGJ3dS1US1puY0p0MjI5cXZRbWpSLU1VeENNRXE3UUFmM2lLbnJCQ1drU0Z4Skt3TmNVMGxlbjZrZ0tXYmotdHlUT21lNEVvOVpwUXNqNHpraDJGQ3luSjRVTkI5UzJ4U05HVEZ3VmVySWhGbU82c2xnMjNmTUF2VDJDX1ZFOHlXYmxmRzZjTTdadENGUGtIWVpFNFIzSzR4WjdBdkFtbGoyem1kNVg4UkQzX25Zb0pUcGItTUIzYzluWUZKQkpEb3UwVkFiSlZrbG56SXk4Q2xGUzF5M0tuOEpVUUxPNm9zWHQwY3k5WkdsZnFjM1JxbUVHd3c3SFViMjdmSm16VXgxZHVISVRBZDNDSHdmVm5JYWZPeUYtc1FxMzF4S1I0VHlyVXRfZEs3N01XWXdCN1oxQ1hsWlBvMTlpQUtkcm1aRQ?oc=5",
@@ -7390,7 +7705,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T18:00:31+00:00",
 "collected_at": "2026-12-01T07:45:44+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KWnU2R28yVS1nTVlmRlBqaXhlSGltYW1hQUhEcmZQSDlienZiamNNX0hiSVRDWDZPWlRUdGluRFk0dDdpZ24wSDJwZmgyYXRMVTZwUzlfTmJ3QkF4UGln?oc=5",
@@ -7400,7 +7716,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T17:55:00+00:00",
-"collected_at": "2026-12-01T13:59:21+00:00"
+"collected_at": "2026-12-01T13:59:21+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VUzRVZ2I4N3Y3YXJTN08tRm5vQldxZGhZazJJQ3hDRFlYdTVYLTUxQmFTeEFCM2RmSnpzY0pDeHUyN2pQNFJLWHZ4dmlhb2lwSHZjMzlYaldvcm5laFVnYmhaRmg5a0x1M1czVnV1ZWFycUFydUE?oc=5",
@@ -7410,7 +7727,8 @@
 "pref": "京都府",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T17:42:46+00:00",
-"collected_at": "2026-12-01T13:59:32+00:00"
+"collected_at": "2026-12-01T13:59:32+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QZXZPb3lvNHdhY0V6MGVzbTBtVjBqdXFwU0llSjlaNE1MTVJYQUpncm5tMWJ5VGFqNHRUdTE0UThJc1MtbGtLMDNPTWh6bUU2WUE?oc=5",
@@ -7420,7 +7738,8 @@
 "pref": "千葉県",
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T17:17:23+00:00",
-"collected_at": "2026-12-01T08:17:03+00:00"
+"collected_at": "2026-12-01T08:17:03+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wblk1TmJTSWdJQkhTVHdkN05sX3FIRG1kTFZsNGpWMTBnYTh4aWxUbGZPV2x2LV84aUtKS2xfeHFRSjRuWTNUcTRuV2VLZm9jTFRHRnZFcmt5YUMzaTVVemJBVnNuS3dDR1pfWmNQcw?oc=5",
@@ -7430,7 +7749,8 @@
 "topic": "放火",
 "detected_at": "2026-11-30T17:04:20+00:00",
 "collected_at": "2026-12-01T08:00:09+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96enI5TTN3SzJWMjhNNjNReDFwVGFkOEZtUVByMU9sUHhjd0kyUUhJMng4am9MeHNVVTVzWkVYSXpjM1JyRFQ5Zl9WRTd6MmlJZXNWRWVxdk54NjBqMTVmWXpzTDdLalg4?oc=5",
@@ -7440,7 +7760,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T17:00:58+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91Z3M5QjB6UDBxelB6dkFCSGNtQzNTNmJkbXNIYWU3MklzaTNsM0VWcVhkSjlsQVo3SUk4SDNhZFM0MWk2aUxwOGNjNXl4SF9IYUN0WVE2YWRwLXBfaGtWdjdmS1BabVRj?oc=5",
@@ -7450,7 +7771,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T17:00:42+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52bzVCa05iUm5hWFlTSWlmdEdUSklWS2NwOG5RN2lhVVhUZ09feG5vLThtaU02UXJ3c2tBWWJGSkpqX1JtcDdTUkZWeXR6LXl0dU52d01kalJBZw?oc=5",
@@ -7460,7 +7782,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T16:35:27+00:00",
 "collected_at": "2026-12-01T07:43:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aeThrbFlpRGYwZU1JU2dseWtxRTFHelpJV2FmWmIzd1JWSlBRSjhWTktTRU1KMExMVTRaSDRSbk9lQkhzUEJ1WXpZMTdLQ1MzdDYteHBaM1dLUQ?oc=5",
@@ -7470,7 +7793,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T16:32:25+00:00",
 "collected_at": "2026-12-01T07:45:44+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2dYcG5GMk5BT0RHLVZiWlV6X1pHSDVSTlRTUk1GMEZHemlUYjBWZUc3T3ltMElyclpQTDhobldkN2RELUNmNE02bm1SLWx2M0lzNmlYd2oxWnJRSEVrbDVaTkFkSVF4TDB0alFIaWtGQk1ZNEVEb29zTTZYUVpZWWhZNGZDT3ZUVXM1VjlR?oc=5",
@@ -7480,7 +7804,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T16:29:23+00:00",
 "collected_at": "2026-12-01T07:59:31+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vUHJBUmV6dlBRbEplVWVTOEZLbTdBNF9DMTlMUndjeHFvcFNiN2ZoNjFSbnpYa3ZYZ3Jnb0RDNmtiXzk1My03eXJsZ09LV191bld0dHdCWFJaV01lcjNhVEYwWFFpVktDVTh0M2xFZ2Foa3dYQU1TbEZ3N0c?oc=5",
@@ -7490,7 +7815,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T16:02:00+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkRKemNRSHBuQ3pWeFp0RkVvUjIwalcwYVNFMTRIdV92Z3Brc2xsMzA1SnowOEtYbmlHdGI1SUJWRTVYbFpBaHNnYWdFa2pEM1RVem05R004UDliYi1rNmRRZ2JoRndMNnpHLTc1SjlmR0U4U2NlSjVibEc1TGxkR21ESVgxRl9pU0RSVkpB?oc=5",
@@ -7500,7 +7826,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T15:58:50+00:00",
 "collected_at": "2026-12-01T07:41:04+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZaFp6U1lOU0VnZ050ODl3ZGFHemFEbjNaeFBRZEE1VWF5RUVXb3ZMRFc1Z1ZXUmVlbnNpNGtNTmlhZ3IwUWhzSEpJOXBtZGVkUVluWGREbzFYUzB0ckRiVzQ3MUpGYXptQm9mR0w3bkpoazFQaGQ1OWJIV3JiVFk?oc=5",
@@ -7510,7 +7837,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T15:54:02+00:00",
 "collected_at": "2026-12-01T07:59:31+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2Qwa19jZXRiS1FOZ2pUVU1rMHNqcHJheFhVbzdXM294ZHE5VWNialgxZUgta3NIRDE1UFlHSHNIQVhLR0V1YlktRU5RQVVZc0owWEl1MEhpQTZUUHhzRExpNUNaZzFabVB5WUpzNmV2dVdoWUtkLTJ3RWo4ZnNJU0xYU3RLUWVvYkhBN3F3?oc=5",
@@ -7520,7 +7848,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:49:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EUEhzNlRYVklpR3JDQlp6Nm52ZmZURnpBd3FyVDZyeU1qbmoxQ1VtYjhtQkpUdGpyZGp3VVc2WGpwUjlCOWFUU0xhMDVHOENXYVVMem9mSDdFWXNSd291UUVvOW1kN3FQZ0plRldta0NRSnhrYWc?oc=5",
@@ -7530,7 +7859,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:48:30+00:00",
-"collected_at": "2026-12-01T13:14:52+00:00"
+"collected_at": "2026-12-01T13:14:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aSzI1Ni1NdHJxeHhobWw5NDV5TVdOZHplMlFTYXBGYV9iUnBpWG5ydS1UeEZ2eHlyX1N1S2VuN2ZkTjVELVE5M1EyaGZ1aDNNczNnWU1KQkZXQmtVNUZBVHNJb1dSUzl5LTRRbGt0U21lUQ?oc=5",
@@ -7540,7 +7870,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T15:47:50+00:00",
 "collected_at": "2026-12-01T07:40:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1ZW1DV3A0SlV0VFM3TFZHVG14UnFHWm8wZmZ6VGNHMS1HdVp5NGlpRlRqWDBNUXZJdHVVa1BlN1ZXMGZjTVdUWk5oVHZwdWNiTUtHZ3VobjE0WnlDNDlMTXhWQ1NEeWE4YXhZRQ?oc=5",
@@ -7550,7 +7881,8 @@
 "pref": "北海道",
 "topic": "横領・汚職",
 "detected_at": "2026-11-30T15:47:35+00:00",
-"collected_at": "2026-12-01T13:14:52+00:00"
+"collected_at": "2026-12-01T13:14:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uMEstYjhndlVmSnV6RGNjekk4QzdxVzlUR1N4N1FRRWU0N21TRXNsZlFiNmJybVc3SW4tNUpXVE54M0lydWVNY2R1d1hDVDlVNkExWnJmYVEySG9VMTZNVzlJNUtVWkZnbWVFQkVaVEtVNHRjc3c?oc=5",
@@ -7560,7 +7892,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:34:58+00:00",
 "collected_at": "2026-12-01T07:59:53+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaXJsMll6TUpSa2FRLTBDN2FWN2hpZmpvcU1OLWVUb3lLZWktTlRuUjFFMHgtVXp3S0V2U1QtYlotbkozOFI4dWllMjRmTndfZmF0QS0xLUx3QWhVS3VQNkVtQWpIdkpCTVNTMUQ0eS1oTlp6LUJXVW9Mbm04TTA?oc=5",
@@ -7570,7 +7903,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:30:00+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAySng0VTZRU2tuRXJXTWtsdkdBSzZ0ci1meXc2aEVDUDlrTHkwRWNPdDc5Z3lyTDlPRTdwcUJpZVF5c0pMRUFzcG05VzdOSXc0QnhiVXZlTGdTUi1BNUgyQjlPSnFpeDI2SXpuMFAzUzc5T2V6NUU4c0hYQlpEN2M?oc=5",
@@ -7580,7 +7914,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:30:00+00:00",
 "collected_at": "2026-12-01T07:43:46+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FN0ZqcHR2cE9ESVhBQ25hUWRJbE9UY1R1WDVIYXhtU2F6NVBseVVXV0ZsZHRKQnF2MnZ3RmZldGJ6UnJ3RHZIVG1vd3pqbl9VcGpJTzBjR2hIZzh2U2kyd1NPalhzdw?oc=5",
@@ -7590,7 +7925,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:28:36+00:00",
-"collected_at": "2026-12-01T08:17:40+00:00"
+"collected_at": "2026-12-01T08:17:40+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HYVFXN2dhckZDRXVVU24zVDBvT2lPeEducjhMSGJsclczcUJsNW03V1g3NDlWZGVsbGV5a2VlTDR6WklhNjFuaExfQkhEYmRNQmdoRDJ3NVBXYmVuNzFtWWV5Y21BaXMzYW1Heml3?oc=5",
@@ -7600,7 +7936,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T15:22:35+00:00",
 "collected_at": "2026-12-01T07:59:53+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zT29yWVVINnB1X0I0SjJCREhITE4tZi0tVWl1TU1BX2hPQlFqOHBWZkdiUzRXbVN2UmNPV3NTNVpOWEtWYmNSN2QzMXBZN0t1?oc=5",
@@ -7610,7 +7947,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T15:21:24+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqVHppTGJJdkUyZ3ZkLURDUkR6R0ZBaXBmcDhuUVM2bHVOdjdpbDVMZlhfNnJHSk9YcFpGSlZQNlkwaHh0S1E0UjNXUWVSaHNuRkM1WnBJVmpRbzZsS3ZmbG9yejlkSGUzNjNyLXNyeDdJd9IBckFVX3lxTFBqVHppTGJJdkUyZ3ZkLURDUkR6R0ZBaXBmcDhuUVM2bHVOdjdpbDVMZlhfNnJHSk9YcFpGSlZQNlkwaHh0S1E0UjNXUWVSaHNuRkM1WnBJVmpRbzZsS3ZmbG9yejlkSGUzNjNyLXNyeDdJdw?oc=5",
@@ -7620,7 +7958,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:20:31+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1RHZklOQXJJbVZ6VElMUWJZZnN2cDBERDlzd1NCTW9DR3NGbmNSTXVvRnJHMlVxMHJwNXFYTE5qZEhsUGx2dVhGaUZ6THNteHd0Q2kzZ0FTM00wSVhqRDd2eGotYk5pWDZWOUs4LXR1X25xMi1tT3phSUF6RjJEenRHeExtZWF1ZUhONkZCWHNzWk9EWlVHbUU3UmxYSUtIQ0x1TXd3Qk5FdW00MVBRMV83TTZGVFpD?oc=5",
@@ -7630,7 +7969,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T15:16:55+00:00",
 "collected_at": "2026-12-01T07:40:42+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80d3hFOGFYSk04d2pzV3NWVXRVeTVMTkRPWXF0clh0TFJ3NzRmcWU5NWtqY3NOalZYcV8talZmR3B3OWtiY1p6aXhSU2ZRLWczSE5RZF9SVE9QSmNXdnJ1SjhLQXQ?oc=5",
@@ -7640,7 +7980,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T15:05:00+00:00",
 "collected_at": "2026-12-01T07:41:04+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wYjRzQk45d0ZhczgzWDRjNVo3Yk9vbk1IVlNNV2FkeXFTbVE5VjhrbEhUcVBKRFh0WjVaWnZGWmRDRW9ieFpENG90Vy1ZSk84UWRodFRyQTgtWnQ4NzNET1ZWTjY1V00?oc=5",
@@ -7650,7 +7991,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T15:05:00+00:00",
-"collected_at": "2026-12-01T13:58:10+00:00"
+"collected_at": "2026-12-01T13:58:10+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uSnloYUFheXBrVllIeTVaRUFZY0E2NTFfYTdvWlZUQ1p0WWdsQjBjeDhtM3F3U0duV1Z1THBQbTFZeGlGb2JtRU1FbUY5YlhTVW9FNmNlQ0cyeWE2QVB2S3RLTEVNRVRHM09Rdld1dVZfNm95cVFyU01fN2hXRDg?oc=5",
@@ -7660,7 +8002,8 @@
 "pref": "北海道",
 "topic": "詐欺",
 "detected_at": "2026-11-30T15:02:00+00:00",
-"collected_at": "2026-12-01T13:13:19+00:00"
+"collected_at": "2026-12-01T13:13:19+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EMF9JcUs3UlBMbDFBcUF2MkYzT2Y3emI3U0NHLXVXRENTYm1sMDh1NHVOUXZscEJsYjQ3NHdkQUUyck00N0E?oc=5",
@@ -7670,7 +8013,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T15:00:00+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Fa2czNE90cTVSaG9vTzhYMldGYzI4VGI3X19NOXMzUE0wbVVhYm9FOW1PMEVwYnU5eU80RjVWdjJpRTVIT0pINmFmWU5hRFBlODVGQ3cyb21LUUNmdDVCSjZUTFVrVUpRTUdaZlFiZW5EQQ?oc=5",
@@ -7680,7 +8024,8 @@
 "pref": "埼玉県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:54:05+00:00",
-"collected_at": "2026-12-01T08:17:03+00:00"
+"collected_at": "2026-12-01T08:17:03+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zcjg0RDJBUjFacjZuTFZBdWs5SzFOY2otcnNhdzRqaGlIM2wwN096cTgtNDRVRmVxNmhfaFl4T3JJLTYzWU1YcUpiZC04cG1qaVkwNTlDWmJfeUY0dzNLbWtUU01pUlNkdFdCRDJ5bFZJT05Bd1E?oc=5",
@@ -7690,7 +8035,8 @@
 "pref": "宮城県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:48:26+00:00",
-"collected_at": "2026-12-01T13:14:52+00:00"
+"collected_at": "2026-12-01T13:14:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVERCeVh3elpmQm1wd0Zra0doUVFVQTJMWFZTQk16WUVfOG9RV2I0ZU8xajl4WVJsb3hEXy1mbjZyNERrbzI3TTFhVXdYUkFlS09pMGhGMG9COTJEZm5mZXlUZVNfaWN3WjBmbjZ4UDVjMVdydjhCY2poZzZlRk5jUVZwd01WaVViY2JudUVB?oc=5",
@@ -7700,7 +8046,8 @@
 "pref": "",
 "topic": "横領・汚職",
 "detected_at": "2026-11-30T14:45:22+00:00",
-"collected_at": "2026-12-01T13:15:55+00:00"
+"collected_at": "2026-12-01T13:15:55+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9veWlMUTl0STdiRS1LRkdVWEx5MFRBZTFoelh5dHNzQlNUeExGN29ybUs3eEs3NlNfMUxYWWRPVjlJQVBBTnpVMnVIbUhxWktwX1VNNkR3WQ?oc=5",
@@ -7710,7 +8057,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T14:40:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BbFphMlRIdFBJeUZsbGwtLW9LYVdpTkM0THJIRHRDYl9sNWhXZV9PbWVwT0YtMnVjbmxwOWZ3dHJLT0hlOU9FaElZMlpWdzJxMkp0ZHZ1aw?oc=5",
@@ -7720,7 +8068,8 @@
 "pref": "",
 "topic": "横領・汚職",
 "detected_at": "2026-11-30T14:35:00+00:00",
-"collected_at": "2026-12-01T13:15:55+00:00"
+"collected_at": "2026-12-01T13:15:55+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90ZkxyOWFKYzVuaVFQM0pFSG1TcHRXRUxYMzd1N0R0RjZSVzMySUZTSy1CVVdENFJHZXVIcmRzQzRtSzFOMUN4OW1rUG05bUxpZldmdHNrTWtiUQ?oc=5",
@@ -7730,7 +8079,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:34:20+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nanl0WVpYb0hwckpUMlp6VHZWcmtVODVyQ1hhZ0N2cXRBdktmbDFhOFI1WmIzNFJpSm5QUXl5OThtZVhwUkY0THhFeURnTXhXTDBrbjREbE9HN29uMWRCSnp1THVSVk1KcGRlaWdzWWREQTZnRVZQc0swTEhQazA?oc=5",
@@ -7740,7 +8090,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T14:32:32+00:00",
-"collected_at": "2026-12-01T13:14:09+00:00"
+"collected_at": "2026-12-01T13:14:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN2RrNHJxeXcyNXAyMjVHSlFXX01IVWR5WXoxZHI3X3JIcllSdkRtY3JXNXNLM0RLQTVsNG1PeDlfUVZGbTBMSFh4OWtfcmdRMXFHVjhaS1hCQlFrYmJEeUh4YmZtbVF4WVEtWU52YjZSQzZYYlRFdUJTUC04cG9KZkNoZkxkZUtRZVFKQWNB?oc=5",
@@ -7750,7 +8101,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T14:32:32+00:00",
-"collected_at": "2026-12-01T13:14:09+00:00"
+"collected_at": "2026-12-01T13:14:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NV2pqUWlxbDBDRmhYdVBXTlBXZ1NWVVA4djVpc1Fld2NyQXpoN0hUb2VHZjVFdFlHOTRUUnFCcEVtbklvcUtVdGVDYnFnT0N5WVNiRklQZnRjcWllM29DcHhIMndRV1BGUUx6bmlDT2l5N3NTblh5S2l30gF_QVVfeXFMT1ppcnhhdHl3ZEU4TkFrSmM3TDJ0UTlGRDdSTnZ6VERPV2ZEemNKeFdwVWZGWXh3VmVRWWctNUVlVHAyYWhuRUtIQXhJaEJYUnZZWkdmenFBTkhqQWVpM1BtNHJPT2d3M1B4S1kzYVJUektFcDluaGJKdmc3VlYyYw?oc=5",
@@ -7760,7 +8112,8 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T14:32:14+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4ZktJc1VSc3pEV0xMRHhnTGJmbmY0b194OW8wSFdkTjREZkwxVnE2T25pWFI5VE5qblozMUhmV2lkRzdHR05rSmcxQ1JIQ2RvVVVqeTFpTlpJZVR2WWwtRVkxbUhBTVV6UVFGeGpWTzIzYnZTY0xnWm1sSQ?oc=5",
@@ -7770,7 +8123,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:21:20+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oUUlOdWhsNS16MXdCak94NTJaQTFUOUF1d3NKZGZ5WGtYdmhMNmxCajVXd3NkVkZEcFAxZ0tvWUhvVmxYaVVfX3J5Q3E3ejVram9vNTg4Y0FsMWt6alJhZGxVdw?oc=5",
@@ -7780,7 +8134,8 @@
 "pref": "東京都",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:20:00+00:00",
-"collected_at": "2026-12-01T13:14:42+00:00"
+"collected_at": "2026-12-01T13:14:42+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10S3FfT2lNMG1YMGRfYS1EQUNLdlgtWVZCcDhnTlhYS2ZiV29pR0FfR1dDZzFWMGxwbE5qUy1uMDJuRXFBcUNLbUdtTzBwVlNWUXlUcUFmN2tYRzRnUmJLZ0tPYVVSZw?oc=5",
@@ -7790,7 +8145,8 @@
 "pref": "岡山県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:17:00+00:00",
-"collected_at": "2026-12-01T13:16:36+00:00"
+"collected_at": "2026-12-01T13:16:36+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWEpNSTl0V0pScHVpX2FVTkV2NDdNckc4SlA2MnlIUWVQS0Y2Rm55bXBoZ0RMYXhyeFcyQVRVXzhsRjBienN4NmZtWjhyT1M1dlBDRjhjREpCSVNMS3N2cXg2aVVzUzF3RW9idkwyN0JWWXhwSVHSAXZBVV95cUxOV1hKTUk5dFdKUnB1aV9hVU5FdjQ3TXJHOEpQNjJ5SFFlUEtGNkZueW1waGdETGF4cnhXMkFUVV84bEYwYnpzeDZmbVo4ck9TNXZQQ0Y4Y0RKQklTTEtzdnF4NmlVc1Mxd0VvYnZMMjdCVll4cElR?oc=5",
@@ -7800,7 +8156,8 @@
 "pref": "静岡県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:09:00+00:00",
-"collected_at": "2026-12-01T13:14:20+00:00"
+"collected_at": "2026-12-01T13:14:20+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Dckw0MFY1SzAwRHNJZUItSXBLZWVfNUJMQWlUc0FHcWZhekl5NTJnOE1TNGZSSUlSejVCZjh6ZzZ0dW14T0dyT0xQZ1M5b2tJLW9McHZfOGk1OFpkRE9hRkVSazktQThydE1oQ3NmeGxtMGhad053M2JGd20wbkU?oc=5",
@@ -7810,7 +8167,8 @@
 "pref": "東京都",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T14:07:37+00:00",
-"collected_at": "2026-12-01T13:14:42+00:00"
+"collected_at": "2026-12-01T13:14:42+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBX1lwZHBjNDhFYTBQYmZDT1pWOWtpY2MzTXJxajRSSVdfUDM3V3JsY3U1Tl9pSkI5WkllcklOWXZESmc5ZFRBTnZVQ0pfQWVhZVdpSg?oc=5",
@@ -7820,7 +8178,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T14:00:00+00:00",
 "collected_at": "2026-12-01T07:45:27+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1obG9qTWlyRjN1UzBSYUdmUTVuaVZXM2ZYMEZvRGtZTVlyNGJlZ2hoU3pCSVNrNXFCbTZFT3VwS1pWM0J2OElSSEV1UFlQMk5DTWxkQ0lPcWV5S1VjNlVSSDVaYW9Wa2RrT2Y1bDVn?oc=5",
@@ -7830,7 +8189,8 @@
 "topic": "放火",
 "detected_at": "2026-11-30T13:58:00+00:00",
 "collected_at": "2026-12-01T07:45:27+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zTExDWm5MaVlfMi1NbzltMDc3am1PRy1BMEdnRVBKb0NKWktmVUF2NG9KTW80b0xfREhsZFFWNGdEUXRtbWpNb2c0VWNLSVN0VDFlYmtWUmpHdUtLQzdkMnA0anJuVkx3azAxMmJYeTFTQ3A0TUdIMVhXZHVRSlU?oc=5",
@@ -7840,7 +8200,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:57:21+00:00",
-"collected_at": "2026-12-01T08:16:41+00:00"
+"collected_at": "2026-12-01T08:16:41+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xSlFhV01yTzgxUUI2N0JWZTdQUGttY1F5X013WHpldkhtcnA0dnZaQWtjVUNqQk9Ja21OVm54V3NGM2hNZ1VzR2drRWlqSUNWOEU3aGQ3WDlTUQ?oc=5",
@@ -7850,7 +8211,8 @@
 "pref": "",
 "topic": "横領・汚職",
 "detected_at": "2026-11-30T13:50:03+00:00",
-"collected_at": "2026-12-01T13:15:55+00:00"
+"collected_at": "2026-12-01T13:15:55+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40a2stTTd3TkZDUFRTYVNJQkNxQUpXTGdZYVpRaXhtdFBOajdpRlBFcGNqRVdwTkxjRmhSeFBFNzNyM0JfLUR2NFRtc3h0NHRCNXlHWmowOHhnQXJCVGgza3lTZzRjS2lrdThHa2hjZ3pmS1EwQXNXYW83WE50Qzg?oc=5",
@@ -7860,7 +8222,8 @@
 "pref": "愛媛県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:43:01+00:00",
-"collected_at": "2026-12-01T13:58:27+00:00"
+"collected_at": "2026-12-01T13:58:27+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMk10MWY5UGROYjRQS0YxY25IMDE2SThyQ3RzQWpWYTVjSUxJVTlpbGNzd1o1YTFfeDh4NFVpWVhkWGd6dGV4a2lEdndXZVBnOHNPQk9nWDMzdw?oc=5",
@@ -7870,7 +8233,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T13:40:18+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydlM4N1E1a0ZlM3ZrMEl1eGRreW5kNkx3cHlNUVBCUTgzTEozQnRJcTAtSkQxNDhPeGpFMHp3eGZCUnNmUTRfWHdGTjJTTXBfMEgwbFpDd0E5WFBLeUtqd0tWVGx0Tmk2b01YVTBpYnVGOXI3b2FDRS1PQnNSSlU?oc=5",
@@ -7880,7 +8244,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:40:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WOGl2bWFQSWhmLWtoeHo5S0dsUVR0bTB3REUyT2NnVmxxWmk5Zmgzbm02TmR6cDVtYzdIdklnWUN5aF9jTm52anNpcjZsZGw3RkE?oc=5",
@@ -7890,7 +8255,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T13:35:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wVVNvQXhhSHhnU3k5a29oQ0tvR19ZeEE4c0ozY1oxRUl6MU1SNGFtbnZCbXBaSE5qQ3J6WjRDY3pnVTlVdDU2a1JYdmdqd2JMN3psbFBURFNuT18wMmZtSGF6ejdoZ3dCRzByRlp1My1YQ1VycXNSelc4TGpHZDQ?oc=5",
@@ -7900,7 +8266,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T13:34:31+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEpuWnBKYUY0bG9DZUs1aTV2Unk5anN0OE1Ca0tqeWx0TjR2a0I3RXZqQ1JDTVp2S3Q2eHgzVUtnNjBpZmJWVmladmtjNHlnTTdEMjA2aFZXTEQ4WXdlc2JLU0Z6Qk53REFGaTdoazd3MlVsNkJKZGZJZThtbFBRTjR4M0Z2aC02bVJiM1R2My1KM01XelBJZjJR?oc=5",
@@ -7910,7 +8277,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:32:38+00:00",
-"collected_at": "2026-12-01T13:14:25+00:00"
+"collected_at": "2026-12-01T13:14:25+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSd29qenc2dHdWZ2l2Qjh1ZTNBYldyT0NVd1hCZTF4LTNYVUdNRGc0SG9DbTlRbGRfakxiYVo3RXVSazhQaGh3M0ZPQnZyOG5UWHIwLXYyZ2hLZw?oc=5",
@@ -7920,7 +8288,8 @@
 "topic": "詐欺",
 "detected_at": "2026-11-30T13:27:17+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wRXg1bFZsTXE1ZzVtSm9wdVNVZXVwaks2U3czeFZLX0hKSlhuaGRaNllVZUk2eVpVNUtNdGZld0xlaHlUZHh3SWR4VGRLZHFwMGFGRE90aGRhV3F6VXo0MHpnUDlDU3VwWWhOcHQtU1Z3cnZNdnFIX0dXYmtYZUU?oc=5",
@@ -7930,7 +8299,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:25:00+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXhISV8wWmJMd3JIcTFJLWR2T3RxbFcxSHdpQU9EZkZ2bFFXR2ljR3lnUktrbmFPWHltQ20zR3JRekswNzlrNW5jWENQSmVHVlVEb0NneHl6a3hxTkN2aElMdW5GN2Nuc0taVUMzNFk4bldGU1l3Tk9xek5yS0ZjQTJMeGRIM3pRSm9CQkNGUdIBlAFBVV95cUxOUkxHRnFaTXBLd3BTenlkMzJoU2xIaVE4MVlMS0c3ekFFYm11Y0JNN0l2N1dtWmQ5VjJwWlFDVlQyWU9JY3VreDUzRC0xcld5TjhSVXBPa0tFVW9ORlcyVkFDeHNNNFdtTkxONlotQUQ3VmVvZnFXMWdMaE5HM2p1SWFKNnE4RkZFVlhSNTBjQklBbmFY?oc=5",
@@ -7940,7 +8310,8 @@
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:21:42+00:00",
-"collected_at": "2026-12-01T13:14:20+00:00"
+"collected_at": "2026-12-01T13:14:20+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HQmxpZ3RaeFpiWHRnVWU5Z0JQQWJBQ1lzTzlRQkNoc3ZURHpCQWEtSFRySDNYQ1dzTzRNbEZxX2xxaDhQcGxJZ2FMUFg5aVYtNHdCaHVwSXBBdw?oc=5",
@@ -7950,7 +8321,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T13:20:30+00:00",
-"collected_at": "2026-12-01T13:14:09+00:00"
+"collected_at": "2026-12-01T13:14:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94ck9udjVyVnRjME1HTnA2eF9HQU44dWhtTkdpY0NkWWROSmpZamwtZU96eTNwUlhpX3M2QWNhY0g2MzhJNTRILV9ZUE9jSmNFT1lZWDJscENkdw?oc=5",
@@ -7960,7 +8332,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T13:16:53+00:00",
-"collected_at": "2026-12-01T13:14:09+00:00"
+"collected_at": "2026-12-01T13:14:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5b09xUmhjS1hnZDJTazFpUVlURDdIZkdHdnRjd255T2UxWEs2VUVheVAxNkYta2stdFZ2Z0sxRWtjMlJJN2I4OVQzTQ?oc=5",
@@ -7970,7 +8343,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T13:15:12+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHZ2Q4V0tRM25ESGdvQ1R1UHc0QmQzcG1wejdGbkhfVERxbU9PR0RaT2dsR1NGSmxzNHRHamljekIyOVFpT2hzVFRrNjB4azEtWG5XWFdlVExtZw?oc=5",
@@ -7980,7 +8354,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T13:14:11+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xT1RtNlhzVjVCc0h6RjkyeXBoRExWU0sxWExLdUVST1NrOHdWclpFeHgydDhqTFhZLXJtY3J1N3pjOE5RcWlSNFZPY3dDVXoxZlJHejJVMEEzQkx1b0Z3ZHpiV1dhWnRTMnRYTg?oc=5",
@@ -7990,7 +8365,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:11:38+00:00",
 "collected_at": "2026-12-01T07:59:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kLVl1SUJTeXJoZmNOYmNJRXloN1J4WjdadE1ZVVJxd2NfclA4SXhnV3hxZnp3cHZDc3Y0SUdxSjVia29FV25YUy1LdmtPNTdxdjJkV0VTWXE4Zw?oc=5",
@@ -8000,7 +8376,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T13:10:50+00:00",
 "collected_at": "2026-12-01T07:40:58+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CTXZzTk4zcjJVbXZOWUFkUkszaTZmYWdYM0wzeGhJZnBiMnJGazdTN3luSGFfaTR1Y1ZRRzhtWTdZRURTVER5NHBxR21Icm1RWVBOWnhwc2RMT3RNVGtVV3F5cmc4Unc1dDN2aFp0SGUxcmlfTGc?oc=5",
@@ -8010,7 +8387,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T13:09:31+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9EUTZKODBFS1JqQWl3TTVacEdIV0pYNm9UaTJqalgxeG0tS1pvN3dBZVFtUEJPY3ZDY1ZlckFQek9VQkhGUHRLb0tuV3FycDhEbDZCUkRKNHRqZkpUQ28w?oc=5",
@@ -8020,7 +8398,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T13:09:28+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UYmh6NlVYaTZiemxlcjFNOXQ5MFYwYmNSY0NUaGVkVlVmNkdpWF9pdFYwMXVqOWVWaDE4QmVDY1g0dmNoQnVoUDhYdmV3XzZx?oc=5",
@@ -8030,7 +8409,8 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T13:05:00+00:00",
 "collected_at": "2026-12-01T07:42:05+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40VUFobGZJd19NbUd5UXdUNXRhUjF5M1QxeFJKcUd0dmxqUmpkcjNrbnh2ZXF3QUt6ZjlVQzFDX0w4MDRfZmY0Wm5CYmdyUQ?oc=5",
@@ -8040,7 +8420,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:04:00+00:00",
 "collected_at": "2026-12-01T08:00:36+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MR3JLZFFmSjhTN2FBaTlScUs4N291Z1BZbWFPQ1VyNU1MRWIyTi01dkJUZnM3VWdEb0dPRnVDeEk5MG1vem8tUllmRk5pU1pSUmFjSndUcHJBYldGcnZzeHFYYVVTRHVjLVE3bXpB?oc=5",
@@ -8050,7 +8431,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T13:01:35+00:00",
 "collected_at": "2026-12-01T07:41:59+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2OFZiQWJUNlBsQTZvNGVBcEhBcHpzaFFwYmExekd5VG9vSV9OUXZsOGdLZFJqdU9pczVhN3VOVE0xaDVEdzJHNGpFNW5TSzlaU0xiLWI2akItTVpQQ1c0WVRQQlM0eC10bFNmYnBfeWxDblZqNklGbDM4ZmJNaTQ?oc=5",
@@ -8060,7 +8442,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:59:38+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYSkxCcUJKN3gxdEYwdXZwVkxXX1FBY0EtcEVTRHcxZFFVcmRIZWdKS1ZYODduMi1CNURta3BUQUpyeVBQYUFnSXl0bTJYSXY5Ym1XSzM2ZDJyb2pEYzFXdGRTOGFsY0hkRDB6WTNyaFA5angxYnFRd25Xa29MaU0?oc=5",
@@ -8070,7 +8453,8 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-11-30T12:55:09+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDY1MGRTZGhkQlJwUml6UjlNRDNoT0VnQk94WkpEVUJPbThUQkZPakluZ0Ytc3hqdEozVmk1c0ZsRFJkbHFoaWx5WU9hY3NRNlJtME85TVBBVGNocTdwSDdJXzVwWWRSRHZMTDllekkwQ2RZU2dUMEhaTmJKbU9kT0JMbTdIeU03NEFQVkpR?oc=5",
@@ -8080,7 +8464,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:48:15+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6QXJJdkpPM3hVOGZVQjJrMlFZM0U5VVFFQjBmMmQ4azFvbTFsdGJhU1NKLWVmanVvU1ptUkZuMkFaVHMwRTVNUm9OaDI3XzYybWxldGsxMm11S01IdGFINjg1SzczbUJNTHlIei16RUp3OVo0QktiOUJRZ2hEcjQ?oc=5",
@@ -8090,7 +8475,8 @@
 "pref": "兵庫県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:48:15+00:00",
-"collected_at": "2026-12-01T13:13:52+00:00"
+"collected_at": "2026-12-01T13:13:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96MDBUWGN1VjhTM0FYSmRJUmk2Q09EUVZpTnEwZVNvektZVnItalMxS2xlWjNTMnRKSGxLbzFwdXhSVENBbjhRdkd2NlN0ZlpLZkJXa2l2cGZOZk9IbHc?oc=5",
@@ -8100,7 +8486,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:47:22+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LX25WZVpMMVA3QXNfenB4VGF2cUFQNzRodThNTjNOYmxmdWJlbTZkcGpMRHNLU2JTSzhzUnlUdmdiUGRDeHlNajFDSk5GaWM5RnBFLUcyMUJzaFlIZDQ3eHROTjZPd0UwMVpIellTT0tSalh1ZnfSAYIBQVVfeXFMUGtSdEh5TlZJNGJRWjdjTFF3Z19PS1VRVzJSZy11cFFrWDlqZ0RvZ210WndBb0VxdXQwWU9ZWnRKbGRoU1VXTGJyRGk5aDlPVVE1b3J0MnBuSFFveHJ4UzJpQlhRdXczNHVnMmx3MkJNZFZiTDNTVFpmSjhaZDgzRGExQQ?oc=5",
@@ -8110,7 +8497,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:46:31+00:00",
 "collected_at": "2026-12-01T07:42:10+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aXzZXQV9ERk1hVHc4a2Vla1lMLWNUV3lJcFl5SmJCVXVvQmhWcjRlZmhkX3BzUGRMTVE0QWNjVUFvRzZxMHAyT09SS1Nsc3UxWU1ZUg?oc=5",
@@ -8120,7 +8508,8 @@
 "pref": "愛知県",
 "topic": "傷害・暴行",
 "detected_at": "2026-11-30T12:45:56+00:00",
-"collected_at": "2026-12-01T08:16:52+00:00"
+"collected_at": "2026-12-01T08:16:52+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GdlZfNVVJdFJlTmtrN2pkTC16NnhKWURGRzNycFVtYkZGTlhXUTgtZDlENTBxSlZYTVpQbEtxcDFxZGxXZmxldDZGNHh2VFhTRTYxTHVNTmxMMFN0dWNTeHkwNzlhbnFpemdKanR3Z2hkZW9TVkxHRnRlRU5Fd0U?oc=5",
@@ -8130,7 +8519,8 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T12:35:48+00:00",
 "collected_at": "2026-12-01T07:40:47+00:00",
-"nationality": "中国籍"
+"nationality": "中国籍",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dWlQTnpuc1V3VmVwbG5XZVdPX0N5RWpZbmYzcFhrR1BzNjlZeFJQN0hUSUNJWnpLVC1Zd2RmMVRKLTRKdlpGSVJQZ2N1TFBOT3ZyNnJZUHN5UQ?oc=5",
@@ -8140,7 +8530,8 @@
 "pref": "",
 "topic": "性犯罪",
 "detected_at": "2026-11-30T12:34:59+00:00",
-"collected_at": "2026-12-01T13:14:09+00:00"
+"collected_at": "2026-12-01T13:14:09+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzZXYzhlZld4SkV4UDNNTTN1bXB5UHlleVVaRm1TTTU5MGxYMXVXR3h6dGlmMjdrX2hndXBIZUNqall6bGN4WXpoUlc3MGZwclJlQzRWMEc1bzl2akRINzJ3aFFHcW9veXh2ZEhsMzlqNzhHUEFaMEZ1elNOdEJaWW1sNl9xa0xrN195d29n?oc=5",
@@ -8150,7 +8541,8 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-11-30T12:33:54+00:00",
 "collected_at": "2026-12-01T07:40:52+00:00",
-"nationality": ""
+"nationality": "",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUE5iUnMwRVBITXZCeWVib0V6YTRDRFpKWDBaRmptallBWVQ1d0pGU1ZFS0F6T2RJWXNHTklHYWRVbVVnQkxCQllyTUQtUC1MWHdPQk1aNGQ2TUZiNlpxSGI5eGR0a3czLVlFQtIBckFVX3lxTE45NkJUcWNpVGNFMDRZUloyM0FaZkd4ZFY4NmxubXRLX09vMW9TU0FSM0YyanphblVXMmFsZHFCSDNTaUZwYkYwckFORXJDUEpXOGJhelFnNU41ajlRanN3Qklxa0tSZ2hLaTN6ejBYSmxUZw?oc=5",
@@ -8241,6 +8633,16 @@
 "topic": "性犯罪",
 "detected_at": "2026-11-30T12:20:34+00:00",
 "collected_at": "2026-12-01T13:14:36+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUVyelI1NW9YQ1hyWGJYQnJpSlVYVXVIeThpZms2YThiVVZua0xHZFpwamdmUEhCeDcxRmVVaDlnWjN1RXctXy1yTmpodThHOGxvbjB3cEMxWkJ6Q0pieWFpWF94VXVjUGFabTFWMXFFWFJURk9OaFhGekZrcmJrRkdJZ2tyQ2tWWnVGMUJR?oc=5",
+"title": "唇をなめまわし…就寝中の10代女性に性的暴行 35歳の消防士の男が初公判で認否を留保 犯行当日は一緒に飲酒していた被害者の父親が帰宅後、無施錠の窓から侵入(FNNプライムオンライン)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "性犯罪",
+"detected_at": "2026-11-30T12:20:34+00:00",
+"collected_at": "2026-12-01T14:21:01+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwT2VNVnBzMkhfb3hCMjZWdHNuOXA1LTN3OV8xZFN4cnFnWTc5N0hQTXEydGRQeC1YN09nOUxNaFUtNTZycXlxLTdILWQ2aU5DRG1mRldWU3JRclhnTUJr?oc=5",
@@ -10803,6 +11205,16 @@
 "nationality": ""
 },
 {
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42eE96M2ROSFJQajd6cEJNb21YOWxDc2thR05hTFY0cHFvbjY1N0JIU3VEYTBGNXJ2VXBicndPQXBlM2ItcFMtREhNYks1UVN4amh5SkZ4bGlxV3doTGFfVG9od3ZFbUw4WjFGWEUzUmh2Z1VT0gF0QVVfeXFMTjZ4T3ozZE5IUlBqN3pwQk1vbVg5bENza2FHTmFMVjRwcW9uNjU3QkhTdURhMEY1cnZVcGJyd09BcGUzYi1wUy1ESE1iSzVRU3hqaHlKRnhsaXFXd2hMYV9Ub2h3dkVtTDhaMUZYRTNSaHZnVVM?oc=5",
+"title": "指定暴力団組員の男(40)を逮捕「300万円払うか出し子をするか選べ」20代男性に対し恐喝未遂の疑い（山形）",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "山形県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-11-30T06:00:00+00:00",
+"collected_at": "2026-12-01T14:21:44+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PU2R6NnJtdzBPckU2WEVVSW10d01mNHZQV0NFWm9hM2pWdzVldkNiUHgxdnJCakdtRnFMeVFMZXZubi1uc0JVdnFSMDE2X1hkOEpJZGxtSWFxZV9qdDNMVzJYZUlxWHJzcGc4enA3MUxwMGxvRjRJTXBNS0d5QkE?oc=5",
 "title": "自衛官“殺人未遂”認める ライブハウス前女性刺傷（ABEMA TIMES）",
 "publisher": "Yahoo!ニュース",
@@ -11053,6 +11465,16 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-11-30T05:06:02+00:00",
 "collected_at": "2026-12-01T08:16:52+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByQ0ExcndteHhiYTkxaUlXUy1UTlVuNWNadGk5SDZTYnNCQnJzeFB5SlNHVnZkanFYR091bVFHUHlvNFh2dmtRNzQ1MWkyekVNT2N6RA?oc=5",
+"title": "東大阪市 車“暴走”中学生をはね死亡させた罪に問われた71歳男 初公判で起訴内容を認める「間違いございません」",
+"nationality": "",
+"publisher": "ktv.jp",
+"pref": "大阪府",
+"topic": "逮捕・起訴",
+"detected_at": "2026-11-30T04:55:19+00:00",
+"collected_at": "2026-12-01T14:18:53+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40RDBYdndvYlFTbDNodUhnUWpnSnFzOUxXRlJnNExHcmQtZUhTb25zYzVpa3ZmM1R4R3gzcElrdzRKZWd5Y0V0ZWNpMHpRVXN6bWhSdExqWQ?oc=5",
@@ -12007,6 +12429,18 @@
 "nationality": ""
 },
 {
+"url": "https://www.tokyo-np.co.jp:443/article/531589",
+"source_url": "https://www.tokyo-np.co.jp:443/article/531589",
+"image": "https://static.tokyo-np.co.jp/image/article/size1/f/3/0/a/f30ae067dab330c544aec82f7e03f189_2.jpg",
+"title": "SNSデマや暴行事件も…在日クルド人の苦況を報告 （氏名略）さんらが千代田で来月13日、講演会",
+"nationality": "",
+"publisher": "www.tokyo-np.co.jp",
+"pref": "",
+"topic": "傷害・暴行",
+"detected_at": "2026-11-30T01:15:00+00:00",
+"collected_at": "2026-12-01T14:25:14+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93Sl9UOG1OMDVCYm1UV3daOVlGNi1sZnJUN1kwUUNjekpEaE5lR2hCZVJ0WGxrQzNhcHlTbV8ySUNORUtqUVpzQ1Jfa1Ytdw?oc=5",
 "title": "千葉・八街の住宅で強盗致傷 ３人組が現金約２４００万円奪い逃走中",
 "nationality": "",
@@ -12145,6 +12579,16 @@
 "detected_at": "2026-11-29T22:00:00+00:00",
 "collected_at": "2026-12-01T07:45:27+00:00",
 "nationality": ""
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMZUlXRWQtTDhuYkF0RlhuM09tNGcxLXR6bzBWcE1vR0FpNDUyOEpRdldmVVdWV3RvMkhqeTQtZlRPeEh6UU5jS08yc05ZUk9kQnZyWTlETW5QLS1BNjM4RQ?oc=5",
+"title": "【写真・画像】「落ち着きがない」畠山容疑者（34）逮捕前の取材の様子…被害者とは「小学校の時にお世話になった」秋田“放火事件”4枚目",
+"nationality": "",
+"publisher": "ABEMA TIMES",
+"pref": "秋田県",
+"topic": "放火",
+"detected_at": "2026-11-29T22:00:00+00:00",
+"collected_at": "2026-12-01T14:20:01+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHU2eXFWZXVRYzRpMjlIcWl5c2NCZXpwQTkxMmRwTzZKMHlYdjdMLS10VWF0VW44cHdmbGxMc3l1QWVTQjFZM0ZRMnV4SUtBVXU0NTlHQzVBTU9zeEF5WkZjOTFrMGFsbHJnOFpKZ191VjctRWluMUJ5RFRmZHp5Snl4bXhzTFE3a2pnaXA3OFVhemM?oc=5",
@@ -12833,6 +13277,42 @@
 "collected_at": "2026-12-01T13:17:13+00:00"
 },
 {
+"url": "https://www.asahi.com/articles/ASVCW1FS3VCWTIPE00XM.html",
+"source_url": "https://www.asahi.com/articles/ASVCW1FS3VCWTIPE00XM.html",
+"image": "https://imgopt.asahi.com/ogp/AS20261127002145_comm.jpg",
+"title": "事務所に入り被害男性と接触か 福岡刺殺事件、関与疑われる男を送検 [ 福岡県 ]：朝日新聞",
+"nationality": "",
+"publisher": "www.asahi.com",
+"pref": "福岡県",
+"topic": "傷害・暴行",
+"detected_at": "2026-11-27T06:30:00+00:00",
+"collected_at": "2026-12-01T14:25:14+00:00"
+},
+{
+"url": "https://www.jiji.com/jc/article?k=2026112600145&g=soc",
+"source_url": "https://www.jiji.com/jc/article?k=2026112600145&g=soc",
+"image": "https://www.jiji.com/news2/kiji_photos/202611/20261126ds53_ogp.jpg",
+"title": "事件２０分前、周辺カメラに逮捕の男か 福岡駐輪場刺殺、足取り捜査 ― 県警",
+"nationality": "",
+"publisher": "www.jiji.com",
+"pref": "福岡県",
+"topic": "傷害・暴行",
+"detected_at": "2026-11-26T06:15:00+00:00",
+"collected_at": "2026-12-01T14:25:14+00:00"
+},
+{
+"url": "https://mainichi.jp/articles/20261126/k00/00m/040/037000c",
+"source_url": "https://mainichi.jp/articles/20261126/k00/00m/040/037000c",
+"image": "https://cdn.mainichi.jp/vol1/2026/11/26/20261126k0000m040054000p/0c10.jpg?1",
+"title": "容疑者の男性、口論なくいきなり襲撃か 福岡・刺殺関与の疑い",
+"nationality": "",
+"publisher": "mainichi.jp",
+"pref": "福岡県",
+"topic": "傷害・暴行",
+"detected_at": "2026-11-26T05:15:00+00:00",
+"collected_at": "2026-12-01T14:25:14+00:00"
+},
+{
 "url": "https://www.asahi.com/articles/ASVCS5J6ZVCSUTIL01QM.html",
 "source_url": "https://www.asahi.com/articles/ASVCS5J6ZVCSUTIL01QM.html",
 "image": "https://imgopt.asahi.com/ogp/AS20261125000391_comm.jpg",
@@ -12846,9 +13326,9 @@
 }
 ],
 "status": {
-"last_attempt": "2026-12-01T14:08:16+00:00",
-"successful_queries": "33",
-"error": "殺人・重大暴力: HTTPError / 詐欺: HTTPError / 強盗・窃盗: HTTPError / 横領・汚職: HTTPError / 性犯罪: HTTPError / 薬物: HTTPError / 傷害・暴行: HTTPError / 逮捕・起訴: HTTPError",
-"last_success": "2026-12-01T14:08:16+00:00"
+"last_attempt": "2026-12-01T14:29:14+00:00",
+"successful_queries": "34",
+"error": "殺人・重大暴力: HTTPError / 詐欺: HTTPError / 強盗・窃盗: HTTPError / 横領・汚職: HTTPError / 性犯罪: HTTPError / 薬物: HTTPError / 逮捕・起訴: HTTPError",
+"last_success": "2026-12-01T14:29:14+00:00"
 }
 }
