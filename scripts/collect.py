@@ -179,6 +179,60 @@ GNEWS_QUERIES = ['逮捕', '起訴', '判決', '殺人', '強盗', '詐欺 逮�
                  '電子計算機使用詐欺 逮捕', 'SNS 詐欺 逮捕', '特殊詐欺 受け子 逮捕', '横領 逮捕', '大麻 逮捕', '危険運転 逮捕']
 
 
+# 報道機関の RSS（元記事への直リンク・画像付きのものが多い。Google を経由しないので転送先の解決が不要）
+FEEDS = [
+    ('Yahoo!ニュース', 'https://news.yahoo.co.jp/rss/topics/domestic.xml'),
+    ('Yahoo!ニュース', 'https://news.yahoo.co.jp/rss/categories/domestic.xml'),
+    ('NHKニュース', 'https://www.nhk.or.jp/rss/news/cat1.xml'),
+    ('朝日新聞', 'https://www.asahi.com/rss/asahi/national.rdf'),
+    ('毎日新聞', 'https://mainichi.jp/rss/etc/mainichi-flash.rss'),
+    ('産経ニュース', 'https://www.sankei.com/arc/outboundfeeds/rss/?outputType=xml'),
+    ('TBS NEWS DIG', 'https://newsdig.tbs.co.jp/list/feed/rss'),
+    ('時事通信', 'https://www.jiji.com/rss/ranking.rdf'),
+    ('47NEWS', 'https://www.47news.jp/rss/47news/national.xml'),
+    ('FNNプライムオンライン', 'https://www.fnn.jp/rss'),
+]
+NS_MEDIA = '{http://search.yahoo.com/mrss/}'
+
+
+def fetch_feed(publisher, url):
+    """RSS 2.0 / RSS 1.0(RDF) / Atom を読み、犯罪報道だけを返す。"""
+    root = ET.fromstring(get_text(url).encode('utf-8'))
+    out = []
+    for it in root.iter():
+        tag = it.tag.rsplit('}', 1)[-1]
+        if tag not in ('item', 'entry'):
+            continue
+        kids = {c.tag.rsplit('}', 1)[-1]: c for c in it}
+        raw = (kids['title'].text or '') if 'title' in kids else ''
+        link = ''
+        if 'link' in kids:
+            link = (kids['link'].text or kids['link'].get('href') or '').strip()
+        when = ''
+        for k in ('pubDate', 'date', 'updated', 'published'):
+            if k in kids and kids[k].text:
+                try:
+                    when = (parsedate_to_datetime(kids[k].text) if k == 'pubDate' else
+                            datetime.fromisoformat(kids[k].text.strip().replace('Z', '+00:00'))).astimezone(timezone.utc).isoformat()
+                except (TypeError, ValueError):
+                    pass
+                break
+        image = ''
+        for c in it:
+            t = c.tag
+            if t in (NS_MEDIA + 'thumbnail', NS_MEDIA + 'content') or (t.endswith('enclosure') and (c.get('type') or '').startswith('image')):
+                image = c.get('url') or ''
+                if image:
+                    break
+        title = mask_names(clean_title(raw))
+        if not title or not link.startswith('https://') or not is_crime_news(raw + ' ' + publisher, title):
+            continue
+        out.append({'url': link, 'source_url': link, 'image': image if image.startswith('https://') else '', 'title': title,
+                    'nationality': detect_nationality(title), 'publisher': publisher, 'pref': detect_pref(title),
+                    'topic': gnews_topic(title), 'detected_at': when or now(), 'collected_at': now()})
+    return out
+
+
 def gnews_topic(title):
     for k, v in (('殺人', '殺人・重大暴力'), ('殺害', '殺人・重大暴力'), ('不同意', '性犯罪'), ('わいせつ', '性犯罪'), ('性的', '性犯罪'),
                  ('強盗', '強盗・窃盗'), ('窃盗', '強盗・窃盗'), ('詐欺', '詐欺'), ('放火', '放火'), ('覚醒剤', '薬物'), ('大麻', '薬物'),
@@ -311,7 +365,7 @@ def decode_gnews(url):
 def add_thumbnails(items):
     """元記事 URL と共有用画像 URL を調べる。通信の失敗は最大3回まで再試行し、確定した記事だけ確認済みにする。"""
     todo = sorted((r for r in items.values() if not r.get('thumb_checked') and r.get('thumb_fail', 0) < 3),
-                  key=lambda r: r.get('detected_at') or '', reverse=True)[:MAX_THUMBS]
+                  key=lambda r: (bool(r.get('source_url')), r.get('detected_at') or ''), reverse=True)[:MAX_THUMBS]
     stat = {'decoded': 0, 'decode_fail': 0, 'og_found': 0, 'og_none': 0, 'fetch_fail': 0}
     deadline = time.time() + THUMB_SECONDS
     for r in todo:
@@ -359,6 +413,22 @@ def load_existing():
 def main():
     items, errors, success = load_existing(), [], 0
     seen_titles = {r.get('title') for r in items.values()}
+    feed_stat = {}
+    for publisher, url in FEEDS:  # 報道機関の RSS（直リンク）
+        try:
+            rows = fetch_feed(publisher, url)
+            added = 0
+            for r in rows:
+                if r['url'] not in items and r['title'] not in seen_titles:
+                    items[r['url']] = r
+                    seen_titles.add(r['title'])
+                    added += 1
+            feed_stat[url.split('/')[2]] = f'{len(rows)}件/新規{added}'
+            success += 1
+        except Exception as e:
+            feed_stat[url.split('/')[2]] = type(e).__name__
+        time.sleep(1)
+    print(f'::notice title=feeds::{feed_stat}')
     for i, q in enumerate(GNEWS_QUERIES):
         if i:
             time.sleep(5)

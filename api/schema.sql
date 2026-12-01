@@ -3,6 +3,7 @@ CREATE TABLE IF NOT EXISTS news (
   source_url   TEXT,
   image        TEXT,
   description  TEXT,
+  thumb_tries  INTEGER,
   title        TEXT NOT NULL,
   nationality  TEXT,
   publisher    TEXT,

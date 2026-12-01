@@ -125,6 +125,55 @@ async function handleContact(request, env, site) {
   return json({ ok: true, id }, 200, site);
 }
 
+// ---------- サムネイル・説明文の補完（元記事の共有用画像と説明文を読む。元記事 URL は収集側で解決済みのもの） ----------
+const ENRICH_PER_RUN = 25;  // 1回の実行で調べる件数（無料枠の外部アクセス50回・CPU時間に収める）
+async function headOf(url, maxBytes = 65536) {
+  const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; CrimeIndexBot/1.0)' }, redirect: 'follow', cf: { cacheTtl: 0 } });
+  if (!r.ok || !r.body) throw new Error('HTTP ' + r.status);
+  const reader = r.body.getReader(); const chunks = []; let n = 0;
+  while (n < maxBytes) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); n += value.length; }
+  reader.cancel().catch(() => {});
+  const buf = new Uint8Array(Math.min(n, maxBytes)); let o = 0;
+  for (const c of chunks) { const part = c.subarray(0, Math.min(c.length, buf.length - o)); buf.set(part, o); o += part.length; if (o >= buf.length) break; }
+  return { html: new TextDecoder().decode(buf), url: r.url };
+}
+const unesc = s => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+function meta(html, names) {
+  for (const n of names) {
+    const a = new RegExp(`<meta[^>]+(?:property|name)=["']${n}["'][^>]*content=["']([^"']+)`, 'i').exec(html)
+      || new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${n}["']`, 'i').exec(html);
+    if (a) return unesc(a[1]).trim();
+  }
+  return '';
+}
+function maskVictims(t) {  // 説明文中の「〇〇さん」（被害者など）を伏せる。罪名の語は残す
+  return t.replace(/[一-龥々〆ヵヶァ-ヴー・Ａ-Ｚａ-ｚ]{2,12}(?=(さん|ちゃん|くん))/g,
+    m => /詐欺|傷害|殺人|窃盗|強盗|暴行|放火|横領|違反|未遂|致死|遺棄|侵入|運転|業務|過失|性交|盗撮|特殊/.test(m) ? m : '（氏名略）');
+}
+async function enrich(env) {
+  const rows = (await env.DB.prepare(
+    `SELECT url, source_url FROM news WHERE image IS NULL AND source_url LIKE 'https://%' AND COALESCE(thumb_tries, 0) < 3
+     ORDER BY detected_at DESC LIMIT ?`).bind(ENRICH_PER_RUN).all()).results;
+  const st = { tried: rows.length, image: 0, no_image: 0, fetch_fail: 0 };
+  for (const row of rows) {
+    let src = row.source_url || '', image = null, desc = null;
+    try {
+      if (src && src.startsWith('https://')) {
+        const { html, url: finalUrl } = await headOf(src);
+        const img = meta(html, ['og:image', 'og:image:url', 'twitter:image']);
+        if (img) { const u = new URL(img, finalUrl); if (u.protocol === 'https:') image = u.href; }
+        const d = meta(html, ['og:description', 'twitter:description', 'description']).replace(/\s+/g, ' ');
+        if (d) desc = maskVictims(d.length > 160 ? d.slice(0, 160) + '…' : d);
+        st[image ? 'image' : 'no_image']++;
+      }
+    } catch (e) { st.fetch_fail++; (st.errors ??= []).length < 3 && st.errors.push(String(e.message || e).slice(0, 80)); }
+    await env.DB.prepare(
+      `UPDATE news SET source_url = COALESCE(?2, source_url), image = COALESCE(?3, image), description = COALESCE(?4, description),
+         thumb_tries = COALESCE(thumb_tries, 0) + 1 WHERE url = ?1`).bind(row.url, src || null, image, desc).run();
+  }
+  return st;
+}
+
 // ---------- 取り込み（公開サイトの JSON → D1。削除はしないので履歴が貯まる） ----------
 async function getJson(path) {
   const r = await fetch(DATA_BASE + path, { headers: { 'User-Agent': 'crime-index-ingest' } });
@@ -235,6 +284,10 @@ export default {
         if (!(await authorized(request, env.INGEST_TOKEN))) return json({ error: 'unauthorized' }, 401);
         return json(await ingestAll(env));
       }
+      if (request.method === 'POST' && url.pathname === '/api/enrich') {
+        if (!(await authorized(request, env.INGEST_TOKEN))) return json({ error: 'unauthorized' }, 401);
+        return json(await enrich(env));
+      }
       if (request.method === 'GET' && url.pathname === '/api/stats') {
         if (!(await authorized(request, env.INGEST_TOKEN))) return json({ error: 'unauthorized' }, 401);
         return json(await readStats(env));
@@ -263,7 +316,8 @@ export default {
       return json({ error: 'internal error' }, 500, site);
     }
   },
-  async scheduled(_event, env, ctx) {
-    ctx.waitUntil(ingestAll(env));
+  async scheduled(event, env, ctx) {
+    // 6時間ごと: 取り込み / 10分ごと: サムネイル・説明文の補完
+    ctx.waitUntil(event.cron === '*/10 * * * *' ? enrich(env) : ingestAll(env));
   },
 };
