@@ -16,7 +16,7 @@ DATA = ROOT / 'data'
 JSON_PATH, CSV_PATH = DATA / 'news.json', DATA / 'news.csv'
 KEEP_DAYS = int(os.getenv('CI_KEEP_DAYS', '365'))   # これより古いリンクは捨てる
 MAX_ITEMS = int(os.getenv('CI_MAX_ITEMS', '5000'))  # リポジトリ肥大化防止
-FIELDS = ['url', 'source_url', 'image', 'title', 'nationality', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
+FIELDS = ['url', 'source_url', 'image', 'description', 'title', 'nationality', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
 MAX_THUMBS = int(os.getenv('CI_MAX_THUMBS', '250'))  # 1回の実行でサムネイルを調べる件数
 THUMB_SECONDS = int(os.getenv('CI_THUMB_SECONDS', '1500'))  # サムネイル取得に使う最長時間（秒）
 WANTED_PATH = DATA / 'wanted.json'
@@ -267,6 +267,17 @@ def refresh_wanted():
     return len(people)
 
 
+def og_description(page):
+    """記事が共有用に用意している説明文（og:description / description）。160字まで。"""
+    for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:description|twitter:description|description)["\'][^>]*content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:description|twitter:description|description)["\']'):
+        m = re.search(pat, page)
+        if m:
+            d = re.sub(r'\s+', ' ', html.unescape(m.group(1))).strip()
+            return d[:160] + ('…' if len(d) > 160 else '')
+    return ''
+
+
 def og_image(page, base):
     """記事ページの共有用画像（og:image / twitter:image）の URL。画像そのものは保存しない。"""
     for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]*content=["\']([^"\']+)',
@@ -323,7 +334,9 @@ def add_thumbnails(items):
             r['thumb_checked'] = now()
             continue
         try:
-            r['image'] = og_image(get_text(src)[:400000], src)
+            page = get_text(src)[:400000]
+            r['image'] = og_image(page, src)
+            r['description'] = mask_names(og_description(page))
             r['thumb_checked'] = now()  # 取得できた（画像が無い記事も確定）
             stat['og_found' if r['image'] else 'og_none'] += 1
             time.sleep(1)

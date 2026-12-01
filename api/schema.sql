@@ -2,6 +2,7 @@ CREATE TABLE IF NOT EXISTS news (
   url          TEXT PRIMARY KEY,
   source_url   TEXT,
   image        TEXT,
+  description  TEXT,
   title        TEXT NOT NULL,
   nationality  TEXT,
   publisher    TEXT,
@@ -66,3 +67,17 @@ CREATE TABLE IF NOT EXISTS ingest_log (
   rows_affected INTEGER,
   error         TEXT
 );
+
+CREATE TABLE IF NOT EXISTS messages (
+  id         TEXT PRIMARY KEY,
+  created_at TEXT NOT NULL,
+  kind       TEXT NOT NULL,
+  target     TEXT,
+  message    TEXT NOT NULL,
+  email      TEXT,
+  ip_hash    TEXT NOT NULL,
+  user_agent TEXT,
+  status     TEXT NOT NULL DEFAULT 'new'
+);
+CREATE INDEX IF NOT EXISTS messages_ip_idx ON messages (ip_hash, created_at);
+CREATE INDEX IF NOT EXISTS messages_created_idx ON messages (created_at);
