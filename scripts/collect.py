@@ -5,7 +5,7 @@ GitHub Actions から定期実行する想定。追加ライブラリ不要（Py
 報道: URL・見出し（氏名を伏せ字化）・媒体・都道府県・トピック・検知日時のみ。記事本文・写真は保存しない（著作権）。
 手配: 警察庁ページの掲載内容を毎回まるごと置き換える（解除・逮捕で消えた人を残さない）。写真は保存しない。
 """
-import csv, html, json, os, re, time, urllib.parse, urllib.request
+import csv, html, json, os, re, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
@@ -16,7 +16,8 @@ DATA = ROOT / 'data'
 JSON_PATH, CSV_PATH = DATA / 'news.json', DATA / 'news.csv'
 KEEP_DAYS = int(os.getenv('CI_KEEP_DAYS', '365'))   # これより古いリンクは捨てる
 MAX_ITEMS = int(os.getenv('CI_MAX_ITEMS', '5000'))  # リポジトリ肥大化防止
-FIELDS = ['url', 'title', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
+FIELDS = ['url', 'source_url', 'image', 'title', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
+MAX_THUMBS = int(os.getenv('CI_MAX_THUMBS', '60'))  # 1回の実行でサムネイルを調べる件数
 WANTED_PATH = DATA / 'wanted.json'
 NPA_BASE = 'https://www.npa.go.jp/bureau/criminal/wanted/'
 UA = {'User-Agent': 'CrimeIndexSourceDiscovery/1.1 (+https://github.com/kokoaru-ltd/crime-index)'}
@@ -128,8 +129,9 @@ def normalize(a, topic):
     title = mask_names(clean_title(raw))
     if not is_crime_news(raw, title):
         return None
-    return {'url': url, 'title': title, 'publisher': host, 'pref': detect_pref(title), 'topic': topic,
-            'detected_at': dt, 'collected_at': now()}
+    img = str(a.get('socialimage') or '')
+    return {'url': url, 'source_url': url, 'image': img if img.startswith('https://') else '', 'title': title,
+            'publisher': host, 'pref': detect_pref(title), 'topic': topic, 'detected_at': dt, 'collected_at': now()}
 
 
 def fetch(topic, query):
@@ -141,6 +143,8 @@ def fetch(topic, query):
             with urllib.request.urlopen(req, timeout=40) as res:
                 data = json.loads(res.read().decode('utf-8', 'replace') or '{}')
             break
+        except urllib.error.HTTPError:  # 429 等のアクセス制限は待たずに次へ
+            raise
         except OSError:
             if attempt == 2:
                 raise
@@ -244,6 +248,59 @@ def refresh_wanted():
     return len(people)
 
 
+def og_image(page, base):
+    """記事ページの共有用画像（og:image / twitter:image）の URL。画像そのものは保存しない。"""
+    for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::url)?["\'][^>]*content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\']'):
+        m = re.search(pat, page)
+        if m:
+            u = urllib.parse.urljoin(base, html.unescape(m.group(1)).strip())
+            return u if u.startswith('https://') else ''
+    return ''
+
+
+def decode_gnews(url):
+    """Google ニュースの転送 URL から元記事の URL を求める。失敗時は空文字。"""
+    aid = urllib.parse.urlsplit(url).path.rstrip('/').split('/')[-1]
+    page = get_text('https://news.google.com/articles/' + aid)
+    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not (sg and ts):
+        return ''
+    payload = ['garturlreq', [['X', 'X', ['X', 'X'], None, None, 1, 1, 'US:en', None, 1, None, None, None, None, None, 0, 1],
+                              'X', 'X', 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0], aid, int(ts.group(1)), sg.group(1)]
+    body = urllib.parse.urlencode({'f.req': json.dumps([[['Fbv4je', json.dumps(payload), None, 'generic']]])}).encode()
+    req = urllib.request.Request('https://news.google.com/_/DotsSplashUi/data/batchexecute', data=body,
+                                 headers={**UA, 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        res = r.read().decode('utf-8', 'replace')
+    m = re.search(r'garturlres\\",\\"(https?://[^"\\]+)', res)
+    return m.group(1) if m else ''
+
+
+def add_thumbnails(items):
+    """サムネイル未確認の新しい記事から順に、元記事 URL と共有用画像 URL を調べる。"""
+    todo = sorted((r for r in items.values() if not r.get('thumb_checked')),
+                  key=lambda r: r.get('detected_at') or '', reverse=True)[:MAX_THUMBS]
+    found = 0
+    for r in todo:
+        r['thumb_checked'] = now()
+        try:
+            src = r.get('source_url') or ''
+            if not src and urllib.parse.urlsplit(r['url']).hostname == 'news.google.com':
+                src = decode_gnews(r['url'])
+                time.sleep(2)
+            if src.startswith('https://'):
+                r['source_url'] = src
+                if not r.get('image'):
+                    r['image'] = og_image(get_text(src)[:400000], src)
+                    time.sleep(1)
+            found += bool(r.get('image'))
+        except Exception:
+            continue
+    return len(todo), found
+
+
 def load_existing():
     if not JSON_PATH.exists():
         return {}
@@ -283,6 +340,8 @@ def main():
         except Exception as e:  # 1トピック失敗しても他は続行
             errors.append(f'{topic}: {type(e).__name__}')
 
+    checked, found = add_thumbnails(items)
+    print(f'thumbnails checked={checked} found={found}')
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).isoformat()
     key = lambda r: r.get('detected_at') or r.get('collected_at') or ''
     rows = sorted((r for r in items.values() if key(r) >= cutoff), key=key, reverse=True)[:MAX_ITEMS]
