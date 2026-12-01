@@ -1,13 +1,4 @@
-// CRIME INDEX 問い合わせ受付 Worker（Cloudflare Workers 無料枠 + D1）
-// スパム・詐欺対策:
-//  1. Turnstile（サーバー側で検証。action と hostname も照合）
-//  2. 送信元 Origin を Pages のドメインだけに限定
-//  3. ハニーポット欄・入力時間チェック（bot には成功を装って保存しない）
-//  4. IP ごとの送信回数制限（IP はソルト付きハッシュで保存し、生 IP は保存しない）＋全体の日次上限
-//  5. 本文の URL は 2 個まで・文字数制限・メール形式検証
-//  6. 送信者へ自動返信メールを送らない（フォームをスパム中継に使わせない）
-//  7. 通知（任意の Discord Webhook）には本文を含めない
-//  8. 保存期間を過ぎたデータを毎日自動削除
+// CRIME INDEX 問い合わせ受付 Worker
 
 const KINDS = new Set(['removal', 'correction', 'other']);
 const LIMIT_HOUR = 3, LIMIT_DAY = 10, LIMIT_GLOBAL_DAY = 200, MIN_FILL_MS = 4000;
