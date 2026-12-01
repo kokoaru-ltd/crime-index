@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+data/cases.json
+data/courts.json
