@@ -1,0 +1,22 @@
+name = "crime-index-contact"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://kokoaru-ltd.github.io"
+ALLOWED_HOSTNAME = "kokoaru-ltd.github.io"
+RETENTION_DAYS = "180"
+
+# wrangler d1 create crime-index-contact の出力に出る database_id に置き換える
+[[d1_databases]]
+binding = "DB"
+database_name = "crime-index-contact"
+database_id = "REPLACE_WITH_DATABASE_ID"
+
+[triggers]
+crons = ["23 3 * * *"]
+
+# シークレット（wrangler secret put で登録。ファイルには書かない）
+#   TURNSTILE_SECRET     Turnstile のシークレットキー
+#   IP_SALT              ランダム文字列（openssl rand -hex 32 など）
+#   DISCORD_WEBHOOK_URL  任意。新着通知先
