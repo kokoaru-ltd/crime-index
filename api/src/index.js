@@ -174,7 +174,7 @@ async function sameToken(a, b) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const allowed = (env.ALLOWED_ORIGINS || 'https://kokoaru-ltd.github.io').split(',');
     const origin = allowed.includes(request.headers.get('Origin') || '') ? request.headers.get('Origin') : '';
@@ -191,11 +191,18 @@ export default {
         return json(await ingestAll(env));
       }
       if (request.method !== 'GET') return json({ error: 'method not allowed' }, 405, origin);
-      if (url.pathname === '/api/news') return json(await readNews(url, env), 200, origin, 60);
-      if (url.pathname === '/api/courts') return json(await readCourts(url, env), 200, origin, 60);
-      if (url.pathname === '/api/wanted') return json(await readWanted(env), 200, origin, 60);
-      if (url.pathname === '/api/stats') return json(await readStats(env), 200, origin, 60);
-      return json({ error: 'not found' }, 404, origin);
+      const site = allowed[0];  // CORS は常にサイトのオリジン（キャッシュと両立させるため固定）
+      const cache = typeof caches !== 'undefined' ? caches.default : null;
+      const hit = cache ? await cache.match(request) : null;
+      if (hit) return hit;
+      let res;
+      if (url.pathname === '/api/news') res = json(await readNews(url, env), 200, site, 300);
+      else if (url.pathname === '/api/courts') res = json(await readCourts(url, env), 200, site, 300);
+      else if (url.pathname === '/api/wanted') res = json(await readWanted(env), 200, site, 300);
+      else if (url.pathname === '/api/stats') res = json(await readStats(env), 200, site, 60);
+      else return json({ error: 'not found' }, 404, site);
+      if (cache && ctx?.waitUntil) ctx.waitUntil(cache.put(request, res.clone()));
+      return res;
     } catch (e) {
       return json({ error: 'internal error' }, 500, origin);
     }

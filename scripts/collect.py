@@ -17,7 +17,8 @@ JSON_PATH, CSV_PATH = DATA / 'news.json', DATA / 'news.csv'
 KEEP_DAYS = int(os.getenv('CI_KEEP_DAYS', '365'))   # これより古いリンクは捨てる
 MAX_ITEMS = int(os.getenv('CI_MAX_ITEMS', '5000'))  # リポジトリ肥大化防止
 FIELDS = ['url', 'source_url', 'image', 'title', 'nationality', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
-MAX_THUMBS = int(os.getenv('CI_MAX_THUMBS', '60'))  # 1回の実行でサムネイルを調べる件数
+MAX_THUMBS = int(os.getenv('CI_MAX_THUMBS', '250'))  # 1回の実行でサムネイルを調べる件数
+THUMB_SECONDS = int(os.getenv('CI_THUMB_SECONDS', '1500'))  # サムネイル取得に使う最長時間（秒）
 WANTED_PATH = DATA / 'wanted.json'
 NPA_BASE = 'https://www.npa.go.jp/bureau/criminal/wanted/'
 UA = {'User-Agent': 'CrimeIndexSourceDiscovery/1.1 (+https://github.com/kokoaru-ltd/crime-index)'}
@@ -171,7 +172,11 @@ def fetch(topic, query):
 
 
 GNEWS_QUERIES = ['逮捕', '起訴', '判決', '殺人', '強盗', '詐欺 逮捕', '性的暴行 逮捕', '不同意性交', '放火', '覚醒剤 逮捕',
-                 '傷害 逮捕', 'ひき逃げ', '指名手配', '再逮捕']
+                 '傷害 逮捕', 'ひき逃げ', '指名手配', '再逮捕',
+                 # 件数の少ない分類を厚くする
+                 '不同意わいせつ 逮捕', '盗撮 逮捕', '痴漢 逮捕', '児童ポルノ 逮捕', '強制性交 判決', '性犯罪 起訴',
+                 '不正アクセス 逮捕', 'ランサムウェア 逮捕', 'サイバー攻撃 逮捕', 'フィッシング 逮捕', '不正指令電磁的記録 逮捕',
+                 '電子計算機使用詐欺 逮捕', 'SNS 詐欺 逮捕', '特殊詐欺 受け子 逮捕', '横領 逮捕', '大麻 逮捕', '危険運転 逮捕']
 
 
 def gnews_topic(title):
@@ -183,9 +188,9 @@ def gnews_topic(title):
     return '逮捕・起訴'
 
 
-def fetch_gnews(query):
+def fetch_gnews(query, when='when:2d'):
     """Google ニュース RSS（検索）から直近2日の見出し・リンク・媒体名を取得。本文・画像は取得しない。"""
-    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': query + ' when:2d', 'hl': 'ja', 'gl': 'JP', 'ceid': 'JP:ja'})
+    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': query + ' ' + when, 'hl': 'ja', 'gl': 'JP', 'ceid': 'JP:ja'})
     for attempt in range(3):
         try:
             body = get_text(url)
@@ -293,26 +298,40 @@ def decode_gnews(url):
 
 
 def add_thumbnails(items):
-    """サムネイル未確認の新しい記事から順に、元記事 URL と共有用画像 URL を調べる。"""
-    todo = sorted((r for r in items.values() if not r.get('thumb_checked')),
+    """元記事 URL と共有用画像 URL を調べる。通信の失敗は最大3回まで再試行し、確定した記事だけ確認済みにする。"""
+    todo = sorted((r for r in items.values() if not r.get('thumb_checked') and r.get('thumb_fail', 0) < 3),
                   key=lambda r: r.get('detected_at') or '', reverse=True)[:MAX_THUMBS]
-    found = 0
+    stat = {'decoded': 0, 'decode_fail': 0, 'og_found': 0, 'og_none': 0, 'fetch_fail': 0}
+    deadline = time.time() + THUMB_SECONDS
     for r in todo:
-        r['thumb_checked'] = now()
+        if time.time() > deadline:
+            break
         try:
             src = r.get('source_url') or ''
             if not src and urllib.parse.urlsplit(r['url']).hostname == 'news.google.com':
                 src = decode_gnews(r['url'])
                 time.sleep(2)
-            if src.startswith('https://'):
-                r['source_url'] = src
-                if not r.get('image'):
-                    r['image'] = og_image(get_text(src)[:400000], src)
-                    time.sleep(1)
-            found += bool(r.get('image'))
+                if not src:
+                    raise ValueError('decode failed')
+                stat['decoded'] += 1
+            r['source_url'] = src or r.get('source_url') or ''
         except Exception:
+            r['thumb_fail'] = r.get('thumb_fail', 0) + 1
+            stat['decode_fail'] += 1
             continue
-    return len(todo), found
+        if r.get('image'):
+            r['thumb_checked'] = now()
+            continue
+        try:
+            r['image'] = og_image(get_text(src)[:400000], src)
+            r['thumb_checked'] = now()  # 取得できた（画像が無い記事も確定）
+            stat['og_found' if r['image'] else 'og_none'] += 1
+            time.sleep(1)
+        except Exception:
+            r['thumb_fail'] = r.get('thumb_fail', 0) + 1
+            stat['fetch_fail'] += 1
+    print(f'::notice title=thumbnails::tried={len(todo)} {stat}')
+    return len(todo), stat['og_found']
 
 
 def load_existing():

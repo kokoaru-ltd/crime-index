@@ -52,28 +52,22 @@ def court_pref(court):
 
 
 def category(name):
-    if '強盗' in name:
-        return 'robbery'
-    if '殺人' in name or '傷害致死' in name:
-        return 'homicide'
-    if '放火' in name:
-        return 'arson'
-    if '詐欺' in name:
-        return 'fraud'
-    if '横領' in name or '背任' in name:
-        return 'embezzle'
-    if '窃盗' in name:
-        return 'robbery'
-    if re.search(r'不正アクセス|不正指令|電子計算機損壊|ウイルス', name):
-        return 'cyber'
-    if re.search(r'強制性交|強姦|強制わいせつ|不同意性交|不同意わいせつ|準強|児童買春|児童ポルノ|監護者', name):
-        return 'sexual'
-    if re.search(r'覚醒剤|覚せい剤|大麻|麻薬|向精神薬|あへん|危険ドラッグ', name):
-        return 'drugs'
-    if re.search(r'道路交通法|過失運転|危険運転|自動車運転|業務上過失', name):
-        return 'traffic'
-    if re.search(r'傷害|暴行|脅迫|逮捕監禁|監禁', name):
-        return 'violence'
+    """罪名（事件名）から分類。複数に当てはまる場合は重い順（人命 > 性犯罪 > 放火 > 強盗 > サイバー > 詐欺 …）。"""
+    rules = (
+        ('homicide', r'殺人|殺害|傷害致死|強盗致死|嘱託|同意殺'),
+        ('sexual', r'性交|強姦|わいせつ|淫行|児童ポルノ|児童買春|盗撮|痴漢|性的姿態|みだらな|監護者|青少年.*条例|迷惑(防止|行為防止)条例'),
+        ('arson', r'放火|失火'),
+        ('robbery', r'強盗|窃盗|万引|恐喝|ひったくり'),
+        ('cyber', r'不正アクセス|不正指令|電磁的記録|電子計算機|コンピュータ|サイバー|ウイルス|ランサム|フィッシング|著作権法|ネットワーク|情報処理'),
+        ('fraud', r'詐欺|偽造|有価証券|組織的な犯罪'),
+        ('embezzle', r'横領|背任|贈賄|収賄|公金|不正競争'),
+        ('drugs', r'覚醒剤|覚せい剤|大麻|麻薬|向精神薬|あへん|危険ドラッグ|薬物'),
+        ('traffic', r'道路交通法|過失運転|危険運転|自動車運転|業務上過失|ひき逃げ|酒酔い|酒気帯び'),
+        ('violence', r'傷害|暴行|脅迫|監禁|凶器|暴力行為'),
+    )
+    for cat, pat in rules:
+        if re.search(pat, name):
+            return cat
     return 'other'
 
 
