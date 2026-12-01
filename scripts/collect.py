@@ -70,6 +70,10 @@ TOPICS = {
     '放火': '(arson OR "arson attack")',
     'サイバー犯罪': '(ransomware OR cybercrime)',
     '横領・汚職': '(embezzlement OR bribery)',
+    '性犯罪': '("sexual assault" OR rape OR molestation OR indecent)',
+    '薬物': '(drugs OR narcotics OR stimulants OR cannabis)',
+    '傷害・暴行': '(assault OR stabbing OR injured)',
+    '逮捕・起訴': '(arrested OR indicted OR sentenced)',
 }
 # 実在の報道機関だけに限定（詐欺サイト・まとめサイトへのリンクを載せないため）
 DOMAINS = ('nhk.or.jp', 'asahi.com', 'mainichi.jp', 'yomiuri.co.jp', 'sankei.com', 'jiji.com', 'kyodonews.jp',
@@ -148,7 +152,11 @@ def parse_wanted(page, source):
         lines = [strip_tags(x) for x in re.split(r'<br\s*/?>', p.group(1))] if p else []
         links = [(urllib.parse.urljoin(source, h), strip_tags(t)) for h, t in re.findall(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)]
         links = [(h, t) for h, t in links if urllib.parse.urlsplit(h).scheme in ('http', 'https')]
-        out.append({'name': name[:age.start()].strip(), 'age': int(age.group(1)),
+        img = re.search(r'<img[^>]*src="([^"]+)"', body)
+        photo = urllib.parse.urljoin(source, img.group(1)) if img else ''
+        if urllib.parse.urlsplit(photo).hostname != 'www.npa.go.jp':  # 警察庁が掲載する写真だけ（直リンク表示）
+            photo = ''
+        out.append({'name': name[:age.start()].strip(), 'age': int(age.group(1)), 'photo': photo,
                     'features': ' '.join(l for l in lines[:-1] if l)[:100], 'charges': (lines[-1] if lines else '')[:100],
                     'agency': re.sub(r'[（(].*', '', links[0][1]).strip() if links else '',
                     'url': links[0][0] if links else source, 'source': source})

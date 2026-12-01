@@ -1,10 +1,11 @@
 {
-"checked_at": "2026-12-01T06:02:51+00:00",
+"checked_at": "2026-12-01T07:22:21+00:00",
 "source": "https://www.npa.go.jp/bureau/criminal/wanted/",
 "items": [
 {
 "name": "小暮 洋史 こぐれ ひろし",
 "age": 57,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/01_kogure.jpg",
 "features": "身長170cm位",
 "charges": "殺人",
 "agency": "群馬県警察手配",
@@ -14,6 +15,7 @@
 {
 "name": "小原 勝幸 おばら かつゆき",
 "age": 46,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/02_obara.jpg",
 "features": "身長170cm",
 "charges": "殺人",
 "agency": "岩手県警察手配",
@@ -23,6 +25,7 @@
 {
 "name": "見立 真一 みたて しんいち",
 "age": 47,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/04_mitate.jpg",
 "features": "身長167cm位",
 "charges": "殺人、凶器準備集合",
 "agency": "警視庁手配",
@@ -32,6 +35,7 @@
 {
 "name": "八田 與一 はった よいち",
 "age": 30,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/01.jpg",
 "features": "身長175ｃｍ位",
 "charges": "殺人・殺人未遂・道路交通法違反",
 "agency": "大分県警察手配",
@@ -41,6 +45,7 @@
 {
 "name": "リン ショウイ",
 "age": 53,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/05_rin.jpg",
 "features": "身長178cm位",
 "charges": "強盗殺人",
 "agency": "愛知県警察手配",
@@ -50,6 +55,7 @@
 {
 "name": "吉屋 強 よしや つよし",
 "age": 49,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/06_yoshiya.jpg",
 "features": "身長172cm位",
 "charges": "殺人",
 "agency": "警視庁手配",
@@ -59,6 +65,7 @@
 {
 "name": "リ カイ",
 "age": 62,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/08_rikai.jpg",
 "features": "身長165cm位",
 "charges": "強盗傷人",
 "agency": "警視庁手配",
@@ -68,6 +75,7 @@
 {
 "name": "越智 清 おち きよし",
 "age": 74,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/09_ochi.jpg",
 "features": "身長175cm位",
 "charges": "殺人",
 "agency": "大阪府警察手配",
@@ -77,6 +85,7 @@
 {
 "name": "宮内 雄大 みやうち ゆうだい",
 "age": 51,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/07_miyauchi.jpg",
 "features": "身長177cm位",
 "charges": "強盗致傷",
 "agency": "山梨県警察手配",
@@ -86,6 +95,7 @@
 {
 "name": "又吉 建男 またよし たけお",
 "age": 77,
+"photo": "https://www.npa.go.jp/bureau/criminal/wanted/img/11_matayoshi.jpg",
 "features": "身長172cm位",
 "charges": "殺人",
 "agency": "沖縄県警察手配",
