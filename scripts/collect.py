@@ -6,6 +6,8 @@ GitHub Actions から定期実行する想定。追加ライブラリ不要（Py
 手配: 警察庁ページの掲載内容を毎回まるごと置き換える（解除・逮捕で消えた人を残さない）。写真は保存しない。
 """
 import csv, html, json, os, re, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -38,10 +40,16 @@ def clean_title(t):
     return re.sub(r'\s+', ' ', t).strip()[:200]
 
 
+CRIME_NOUN = re.compile(r'詐欺|傷害|殺人|窃盗|強盗|暴行|放火|横領|背任|収賄|贈賄|監禁|脅迫|恐喝|わいせつ|覚醒剤|大麻|麻薬|'
+                        r'違反|未遂|致死|遺棄|侵入|運転|逃走|誘拐|偽造|損壊|妨害|業務|過失|性交|盗撮|銃刀|不正|器物|公然|名誉|特殊')
+
+
 def mask_names(t):
-    """見出し中の個人名を伏せる（容疑者・被告・被害者など）。完全ではないため公開前の目視確認を推奨。"""
-    t = re.sub(rf'{NAME}(?=(容疑者|被告人|被告|受刑者|死刑囚|元被告|被疑者|容疑))', '（氏名略）', t)
-    return re.sub(rf'{NAME}(?=(さん|ちゃん|くん|氏))', '（氏名略）', t)
+    """見出し中の個人名を伏せる（容疑者・被告・被害者など）。罪名の語（「詐欺容疑」等）は伏せない。機械処理のため完全ではない。"""
+    def sub(m):
+        return m.group(0) if CRIME_NOUN.search(m.group(0)) else '（氏名略）'
+    t = re.sub(rf'{NAME}(?=(容疑者|被告人|被告|受刑者|死刑囚|元被告|被疑者|容疑$))', sub, t)
+    return re.sub(rf'{NAME}(?=(さん|ちゃん|くん|氏))', sub, t)
 
 
 # 見出しにこれらが無ければ犯罪報道とみなさない／娯楽・広告系は除外
@@ -49,11 +57,24 @@ CRIME_WORDS = ('逮捕', '容疑', '被告', '判決', '起訴', '送検', '懲�
                '強盗', '窃盗', '詐欺', '放火', '横領', '背任', '贈賄', '収賄', '傷害', '暴行', '死体遺棄', 'ひき逃げ',
                '不正アクセス', 'ランサム', '特殊詐欺', '指名手配', '捜査本部', '家宅捜索', '書類送検', '供述', '被害届')
 EXCLUDE_WORDS = ('映画', 'ドラマ', 'ティザー', '予告編', '朗読', '舞台', '小説', 'アニメ', 'ゲーム', '新ムービー', '出演',
-                 '放送', 'ORICON', 'プレスリリース', 'PR TIMES', '番組', 'ミステリー', '主演')
+                 '放送', 'ORICON', 'プレスリリース', 'PR TIMES', '番組', 'ミステリー', '主演', '上映', '映画館', '字幕',
+                 '配信', '最終回', '話題作', 'Lemino', 'TVer', 'U-NEXT', 'Netflix', '犯人役', 'キャスト',
+                 # 国外の事件（国内の犯罪に限定）
+                 'ＡＦＰ', 'AFP', 'ロイター', '聯合', '新華社', 'Chosunbiz', '中央日報', '朝鮮日報', 'ハンギョレ', 'KOREA WAVE',
+                 'WoW!Korea', 'CNN', 'BBC', '韓国・', '米国・', '中国・', '台湾・', 'ロシア・', '北朝鮮', 'イラン', 'ウクライナ',
+                 '米・', '英・', '仏・', '独・', '豪・', 'ニューヨーク', 'ソウル', '北京', '上海', '香港')
+
+
+FOREIGN = re.compile(r'(韓国|中国|米国|アメリカ|台湾|ロシア|ベトナム|タイ|フィリピン|インド|英国|フランス|ドイツ|ブラジル|メキシコ)'
+                     r'(?!籍|人)[：:、・の]|^(韓国|中国|米国|台湾)(?!籍|人)|Vietnam\.vn|BigGo|韓国歌手|大統領')
+
+
+def is_foreign(text):
+    return bool(FOREIGN.search(text))
 
 
 def is_crime_news(raw, title):
-    return any(w in title for w in CRIME_WORDS) and not any(w in raw for w in EXCLUDE_WORDS)
+    return any(w in title for w in CRIME_WORDS) and not any(w in raw for w in EXCLUDE_WORDS) and not is_foreign(raw)
 
 
 def detect_pref(t):
@@ -131,6 +152,52 @@ def fetch(topic, query):
     return [r for a in data['articles'] if isinstance(a, dict) and (r := normalize(a, topic))]
 
 
+GNEWS_QUERIES = ['逮捕', '起訴', '判決', '殺人', '強盗', '詐欺 逮捕', '性的暴行 逮捕', '不同意性交', '放火', '覚醒剤 逮捕',
+                 '傷害 逮捕', 'ひき逃げ', '指名手配', '再逮捕']
+
+
+def gnews_topic(title):
+    for k, v in (('殺人', '殺人・重大暴力'), ('殺害', '殺人・重大暴力'), ('不同意', '性犯罪'), ('わいせつ', '性犯罪'), ('性的', '性犯罪'),
+                 ('強盗', '強盗・窃盗'), ('窃盗', '強盗・窃盗'), ('詐欺', '詐欺'), ('放火', '放火'), ('覚醒剤', '薬物'), ('大麻', '薬物'),
+                 ('傷害', '傷害・暴行'), ('暴行', '傷害・暴行'), ('横領', '横領・汚職'), ('収賄', '横領・汚職')):
+        if k in title:
+            return v
+    return '逮捕・起訴'
+
+
+def fetch_gnews(query):
+    """Google ニュース RSS（検索）から直近2日の見出し・リンク・媒体名を取得。本文・画像は取得しない。"""
+    url = 'https://news.google.com/rss/search?' + urllib.parse.urlencode({'q': query + ' when:2d', 'hl': 'ja', 'gl': 'JP', 'ceid': 'JP:ja'})
+    for attempt in range(3):
+        try:
+            body = get_text(url)
+            root = ET.fromstring(body)
+            break
+        except (OSError, ET.ParseError):  # 混雑・ボット判定時は待って再試行
+            if attempt == 2:
+                raise
+            time.sleep(30 * (attempt + 1))
+    out = []
+    for it in root.iter('item'):
+        src = it.find('source')
+        name = (src.text or '').strip() if src is not None else ''
+        host = urllib.parse.urlsplit(src.get('url', '') if src is not None else '').hostname or ''
+        raw = it.findtext('title') or ''
+        if name and raw.endswith(' - ' + name):
+            raw = raw[: -len(name) - 3]
+        title = mask_names(clean_title(raw))
+        link = it.findtext('link') or ''
+        if not title or not is_crime_news(raw + ' ' + name, title) or urllib.parse.urlsplit(link).scheme != 'https':
+            continue
+        try:
+            dt = parsedate_to_datetime(it.findtext('pubDate')).astimezone(timezone.utc).isoformat()
+        except (TypeError, ValueError):
+            dt = ''
+        out.append({'url': link, 'title': title, 'publisher': name or host, 'pref': detect_pref(title),
+                    'topic': gnews_topic(title), 'detected_at': dt, 'collected_at': now()})
+    return out
+
+
 def get_text(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as res:
         return res.read().decode('utf-8', 'replace')
@@ -188,9 +255,23 @@ def load_existing():
 
 def main():
     items, errors, success = load_existing(), [], 0
-    for r in items.values():  # 伏せ字ルールを改善したら既存分にも再適用
+    seen_titles = {r.get('title') for r in items.values()}
+    for i, q in enumerate(GNEWS_QUERIES):
+        if i:
+            time.sleep(5)
+        try:
+            for r in fetch_gnews(q):
+                if r['url'] not in items and r['title'] not in seen_titles:  # 同じ見出しの重複を除く
+                    items[r['url']] = r
+                    seen_titles.add(r['title'])
+            success += 1
+        except Exception as e:
+            errors.append(f'GoogleNews {q}: {type(e).__name__}')
+    for r in list(items.values()):  # 伏せ字・除外ルールを改善したら既存分にも再適用
         r['title'] = mask_names(r.get('title', ''))
         r.setdefault('pref', detect_pref(r['title']))
+        if any(w in r['title'] + ' ' + r.get('publisher', '') for w in EXCLUDE_WORDS) or is_foreign(r['title'] + ' ' + r.get('publisher', '')):
+            del items[r['url']]
     before = len(items)
     for i, (topic, query) in enumerate(TOPICS.items()):
         if i:
