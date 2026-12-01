@@ -16,7 +16,7 @@ DATA = ROOT / 'data'
 JSON_PATH, CSV_PATH = DATA / 'news.json', DATA / 'news.csv'
 KEEP_DAYS = int(os.getenv('CI_KEEP_DAYS', '365'))   # これより古いリンクは捨てる
 MAX_ITEMS = int(os.getenv('CI_MAX_ITEMS', '5000'))  # リポジトリ肥大化防止
-FIELDS = ['url', 'source_url', 'image', 'title', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
+FIELDS = ['url', 'source_url', 'image', 'title', 'nationality', 'publisher', 'pref', 'topic', 'detected_at', 'collected_at']
 MAX_THUMBS = int(os.getenv('CI_MAX_THUMBS', '60'))  # 1回の実行でサムネイルを調べる件数
 WANTED_PATH = DATA / 'wanted.json'
 NPA_BASE = 'https://www.npa.go.jp/bureau/criminal/wanted/'
@@ -46,11 +46,24 @@ CRIME_NOUN = re.compile(r'詐欺|傷害|殺人|窃盗|強盗|暴行|放火|横�
 
 
 def mask_names(t):
-    """見出し中の個人名を伏せる（容疑者・被告・被害者など）。罪名の語（「詐欺容疑」等）は伏せない。機械処理のため完全ではない。"""
+    """被害者など「〇〇さん」と敬称付きで書かれた氏名だけ伏せる（掲載基準: 被害者の氏名は収録しない）。
+    被疑者・被告の氏名は報道の見出しのまま表示する。罪名の語（「詐欺」等）は伏せない。"""
     def sub(m):
         return m.group(0) if CRIME_NOUN.search(m.group(0)) else '（氏名略）'
-    t = re.sub(rf'{NAME}(?=(容疑者|被告人|被告|受刑者|死刑囚|元被告|被疑者|容疑$))', sub, t)
-    return re.sub(rf'{NAME}(?=(さん|ちゃん|くん|氏))', sub, t)
+    return re.sub(rf'{NAME}(?=(さん|ちゃん|くん))', sub, t)
+
+
+NATIONS = ('中国|韓国|北朝鮮|台湾|ベトナム|フィリピン|タイ|インドネシア|マレーシア|シンガポール|カンボジア|ミャンマー|ラオス|モンゴル|'
+           'インド|ネパール|スリランカ|バングラデシュ|パキスタン|アフガニスタン|イラン|イラク|トルコ|ロシア|ウクライナ|ウズベキスタン|'
+           'ブラジル|ペルー|コロンビア|ボリビア|アルゼンチン|チリ|メキシコ|米国|アメリカ|カナダ|英国|イギリス|フランス|ドイツ|イタリア|'
+           'スペイン|ナイジェリア|ガーナ|ケニア|エジプト|オーストラリア|ニュージーランド|外国|無')
+
+
+def detect_nationality(t):
+    """見出しに「〇〇籍」と書かれている場合だけ国籍を取り出す（推定はしない）。"""
+    m = re.search(rf'({NATIONS})(?:国)?籍', t or '')
+    return m.group(1) + '籍' if m else ''
+
 
 
 # 見出しにこれらが無ければ犯罪報道とみなさない／娯楽・広告系は除外
@@ -131,7 +144,8 @@ def normalize(a, topic):
         return None
     img = str(a.get('socialimage') or '')
     return {'url': url, 'source_url': url, 'image': img if img.startswith('https://') else '', 'title': title,
-            'publisher': host, 'pref': detect_pref(title), 'topic': topic, 'detected_at': dt, 'collected_at': now()}
+            'nationality': detect_nationality(title), 'publisher': host, 'pref': detect_pref(title), 'topic': topic,
+            'detected_at': dt, 'collected_at': now()}
 
 
 def fetch(topic, query):
@@ -197,7 +211,7 @@ def fetch_gnews(query):
             dt = parsedate_to_datetime(it.findtext('pubDate')).astimezone(timezone.utc).isoformat()
         except (TypeError, ValueError):
             dt = ''
-        out.append({'url': link, 'title': title, 'publisher': name or host, 'pref': detect_pref(title),
+        out.append({'url': link, 'title': title, 'nationality': detect_nationality(title), 'publisher': name or host, 'pref': detect_pref(title),
                     'topic': gnews_topic(title), 'detected_at': dt, 'collected_at': now()})
     return out
 
@@ -318,7 +332,11 @@ def main():
             time.sleep(5)
         try:
             for r in fetch_gnews(q):
-                if r['url'] not in items and r['title'] not in seen_titles:  # 同じ見出しの重複を除く
+                old = items.get(r['url'])
+                if old is not None:  # 既存は見出し・国籍だけ更新（初回検知日時やサムネイルは保持）
+                    old['title'], old['nationality'] = r['title'], r['nationality']
+                    old['pref'] = r['pref'] or old.get('pref', '')
+                elif r['title'] not in seen_titles:  # 同じ見出しの重複を除く
                     items[r['url']] = r
                     seen_titles.add(r['title'])
             success += 1
@@ -327,6 +345,7 @@ def main():
     for r in list(items.values()):  # 伏せ字・除外ルールを改善したら既存分にも再適用
         r['title'] = mask_names(r.get('title', ''))
         r.setdefault('pref', detect_pref(r['title']))
+        r['nationality'] = detect_nationality(r['title'])
         if any(w in r['title'] + ' ' + r.get('publisher', '') for w in EXCLUDE_WORDS) or is_foreign(r['title'] + ' ' + r.get('publisher', '')):
             del items[r['url']]
     before = len(items)
@@ -335,7 +354,8 @@ def main():
             time.sleep(10)  # GDELT は 5 秒に 1 回を超えるアクセスを制限する
         try:
             for r in fetch(topic, query):
-                items.setdefault(r['url'], r)  # 既存は上書きしない（初回検知日時を保持）
+                old = items.setdefault(r['url'], r)  # 既存は初回検知日時を保持し、見出し・国籍だけ更新
+                old['title'], old['nationality'] = r['title'], r['nationality']
             success += 1
         except Exception as e:  # 1トピック失敗しても他は続行
             errors.append(f'{topic}: {type(e).__name__}')
