@@ -32,11 +32,14 @@ jobs:
       - name: Collect court case list (new entries only)
         run: python scripts/courts.py
         continue-on-error: true
+      - name: Collect missing-person statistics and official links
+        run: python scripts/missing.py
+        continue-on-error: true
       - name: Commit data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/news.json data/news.csv data/wanted.json data/courts.csv
+          git add data/news.json data/news.csv data/wanted.json data/courts.csv data/missing.json
           git diff --cached --quiet || (git commit -m 'data: update collected data' && git pull --rebase origin main && git push)
       - name: Export JSON snapshots
         run: python scripts/export_json.py

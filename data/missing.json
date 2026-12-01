@@ -1,0 +1,463 @@
+{
+"checked_at": "2026-12-01T13:56:12+00:00",
+"links_source": "https://www.npa.go.jp/bureau/safetylife/fumei/index.html",
+"stats_source": "https://www.npa.go.jp/publications/statistics/safetylife/yukue.html",
+"stats_csv": "https://www.npa.go.jp/publications/statistics/safetylife/R07yukuefumeisha.csv",
+"links": [
+{
+"region": "北海道・東北管区",
+"name": "北海道警察",
+"url": "http://www.police.pref.hokkaido.lg.jp/incident/incident.html"
+},
+{
+"region": "北海道・東北管区",
+"name": "青森県警察",
+"url": "https://www.police.pref.aomori.jp/seianbu/jinan/hogo_humeitop.html"
+},
+{
+"region": "北海道・東北管区",
+"name": "岩手県警察",
+"url": "https://www.pref.iwate.jp/kenkei/anzen/joho/yukuefumei/index.html"
+},
+{
+"region": "北海道・東北管区",
+"name": "宮城県警察",
+"url": "https://www.police.pref.miyagi.jp/kentai/yukuehumei/yukuehumei.html"
+},
+{
+"region": "北海道・東北管区",
+"name": "秋田県警察",
+"url": "https://www.police.pref.akita.lg.jp/kenkei/inform/missing"
+},
+{
+"region": "北海道・東北管区",
+"name": "山形県警察",
+"url": "http://www.pref.yamagata.jp/800066/kensei/police/yukue-fumei.html"
+},
+{
+"region": "北海道・東北管区",
+"name": "福島県警察",
+"url": "https://www.police.pref.fukushima.jp/03_07_01yukue.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "警視庁",
+"url": "https://www.keishicho.metro.tokyo.lg.jp/sodan/madoguchi/missing/index.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "茨城県警察",
+"url": "http://www.pref.ibaraki.jp/kenkei/a07_toiawase/yukuefumei/index.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "栃木県警察",
+"url": "http://www.pref.tochigi.lg.jp/keisatu/n12/first-level/yukuehumei.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "群馬県警察",
+"url": "https://www.police.pref.gunma.jp/28802.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "埼玉県警察",
+"url": "https://www.police.pref.saitama.lg.jp/c0020/kurashi/2018yukuefumeiindex.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "千葉県警察",
+"url": "http://www.police.pref.chiba.jp/kojyoka/safe-life_protect-missing.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "神奈川県警察",
+"url": "https://www.police.pref.kanagawa.jp/sodan/sodan_kujo_joho/mesd0001.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "新潟県警察",
+"url": "http://www.pref.niigata.lg.jp/site/kenkei/sonota-missing-person-index.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "山梨県警察",
+"url": "http://www.pref.yamanashi.jp/police/p_anzen/oshirase/yukuehumei.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "長野県警察",
+"url": "http://www.pref.nagano.lg.jp/police/oshirase/seian/fumei/index.html"
+},
+{
+"region": "警視庁・関東管区",
+"name": "静岡県警察",
+"url": "https://www.pref.shizuoka.jp/police/kurashi/bohan/yukuehumei.html"
+},
+{
+"region": "中部管区",
+"name": "富山県警察",
+"url": "https://police.pref.toyama.jp/6123/anzen/seikatsuanzen/sousa/kj00014801.html"
+},
+{
+"region": "中部管区",
+"name": "石川県警察",
+"url": "http://www2.police.pref.ishikawa.lg.jp/security/security19/security01.html"
+},
+{
+"region": "中部管区",
+"name": "福井県警察",
+"url": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yukuefumei-joho.html"
+},
+{
+"region": "中部管区",
+"name": "岐阜県警察",
+"url": "https://www.pref.gifu.lg.jp/site/police/379269.html"
+},
+{
+"region": "中部管区",
+"name": "愛知県警察",
+"url": "http://www.pref.aichi.jp/police/anzen/sousa/yukuefumei/index.html"
+},
+{
+"region": "中部管区",
+"name": "三重県警察",
+"url": "https://www.police.pref.mie.jp/provide_info/yukue_humei.html"
+},
+{
+"region": "近畿管区",
+"name": "滋賀県警察",
+"url": "https://www.pref.shiga.lg.jp/police/seikatu/seikatu/104407.html"
+},
+{
+"region": "近畿管区",
+"name": "京都府警察",
+"url": "http://www.pref.kyoto.jp/fukei/anzen/yukuefumei/index.html"
+},
+{
+"region": "近畿管区",
+"name": "大阪府警察",
+"url": "https://www.police.pref.osaka.lg.jp/seikatsu/yukuefumeisya/index.html"
+},
+{
+"region": "近畿管区",
+"name": "兵庫県警察",
+"url": "http://www.police.pref.hyogo.lg.jp/sodan/missing/index.htm"
+},
+{
+"region": "近畿管区",
+"name": "奈良県警察",
+"url": "http://www.police.pref.nara.jp/0000000285.html"
+},
+{
+"region": "近畿管区",
+"name": "和歌山県警察",
+"url": "https://www.police.pref.wakayama.lg.jp/01_anzen/fumei/fumeilist/index.html"
+},
+{
+"region": "中国・四国管区",
+"name": "鳥取県警察",
+"url": "http://www.pref.tottori.lg.jp/293254.htm"
+},
+{
+"region": "中国・四国管区",
+"name": "島根県警察",
+"url": "http://www.pref.shimane.lg.jp/police/04_consultation_and_inquiry/missing_person/"
+},
+{
+"region": "中国・四国管区",
+"name": "岡山県警察",
+"url": "https://www.pref.okayama.jp/page/detail-86114.html"
+},
+{
+"region": "中国・四国管区",
+"name": "広島県警察",
+"url": "http://www.pref.hiroshima.lg.jp/site/police12/list1440-5496.html"
+},
+{
+"region": "中国・四国管区",
+"name": "山口県警察",
+"url": "https://www.pref.yamaguchi.lg.jp/site/police/10531.html"
+},
+{
+"region": "中国・四国管区",
+"name": "徳島県警察",
+"url": "http://www.police.pref.tokushima.jp/03jyouho/p8433/index.html"
+},
+{
+"region": "中国・四国管区",
+"name": "香川県警察",
+"url": "https://www.pref.kagawa.lg.jp/police/otazune/yukuefumei/index.html"
+},
+{
+"region": "中国・四国管区",
+"name": "愛媛県警察",
+"url": "http://www.police.pref.ehime.jp/seiki/yukuefumei/fumei.htm"
+},
+{
+"region": "中国・四国管区",
+"name": "高知県警察",
+"url": "https://www.police.pref.kochi.lg.jp/docs/2023103000485/"
+},
+{
+"region": "九州管区・沖縄",
+"name": "福岡県警察",
+"url": "http://www.police.pref.fukuoka.jp/seian/kotai/yukuefumeitehai/fumeitehaiindex.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "佐賀県警察",
+"url": "https://www.police.pref.saga.jp/yukuefumei.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "長崎県警察",
+"url": "http://www.police.pref.nagasaki.jp/police/kurashi/joho-teikyo/yukuefumei-onegai/"
+},
+{
+"region": "九州管区・沖縄",
+"name": "熊本県警察",
+"url": "https://www.pref.kumamoto.jp/site/police/180945.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "大分県警察",
+"url": "http://www.pref.oita.jp/site/keisatu/yukuefumei.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "宮崎県警察",
+"url": "http://www.pref.miyazaki.lg.jp/police/yukuefumeisha/index.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "鹿児島県警察",
+"url": "http://www.pref.kagoshima.jp/ja11/yukuehumei.html"
+},
+{
+"region": "九州管区・沖縄",
+"name": "沖縄県警察",
+"url": "http://www.police.pref.okinawa.jp/docs/2015030300028/"
+}
+],
+"related": [
+{
+"region": "関連リンク",
+"name": "行方のわからない認知症高齢者等をお探しの方へ（厚生労働省サイト）",
+"url": "http://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000052978.html"
+}
+],
+"stats": {
+"total": {
+"男性": [
+50289,
+54259,
+57410,
+52502,
+50918
+],
+"女性": [
+28929,
+30651,
+32734,
+30061,
+29568
+],
+"総数": [
+79218,
+84910,
+90144,
+82563,
+80486
+]
+},
+"age": [
+[
+"９歳以下",
+[
+1010,
+1061,
+1115,
+1035,
+982
+]
+],
+[
+"10歳代",
+[
+13577,
+14959,
+17732,
+16645,
+18288
+]
+],
+[
+"20歳代",
+[
+15714,
+16848,
+17600,
+15053,
+13661
+]
+],
+[
+"30歳代",
+[
+9628,
+10342,
+10073,
+8927,
+8026
+]
+],
+[
+"40歳代",
+[
+6841,
+7020,
+7433,
+6637,
+6330
+]
+],
+[
+"50歳代",
+[
+5351,
+5623,
+6240,
+5835,
+5965
+]
+],
+[
+"60歳代",
+[
+4149,
+4529,
+4490,
+4151,
+4175
+]
+],
+[
+"70歳代",
+[
+10242,
+10779,
+10821,
+9790,
+9259
+]
+],
+[
+"80歳以上",
+[
+12706,
+13749,
+14640,
+14490,
+13800
+]
+]
+],
+"cause": [
+[
+"疾病関係",
+[
+23308,
+24719,
+25060,
+23663,
+22753
+]
+],
+[
+"家庭関係",
+[
+12415,
+12899,
+13699,
+12466,
+12599
+]
+],
+[
+"事業・職業関係",
+[
+8814,
+9615,
+9652,
+6722,
+5340
+]
+],
+[
+"学業関係",
+[
+1750,
+1771,
+1954,
+1830,
+1916
+]
+],
+[
+"異性関係",
+[
+1240,
+1272,
+1249,
+1519,
+1713
+]
+],
+[
+"犯罪関係",
+[
+420,
+407,
+479,
+604,
+621
+]
+],
+[
+"その他",
+[
+15477,
+17147,
+19068,
+15478,
+14891
+]
+],
+[
+"不詳",
+[
+15794,
+17080,
+18983,
+20281,
+20653
+]
+]
+],
+"dementia": [
+17636,
+18709,
+19039,
+18121,
+17345
+],
+"years": [
+2021,
+2022,
+2023,
+2024,
+2025
+]
+}
+}
