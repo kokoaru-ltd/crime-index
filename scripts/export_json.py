@@ -1,14 +1,10 @@
-"""data/cases.csv と data/courts.csv から data/cases.json と data/courts.json を作る（公開時に生成。コミットしない）。"""
+"""公開時に data/ へ取り込み用 JSON を生成する（コミットしない）。
+cases.json / news-latest.json（新しい200件）/ courts-latest.json（新しい400件）。"""
 import csv
 import json
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / 'data'
-
-
-def rows(name):
-    with (DATA / name).open(encoding='utf-8-sig', newline='') as f:
-        return list(csv.DictReader(f))
 
 
 def number(v):
@@ -23,5 +19,9 @@ def write(name, items):
     print(name, len(items))
 
 
-write('cases.json', [{**r, 'years': number(r.get('years'))} for r in rows('cases.csv')])
-write('courts.json', rows('courts.csv'))
+with (DATA / 'cases.csv').open(encoding='utf-8-sig', newline='') as f:
+    write('cases.json', [{**r, 'years': number(r.get('years'))} for r in csv.DictReader(f)])
+with (DATA / 'courts.csv').open(encoding='utf-8-sig', newline='') as f:
+    write('courts-latest.json', list(csv.DictReader(f))[:400])
+news = json.loads((DATA / 'news.json').read_text(encoding='utf-8')).get('items', [])
+write('news-latest.json', news[:200])
