@@ -1,9 +1,11 @@
 ﻿id,date,pref,cat,case_no,case_name,court,result,lower_court,kind,url,pdf
 97650,2026-12-14,香川県,robbery,令和8(あ)473,組織的な犯罪の処罰及び犯罪収益の規制等に関する法律違反、詐欺、窃盗被告事件,最高裁判所第二小法廷,決定 棄却,高松高等裁判所 令和7(う)51,最高裁判例,https://www.courts.go.jp/hanrei/97650/detail2/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97650.pdf
 97668,2026-12-04,静岡県,homicide,令和7(わ)110,殺人、銃砲刀剣類所持等取締法違反被告事件,静岡地方裁判所 浜松支部,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97668/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97668.pdf
+97673,2026-12-03,宮城県,robbery,令和8(う)61,窃盗,仙台高等裁判所,,山形地方裁判所 令和7(わ)198,下級裁裁判例,https://www.courts.go.jp/hanrei/97673/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97673.pdf
 97624,2026-12-03,広島県,homicide,令和8(う)82,強盗致死,広島高等裁判所,棄却,広島地方裁判所 令和7(わ)559,下級裁裁判例,https://www.courts.go.jp/hanrei/97624/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97624.pdf
 97484,2026-11-20,栃木県,traffic,令和7(わ)155,危険運転致死(予備的訴因 過失運転致死),宇都宮地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97484/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97484.pdf
 97357,2026-11-19,栃木県,public,令和8(わ)298,職業安定法違反,宇都宮地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97357/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97357.pdf
+97664,2026-11-16,神奈川県,homicide,令和5(わ)617,脅迫、暴行、殺人、死体損壊,横浜地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97664/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97664.pdf
 97644,2026-11-12,福岡県,traffic,令和8(わ)607,過失運転致死傷被告事件,福岡地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97644/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97644.pdf
 97349,2026-11-12,埼玉県,traffic,令和8(わ)228,道路交通法違反,さいたま地方裁判所 越谷支部,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97349/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97349.pdf
 97626,2026-11-11,宮城県,fraud,令和7(わ)98号等,所在国外移送略取・誘拐、詐欺,仙台地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/97626/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-97626.pdf
@@ -571,7 +573,7 @@
 94024,2025-02-25,東京都,embezzle,令和5特(わ)1278,不正競争防止法違反,東京地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/94024/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-94024.pdf
 93944,2025-02-25,千葉県,other,令和6(わ)1763,公契約関係競売入札妨害被告事件,千葉地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/93944/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93944.pdf
 93906,2025-02-25,北海道,robbery,令和6(わ)45,窃盗、私電磁的記録不正作出・同供用,釧路地方裁判所 帯広支部,,,下級裁裁判例,https://www.courts.go.jp/hanrei/93906/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93906.pdf
-94019,2025-02-21,東京都,homicide,令和5(あ)541,殺人、非現住建造物等放火、有印公文書偽造、同行使、有印私文書偽造、同行使、詐欺、詐欺未遂被告事件,最高裁判所第二小法廷,判決 棄却,東京高等裁判所,最高裁判例,https://www.courts.go.jp/hanrei/94019/detail2/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-94019.pdf
+94019,2025-02-21,,homicide,令和5(あ)541,殺人、非現住建造物等放火、有印公文書偽造、同行使、有印私文書偽造、同行使、詐欺、詐欺未遂被告事件,最高裁判所第二小法廷,判決 棄却 東京高等裁判所 0,,最高裁判例,https://www.courts.go.jp/hanrei/94019/detail2/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-94019.pdf
 94001,2025-02-21,愛知県,fraud,令和5(わ)2194,組織的な犯罪の処罰及び犯罪収益の規制等に関する法律違反,名古屋地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/94001/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-94001.pdf
 93976,2025-02-21,神奈川県,fraud,令和6(わ)1820,有印私文書偽造、同行使、詐欺被告事件,横浜地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/93976/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93976.pdf
 93921,2025-02-21,佐賀県,other,令和6(わ)111,,佐賀地方裁判所,,,下級裁裁判例,https://www.courts.go.jp/hanrei/93921/detail4/index.html,https://www.courts.go.jp/assets/hanrei/hanrei-pdf-93921.pdf
