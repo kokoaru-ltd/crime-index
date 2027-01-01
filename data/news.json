@@ -1,6 +1,902 @@
 {
 "items": [
 {
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaGtCRW8wZXo3YlBpbkM5OXRzRHF5ZkE1b2JncmRpdVpWQ0FCNUlLWVhDOWNrTlJISnpYa0duYVlpNWRaNkNVaEdvNkViRTNQTDdWNXRxSXdNUGR2OWJQSmRCcnBtWXdhcDNxeTdwWmxBSnJwb01PekV3ZHRjZXFCMS1XcmRfUzQ1aGfSAYYBQVVfeXFMUHdvYVN1RUk1X1NrWXQzb3lFWU85RjEyQkZwQk5EeXpQRGNQWjgyWGlheG1IMmV0N25CMEc0ZlRwOGQ3NVVmTmFFMUpVRDdiOGRSeTV5WVdZR3F3X1B0Ni1LZU9nUzNFY01TVG9nNkhjdXN6alh1VjBVN1hzSzV4eURfWUdSbWc?oc=5",
+"title": "（氏名略）さん死亡から5年余、妹「姉のためにやるべきことはやった」国の責任認める判決",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T17:04:22+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
+"source_url": "https://topics.smt.docomo.ne.jp/article/bengoshi/life/bengoshi-topics-21308?page",
+"thumb_fail": 1
+},
+{
+"url": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+"source_url": "https://news.web.nhk/newsweb/na/nd-20270101de00150",
+"image": "https://imgu.web.nhk/news/u/news/nd/kiji/20270101de00150/20270101de00150_E0000326251_1_l.jpg",
+"title": "渋谷 貴金属店で強盗 店内の防犯カメラに一部始終 2人組が逃走",
+"nationality": "",
+"publisher": "NHKニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T16:51:00+00:00",
+"collected_at": "2027-01-01T19:56:35+00:00",
+"description": "【NHK】1日夜、東京 渋谷区にある貴金属販売店に2人が押し入り、金のネックレスなどが奪われました。店に入ってショーケースを割り、逃げるまで30秒ほどだったということで、警視庁は強盗事件として2人の行方を捜査し",
+"thumb_checked": "2027-01-01T20:04:15+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ad05NMXVVREx1ZnBUNllRbnhvd085SldoSERDQU1ZSFdoelJnYjBKaWtVQzlqdVNndzNZQ1BmNEo3MHd4SHJrTVFZcTE4bUZWcnJIaQ?oc=5",
+"title": "三重県四日市市の3人重軽傷ひき逃げ とび職の男を逮捕",
+"nationality": "",
+"publisher": "中日新聞Web",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T16:45:06+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"source_url": "https://www.chunichi.co.jp/article/1360747",
+"image": "https://static.chunichi.co.jp/image/article/size1/a/f/e/d/afed6da149016a9e0b5388e9f1c49533_1.jpg",
+"description": "1日午前4時20分ごろに三重県四日市市内で男女3人が重軽傷を負ったひき逃げ事件で、四日市南署は同日、自動車運転処罰法違反（過失傷害）と...",
+"thumb_checked": "2027-01-01T20:04:40+00:00"
+},
+{
+"url": "https://www.asahi.com/articles/ASW1156FPW11OXIE00QM.html?ref=rss",
+"source_url": "https://www.asahi.com/articles/ASW1156FPW11OXIE00QM.html?ref=rss",
+"image": "https://imgopt.asahi.com/ogp/AS20270102000038_comm.jpg",
+"title": "渋谷センター街の貴金属店でネックレスなど強盗 2人組が逃走か",
+"nationality": "",
+"publisher": "朝日新聞",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T16:30:00+00:00",
+"collected_at": "2027-01-01T19:56:36+00:00",
+"description": "1日午後6時半ごろ、東京都渋谷区宇田川町の貴金属販売店の男性店長から「強盗に入られた」と110番通報があった。2人組にネックレスなど貴金属1千万円相当が奪われたとの通報内容だったといい、警視庁は強盗…",
+"thumb_checked": "2027-01-01T20:04:17+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NR0Z2dEpac1pKelpSRS1qU2dUUWgwYk5Bbld3Yy1KSVRqNENRdDZzTi02dzNTbXZiTDFlOEoxb0t4eUZISGtZQ2x1VHg3OXJPanQ2NzNGUE14c3c0aWgxczBoSnFuQWc?oc=5",
+"title": "渋谷センター街の貴金属店でネックレスなど強盗 2人組が逃走か [東京都]",
+"nationality": "",
+"publisher": "朝日新聞",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T16:30:00+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.asahi.com/articles/ASW1156FPW11OXIE00QM.html",
+"image": "https://imgopt.asahi.com/ogp/AS20270102000038_comm.jpg",
+"description": "1日午後6時半ごろ、東京都渋谷区宇田川町の貴金属販売店の男性店長から「強盗に入られた」と110番通報があった。2人組にネックレスなど貴金属1千万円相当が奪われたとの通報内容だったといい、警視庁は強盗…",
+"thumb_checked": "2027-01-01T20:04:43+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55WTg3RjU3MEdxOTQ5Skpld2NwdEVzeHRpT09WLWRNUkRPeW9EcHJvRFJRSEpxVmwxMTlrUlRxS2l0aWNpV3hrbXB2OC1CRjhUXzhEVjNxN2JxZWtMVGdUelNPRXc1XzZITEFwV3JZbXFJZEVFVjJVTGFHckQ?oc=5",
+"title": "「1000万円ぐらいの貴金属が…」渋谷センター街で強盗 2人組逃走（2027年1月1日掲載）",
+"nationality": "",
+"publisher": "日テレNEWS NNN",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T15:45:02+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.ntv.co.jp/category/society/b1ccba1d70f84c79bbfb4093f874d5e9",
+"image": "https://news.ntv.co.jp/gimage/n24/articles/30f29f7c402840419fc19264f416eab5/fbdf45737e7b3ca1487f3b25b4210274490cdb21435c6b36818b1c3af27128d2.jpg?w=1200",
+"description": "1日夕方、東京・渋谷の貴金属販売店に2人組が押し入り、金のネックレスなどが奪われました。",
+"thumb_checked": "2027-01-01T20:04:47+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Gb3NzeWt5c3pfaUY0Zkhad0otVDBsOXg4YjhKMzZJY2dRdHhoOW1HVklhdHFHdzNkNVN5bFZ3SEwyTEl2S0RfRWpGYkZXbVMxNlJZYlVmTVJaV1FQY1E?oc=5",
+"title": "「1000万円ぐらいの貴金属が…」渋谷センター街で強盗 2人組逃走(2027年1月2日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T15:45:02+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.livedoor.com/topics/detail/33202758/",
+"image": "https://image.news.livedoor.com/newsimage/stf/0/2/02ed4_1110_4eac73d2_6cdda67c.jpg",
+"description": "1日夕方、東京・渋谷の貴金属販売店に2人組が押し入り、金のネックレスなどが奪われました。警視庁によりますと、1日午後6時半ごろ、東京の渋谷センター街の貴金属販売店の店長から「強盗に入られた。",
+"thumb_checked": "2027-01-01T20:04:51+00:00"
+},
+{
+"url": "https://mainichi.jp/articles/20270102/k00/00m/040/001000c",
+"source_url": "https://mainichi.jp/articles/20270102/k00/00m/040/001000c",
+"image": "https://cdn.mainichi.jp/vol1/2021/03/18/20210318k0000m040036000p/0c10.jpg?1",
+"title": "渋谷センター街の買い取り店で強盗 ネックレスなど奪い2人逃走",
+"nationality": "",
+"publisher": "毎日新聞",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T15:43:12+00:00",
+"collected_at": "2027-01-01T19:56:38+00:00",
+"description": "1日午後6時35分ごろ、東京都渋谷区宇田川町の古物買い取り店「おたからや 渋谷センター街店」に2人組が押し入り、金などのネックレス10本とブレスレット6本を奪って逃走した。警視庁渋谷署は強盗事件として捜査している。",
+"thumb_checked": "2027-01-01T20:04:18+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVWRlT24xSTNiTjVIVkdOUHN4MGxqZ3VXNVlDTFJrVmZ3SElXR1laQ0NPOTFvY0FUVW9Zc3Y5b0oybjhpa2FMelFjcFkwaUxaeWFMZ2JfZXRlZGQzaVJv?oc=5",
+"title": "初詣に行く途中…車同士のひき逃げ事故 3人重軽傷 1台は逃走中 三重・四日市市",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T15:33:18+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"source_url": "https://news.livedoor.com/article/detail/33202725/",
+"image": "https://image.news.livedoor.com/newsimage/stf/0/d/0dac7_1762_4cdd0ad56373ca992db353b7c28f0d41.jpg",
+"description": "メ～テレ（名古屋テレビ） 1日朝、三重県四日市市で車で初詣に向かう途中だった家族3人が別の車と衝突しけがをしました。衝突した車は現場から逃走していて、警察がひき逃げ事件として捜査しています。",
+"thumb_checked": "2027-01-01T20:04:55+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aSy1CR3R1dXExTXVXcGxfMlVoWkxyUlVZckxSWmQta3FGVHExXzBxZTdmVGFFRFBLR2owUUwxeDZ2Z0szRENtOFZBYnpsd0w5djJ4RFhjSkNidExwbWtKVF9Mazd6UVpHcWxJOU5DaVFfQQ?oc=5",
+"title": "渋谷センター街の貴金属買い取り店で強盗、２人組が金づちでケース割りネックレスなど１千万円相当奪い逃走",
+"nationality": "",
+"publisher": "読売新聞",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T15:32:00+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.yomiuri.co.jp/national/incident/20270102-GYT1T00001/",
+"image": "https://www.yomiuri.co.jp/media/2027/01/20270102-GYT1I00002-1.jpg?type=ogp",
+"description": "【読売新聞】 １日午後６時３５分頃、東京都渋谷区宇田川町のビル１階の貴金属買い取り店に２人組が押し入り、ショーケースを金づちで割ってネックレスなど少なくとも１６点を強奪して逃走した。営業中で居合わせた男性店長にけがはなく、警視庁渋谷",
+"thumb_checked": "2027-01-01T20:04:59+00:00"
+},
+{
+"url": "https://newsdig.tbs.co.jp/articles/-/3192458",
+"source_url": "https://newsdig.tbs.co.jp/articles/-/3192458",
+"image": "https://newsdig.ismcdn.jp/mwimgs/7/b/1200xm/img_7bae52398b1fc994b90a97f2c4701d2995764.jpg",
+"title": "“妨害目的”でバイクに割り込みひき逃げ 55歳男を危険運転傷害容疑で逮捕「事故の認識なかった」",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "",
+"topic": "傷害・暴行",
+"detected_at": "2027-01-01T15:26:33+00:00",
+"collected_at": "2027-01-01T19:56:43+00:00",
+"thumb_checked": "2027-01-01T20:04:19+00:00"
+},
+{
+"url": "https://newsdig.tbs.co.jp/articles/-/3192460",
+"source_url": "https://newsdig.tbs.co.jp/articles/-/3192460",
+"image": "https://newsdig.ismcdn.jp/mwimgs/7/d/1200xm/img_7d4766bc2e711f468826248453ba3046197071.jpg",
+"title": "知人の顔面を膝蹴り、前歯折損などのけがをさせた疑い 41歳の男逮捕",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T15:24:12+00:00",
+"collected_at": "2027-01-01T19:56:43+00:00",
+"thumb_checked": "2027-01-01T20:04:19+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HVWZoR2tTN19nQlQyZ09CcnJkVzljaVI1UTlrQ0tkcHc3RXJmaEFkLXB4cnlMLWduYnFMdU5LOURnN1RkOFRkUjNtb2FHZw?oc=5",
+"title": "渋谷センター街で強盗 金のネックレスなど1000万円の被害",
+"nationality": "",
+"publisher": "FNNプライムオンライン",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T15:24:00+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.fnn.jp/articles/-/1181699",
+"image": "https://fnn.ismcdn.jp/mwimgs/9/d/1200/img_9deca20226bb49f1c845597bd498ce17748625.jpg",
+"description": "東京・渋谷区の貴金属販売店で金のネックレスなど1000万円相当が奪われる事件があり、男2人が逃走しています。1日午後6時半ごろ、渋谷区のセンター街にある貴金属販売店「おたからや」で、男とみられる2人が店に侵入し金づちのようなものでショーケースを割り、金のネックレスやブレスレットなど少なくとも1000万円相当を奪って逃走…",
+"thumb_checked": "2027-01-01T20:05:03+00:00"
+},
+{
+"url": "https://newsdig.tbs.co.jp/articles/-/3192468",
+"source_url": "https://newsdig.tbs.co.jp/articles/-/3192468",
+"image": "https://newsdig.ismcdn.jp/mwimgs/a/7/1200xm/img_a75aec1a5a0c6b75689323bfcd552eb7232989.jpg",
+"title": "ジョッキグラスで女性の頭を殴った疑い 女性は病院で手当てを受け警察へ…59歳の男逮捕",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T15:23:56+00:00",
+"collected_at": "2027-01-01T19:56:43+00:00",
+"thumb_checked": "2027-01-01T20:04:19+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CZGhiNkpLSHpKR3h3V3k5RUc2MTVjcGtBMl9KaDJjOWkwdEdoZ1JuUUR2N1NGVXNNUjFTeUlPZXhFQ1gyeVhCRmhpWTBKTEowV1ZSQjFQR3BpWXRMc3dBTmJ5UUEzOHI2YkJfVHVVWkZhbUNaTlNoNmVoa24wNEk?oc=5",
+"title": "初詣に行く途中…車同士のひき逃げ事故 3人重軽傷 1台は逃走中 三重・四日市市（メ〜テレ（名古屋テレビ））",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T15:12:12+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"source_url": "https://news.yahoo.co.jp/articles/b01ef84f84e29fb828fddf123341eb002d7ae239",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-90038635-nbnv-000-1-thumb.jpg?exp=10800",
+"description": "1日朝、三重県四日市市で車で初詣に向かう途中だった家族3人が別の車と衝突しけがをしました。衝突した車は現場から逃走していて、警察がひき逃げ事件として捜査しています。 1日午前4時半ごろ、四日市市鹿間",
+"thumb_checked": "2027-01-01T20:05:08+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DVWo3SEl0SVdoTkdMV1pVaUVqQlZVdFBqQnhRZHI5ZkpOUklpOU4zMkJJY1BUdnFaRzY3aU1RZjd1TjVic1pubzg4ZktROVllbnVUSXU0a1pIeXRLRXc?oc=5",
+"title": "渋谷センター街の店舗で強盗 ネックレス被害、2人逃走(2027年1月1日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T14:50:41+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.livedoor.com/topics/detail/33202541/",
+"image": "https://image.news.livedoor.com/newsimage/stf/6/2/6276e_1675_76e34231682a3ad7096fa48b9ade838c.jpg",
+"description": "警察車両の赤色灯1日午後6時35分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、2人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計16点を奪って逃走した",
+"thumb_checked": "2027-01-01T20:05:11+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uWEx1V1Q2VnpKWjVHS0hvdFg5TEhnNEN5eWMzMDR5VTdSWUxkMXBKS0ZjSG4tUUEyZFFjUGxoZm1zR3ZpaEs0aGRRNl9ZSTFBMzZZUDhLaEFUajg?oc=5",
+"title": "【速報】渋谷の貴金属買い取り店に強盗 被害額は“1000万円”最新の社会ニュース【随時更新】",
+"nationality": "",
+"publisher": "ABEMA",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T14:34:03+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://abema.tv/video/episode/89-42_s0_p559197",
+"image": "",
+"description": "",
+"thumb_checked": "2027-01-01T20:05:15+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ldFVBRUxnNllsemEwbzVEa21jRDE1WEJrUnEzWVZvLWx0dnFldm5GbVFnbnNHWVJTbEx5RUs2ajFibDJadUFzaWhxRGNzUzVOakFiWUtwWFBkNHpsNElnRlFDT2gydElZTFltb2dubjc1RHZrdDhRSnFEcjJtYzg?oc=5",
+"title": "ジョッキグラスで殴り出血させた59歳の男逮捕＜宮城・気仙沼市＞（ミヤギテレビ）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "宮城県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T14:33:01+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"source_url": "https://news.yahoo.co.jp/articles/3bc6ff04887dd183547c64ebbb532e23da31b559",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-04599436-mmt-000-2-view.jpg?exp=10800",
+"description": "傷害の疑いで逮捕されたのは、気仙沼市東中才に住む会社員の男(59)です。警察によりますと、男は2026年12月31日午後9時20分頃、男の自宅で、女性(50代)の頭部をジョッキグラスで1回殴り、出血",
+"thumb_checked": "2027-01-01T20:05:19+00:00"
+},
+{
+"url": "https://news.yahoo.co.jp/articles/eed12098e0c05e28fbc1861c658ff6e3692a37a5?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/eed12098e0c05e28fbc1861c658ff6e3692a37a5?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000062-ann-000-5-thumb.jpg?exp=10800",
+"title": "【速報】渋谷の貴金属買い取り店に強盗 被害額は“1000万円”(テレビ朝日系（ANN）)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T14:29:56+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "東京・渋谷の貴金属買取店に2人組の男が押し入り、1000万円相当の金のネックレスなどが奪われる強盗事件がありました。 1日午後6時半ごろ、渋谷区宇田川町の「おたからや」渋谷センター街店で「強盗に入ら",
+"thumb_checked": "2027-01-01T20:04:21+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5janBlRkxSRTJsTVNuTkpYRjFsQlhpYjJwOGFOZ3lHRmNtRm9GUUQtRWJBdjB1SkFRdzJYRjBDSkRKRXlTSFR5eVpwV0UyZmpoS1A4Q2ItWmlOQ29YNmNMLVlVQ1BVUzVpNnJoQzFDTkd2QQ?oc=5",
+"title": "【速報】渋谷の貴金属買い取り店に強盗 被害額は“1000万円”",
+"nationality": "",
+"publisher": "テレ朝NEWS",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T14:29:56+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.tv-asahi.co.jp/news_society/articles/000559197.html",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QVFg0c3owOXdHcl9kblhrc1RISEoxTktDMmwxQUtfRlU1US1abDlhRWppYkRoMExBQ3p0WGV3ZWZzdk81Q2VpejNJSVNVLTItN3k2VVhJWQ?oc=5",
+"title": "警察車両の赤色灯 - 渋谷センター街の店舗で強盗 ネックレス被害、2人逃走",
+"nationality": "",
+"publisher": "西日本新聞me",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T14:21:08+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.nishinippon.co.jp/image/1118787/",
+"image": "https://www.nishinippon.co.jp/uploads/image/1975383/sns_PN2027010101000752.-.-.CI0003.jpg",
+"description": "警察車両の赤色灯｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。九州・福岡の社会、政治、経済などのニュースを提供します。",
+"thumb_checked": "2027-01-01T20:05:26+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JTGVZOWhJTElQMDRRWkExclEwb3c5MGVRZjhwWFI4NDF0ZmxPV2VzSVBmSWdoRF9Uek5xdDhEOHVtaXliOE1nTURfNF9Uc255UW84QXVzZ2RMdw?oc=5",
+"title": "渋谷センター街の店舗で強盗 ネックレス被害、2人逃走",
+"nationality": "",
+"publisher": "北海道新聞デジタル",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:58:34+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.hokkaido-np.co.jp/article/1435976/",
+"image": "https://static.hokkaido-np.co.jp/image/article/size1/1/d/a/e/1dae47d973718dfd1aa352fba6fa3940_1.webp?20270102050510",
+"description": "1日午後6時35分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、2人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計16点を奪って逃走した。警視庁渋...",
+"thumb_checked": "2027-01-01T20:05:30+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xSU04dllDRW9nYmpDQnVfbkEzZG5LZGR4enJwTEdzTjdBZktROTlqc1BIUHBzaXJoV3FucDJXR00xZk9CUGdpbVhfZ3Bfd015?oc=5",
+"title": "東京・渋谷センター街の店舗で強盗",
+"nationality": "",
+"publisher": "www.nnn.co.jp",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:51:05+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.nnn.co.jp/articles/-/854299",
+"image": "https://nihonkai.ismcdn.jp/mwimgs/1/9/-/img_19594c0662caf4cb7c675a1a53b172ab19021.jpg",
+"description": "東京・渋谷センター街の店舗で強盗。２人組がショーケースを割り、ネックレス数本などを奪い逃走。",
+"thumb_checked": "2027-01-01T20:05:36+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DZ0FvMDRsWDFZVGdwZFR6bVBVM2VHZm9uY19UWUMyaVJlZloxdE44ckEyLWU1a0phR20xU2NpY0dpcEtlTDhuOVBHcXNYZWFqLW1VbUo3TWE?oc=5",
+"title": "渋谷センター街の店舗で強盗",
+"nationality": "",
+"publisher": "京都新聞デジタル",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:51:02+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.kyoto-np.co.jp/articles/-/1853938",
+"image": "https://kyoto-np.ismcdn.jp/mwimgs/6/7/1200wm/img_67ada2cd6f649cd040230af45853c308364076.png",
+"description": "１日午後６時３５分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、２人組がショーケースを金づちのようなもので割り、少なくと…",
+"thumb_checked": "2027-01-01T20:05:42+00:00"
+},
+{
+"url": "https://news.yahoo.co.jp/articles/132202201a82eea0aebd4059f1faf286fa6f0127?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/132202201a82eea0aebd4059f1faf286fa6f0127?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000102-kyodonews-000-3-view.jpg?exp=10800",
+"title": "渋谷センター街の店舗で強盗 ネックレス被害、2人逃走(共同通信)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:51:00+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "1日午後6時35分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、2人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計16点を奪って逃走した。警視庁渋",
+"thumb_checked": "2027-01-01T20:04:23+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tSzFRQ2JrOGFFRG1IY0xCRi1MNGFETGhvTjVFaGlSaTdoSjE5OGFRSUc0S1ZGYlZnUkc3eENqODV5d3BrVVpIckw1R1JPYnBBZ0VhenBR?oc=5",
+"title": "渋谷センター街の店舗で強盗 ネックレス被害、２人逃走",
+"nationality": "",
+"publisher": "佐賀新聞",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:51:00+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.saga-s.co.jp/articles/-/1861812",
+"image": "https://saga.ismcdn.jp/mwimgs/1/9/1200m/img_19594c0662caf4cb7c675a1a53b172ab19021.jpg",
+"description": "１日午後６時３５分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、２人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計１６点を奪って逃走した。警視庁渋谷署は強盗事件として、詳しい状況を調べている。 ２人は黒色のパーカを着て、白色のマスク、手袋を着用。フードをかぶり、無言で…",
+"thumb_checked": "2027-01-01T20:05:46+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQ2JTV0R3NXZPR203WXE1dHM5dUY0MlpSV2xzSmZCTUlieFAxYVQ0NVctMzQyaVdobGJRVGtZbUNBY21ZU01tejkwX2ZOa2s1b0pVTDNBbkFUMUoxOUQ1eG5keUcybTg2?oc=5",
+"title": "【写真】渋谷センター街の店舗で強盗 ネックレス被害、２人逃走",
+"nationality": "",
+"publisher": "南日本新聞",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:51:00+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://373news.com/news/national/photo/2027010101000748/",
+"image": "https://373news.com/_news/newspack/photo/2027/01/PN2027010101000752.-.-.CI0003.jpg",
+"description": "１日午後６時３５分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、２人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計１６点を奪って逃走した。警視庁渋谷署は強盗事件として、詳しい状況を調べている。 ２人は黒色のパーカを着て、白色のマスク、手袋を着用。フードをかぶり、無言で…",
+"thumb_checked": "2027-01-01T20:05:51+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CMEIzMjRvc0ViUjVFWWRJVUoxVE56TVc0X1hsSnRmUlotWFdGamM1c1ZpeEl3a0dLYUs2TENTT1dRNGZZcVdZQ0RLQVNjeC1OWXg1TklYMGZESE54cjVDMm53Z3FsUmpUOGZWLQ?oc=5",
+"title": "東京・渋谷センター街の店舗で強盗 ネックレス被害、2人逃走",
+"nationality": "",
+"publisher": "日本経済新聞",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:49:19+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.nikkei.com/article/DGXZQOUD0114B0R00C27A1000000/",
+"image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4104324001012027000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=5304f9e778a7f5b77ba77c5014b289b0",
+"description": "1日午後6時35分ごろ、東京都渋谷区宇田川町の渋谷センター街にある貴金属販売店で、2人組がショーケースを金づちのようなもので割り、少なくともネックレスやブレスレット計16点を奪って逃走した。警視庁渋谷署は強盗事件として、詳しい状況を調べている",
+"thumb_checked": "2027-01-01T20:05:55+00:00"
+},
+{
+"url": "https://news.yahoo.co.jp/articles/469498de4fb16a334c65511e85d3340ec17daecd?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/469498de4fb16a334c65511e85d3340ec17daecd?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+"title": "東京・渋谷センター街店舗でネックレス強盗(共同通信)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:36:42+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "警視庁によると、1日午後6時35分ごろ、東京都渋谷区の渋谷センター街にある店舗で、2人組がショーケースを金づちのようなもので割り、ネックレス数本などを奪って逃走した。同庁は強盗事件として、詳しい状況",
+"thumb_checked": "2027-01-01T20:04:26+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTQzhOSU9fdHp0X3RlUWZlNmgyZ3RHWk00ckFMeHpvbTFrZUVseEh1UmV0MnA0Q0wtd2R6Wk9WX1haMkJzcEhTLU1iTQ?oc=5",
+"title": "【速報】東京・渋谷センター街店舗でネックレス強盗",
+"nationality": "",
+"publisher": "47NEWS",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:36:42+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.47news.jp/15460801.html",
+"image": "https://img.cf.47news.jp/static/renewal/common/img/thumb_large.png",
+"description": "警視庁によると、1日午後6時35分ごろ、東京都渋谷区の渋谷センター街にある店舗で、2人組がショーケースを金づちのようなもので割り、ネックレス数本などを奪って逃走した。同庁は強盗事件として、詳しい状況 ...",
+"thumb_checked": "2027-01-01T20:05:59+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BVExYWVo4MUN4c3R3Vm82R0c5VmVKbmhnSWktbHVFR3RQQ2tqX1JXWjg4RGZoaUFrTWhIRE5IZXNVQUdPVUdWcFMza0VDNmk2TlRGT0NsdVI?oc=5",
+"title": "東京・渋谷センター街店舗でネックレス強盗",
+"nationality": "",
+"publisher": "京都新聞デジタル",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:36:42+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://www.kyoto-np.co.jp/articles/-/1853937",
+"image": "https://kyoto-np.ismcdn.jp/mwimgs/6/7/1200wm/img_67ada2cd6f649cd040230af45853c308364076.png",
+"description": "警視庁によると、１日午後６時３５分ごろ、東京都渋谷区の渋谷センター街にある店舗で、２人組がショーケースを金づちのようなもので割り、ネックレ…",
+"thumb_checked": "2027-01-01T20:06:04+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4X0hCYnNaUUd6QkZaT0ZwRnJVMDBhY2NwUGJVY0JmMlZ6b3dmUVB0SGRpR25KR0JXMWZjNld5WmhIcFI3aE1TMU4zdXY1d29od1dtYjVmTDh0cDVQTUVOempLdFY5M0NWTFI1YlFrVVljalpkeXA1S294V09wRXc?oc=5",
+"title": "東京・渋谷センター街店舗でネックレス強盗（共同通信）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "東京都",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T13:36:42+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.yahoo.co.jp/articles/469498de4fb16a334c65511e85d3340ec17daecd",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+"description": "警視庁によると、1日午後6時35分ごろ、東京都渋谷区の渋谷センター街にある店舗で、2人組がショーケースを金づちのようなもので割り、ネックレス数本などを奪って逃走した。同庁は強盗事件として、詳しい状況",
+"thumb_checked": "2027-01-01T20:06:08+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12bFJPSDBhNFlEMWhNOVZTYjJBTFllMzQ3QjVCYXZnNTFxeWFyeXhsQ0Y0T0JhSFo5Z1RWQUxuV2ZPNFFpV2RnclFRd1NEMHkwYmRGMUVTcEQ4dUlLRFE?oc=5",
+"title": "初詣に行く途中…車同士のひき逃げ事故 3人重軽傷 1台は逃走中 三重・四日市市(2027年1月1日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T13:01:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"source_url": "https://news.livedoor.com/topics/detail/33202725/",
+"image": "https://image.news.livedoor.com/newsimage/stf/0/d/0dac7_1762_4cdd0ad56373ca992db353b7c28f0d41.jpg",
+"description": "メ～テレ（名古屋テレビ） 1日朝、三重県四日市市で車で初詣に向かう途中だった家族3人が別の車と衝突しけがをしました。衝突した車は現場から逃走していて、警察がひき逃げ事件として捜査しています。",
+"thumb_checked": "2027-01-01T20:06:12+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZjNPNHpaWUhHU0gxZkFrVEZKWEJpX3ZxRmR5Rmd4dENsOEVvbnlUby02LWJQSjZtZTBlekt1SGZMM2lFckVmUXQ5Ul90Sy13ak41R0Y2WDNvcU9vOVRJMGcwUGxuRzlyWFdPRmJleUxPbjlaUVFnZzZsa05uaFU?oc=5",
+"title": "窃盗目的で営業時間外の商業施設に侵入した疑い 19歳の男を逮捕【新潟】（UX新潟テレビ21）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "新潟県",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T12:56:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"source_url": "https://news.yahoo.co.jp/articles/afd276e5ba598f91591789ff0763d91a72a9cbbf",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000002-niigatatvv-000-3-view.jpg?exp=10800",
+"description": "31日、窃盗目的で営業時間外の新潟市の商業施設に侵入したとして、19歳の男が現行犯逮捕されました。建造物侵入の疑いで逮捕されたのは、新潟市東区の自称・専門学校生の男(19)です。男は午前4時45分ご",
+"thumb_checked": "2027-01-01T20:06:17+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ScFhEMU5CMnF2Q1BORjhad3BwQUx2X2ZxYWp5d1c3ZGktNkZNQXp6NlM1aEhvQ1FIdTg4S3ZkWTRMa0dQd0NmY1J4SzdkNVJM?oc=5",
+"title": "渋谷の貴金属販売店で強盗か 逃走",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2027-01-01T12:48:27+00:00",
+"collected_at": "2027-01-01T19:57:11+00:00",
+"source_url": "https://news.yahoo.co.jp/pickup/6608491",
+"image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/0d3acdbade87d8594d5157d0870626ab6f51a82bffff40c71443b822693dc151.jpg",
+"description": "きょう（1日）夕方、東京・渋谷区の渋谷センター街にある貴金属などを販売する店に2人組が押し入り、金のネックレスなどを奪って逃走しました。被害額は1000万円相当にのぼるとみられています。",
+"thumb_checked": "2027-01-01T20:06:21+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1IxaG1KU1ZrVm0wQml5elRGbmlnVzhldVJIcjd1MEtPT05DSi0wRUhVcFB6RHI3bHkzdUhGLVc3STZNYUxTd1RkajVPMjA0ckF0elh6aHhQcWowZ1pOZEtoRk1BekplZmRHMDc4dkJXb25kX1gtQ1NtS2hXWlZqWlFqNEVuOGpjRUZDdkd3dHZGbkN2Y3lWYWo2bjZoRFVxNDhuaHQtRU5naERtWGlIdkJQTnE?oc=5",
+"title": "キエフ在住の男性が居住証明がないことを理由に公共料金の債務免除を求めた：裁判所の判決",
+"nationality": "",
+"publisher": "Kyiv1",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T11:30:14+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODNPSFNsSDBkNWR4UHNXWU9HTk8weU9pWXVFQkJKMVNONzBRWGItUUlTMllReGx3aVZQdWJTSDYwa3VyeWhEQXRGZVd4alFmMXh2NFhaRmxRSlVCdVhKSk5BX1B2by1sNWJicWlFV3dBT1ltQVdQQzQ5OFl0eGJsRnpsa3R3X0FHMWdiaEpn?oc=5",
+"title": "チェ・リナ、夫パク・ヨングン刺傷事件を回想「殺人犯、私を見て通り過ぎた」",
+"nationality": "",
+"publisher": "조선일보",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T11:26:00+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"source_url": "https://www.chosun.com/jp-entame/entame-topics/2027/01/01/MYN5ZYOIMVAKFHS22AYFH72KQE/",
+"image": "https://www.chosun.com/resizer/v2/GUYGGMZXMU4DAOJTGNRDOZRYGA.jpg?auth=4d0280ab98d3682f7484fab205a906ee159fa7f48104d6f75839008a6af88d43&width=650&height=341&smart=true",
+"description": "チェ・リナ、夫パク・ヨングン刺傷事件を回想「殺人犯、私を見て通り過ぎた」 ［OSEN＝キム・ナヨン記者］ルーラのチェ・リナが、過去にパク・ヨングンとの結婚前に起きた刃物沙汰の記憶を語った。 1日、「ノエハン」チャンネルには「あなたの運勢が強すぎる｜第13回 チェ・リナ［ノエハン］」というタイトルの",
+"thumb_checked": "2027-01-01T20:06:25+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jS29icl82WGpIZG13YktpWmFHWHZtd25vLVh1V1YwYTR1ZVczSnB1UHJBMXV1LWFYM3hvbFpPLVI2eGN2SjJ0dDNYaHl6LWJmSzZLRWY2RQ?oc=5",
+"title": "警察車両の赤色灯 - 盗撮疑い地方公務員逮捕 広島県警、商業施設で",
+"nationality": "",
+"publisher": "西日本新聞me",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T11:23:56+00:00",
+"collected_at": "2027-01-01T19:58:09+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.yahoo.co.jp/articles/09ce6d2fe5defb7466a6c26b978716f996f3fae4?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/09ce6d2fe5defb7466a6c26b978716f996f3fae4?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00000092-kyodonews-000-7-view.jpg?exp=10800",
+"title": "盗撮疑い地方公務員逮捕 広島県警、商業施設で(共同通信)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:21+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "広島県警は1日、県内の商業施設で10代女性の下半身を撮影したとして、性的姿態撮影処罰法違反（撮影）の疑いで、滋賀県栗東市小平井の地方公務員酒井英人容疑者（32）を逮捕した。【画像】公立校教員の性加害",
+"thumb_checked": "2027-01-01T20:04:28+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LRUFIMzNzMGJ4b2lLUEU5U1huRTVkUDFWbDRsd0Rpb19rVUVQSEh1anhoZS1RdUt5Y3lKNDE1SXdndDZkMElXUUFJSmFwZk9aOWJmTVRlM1YxdkQtODFCUkczTW5iR1gwMVpz?oc=5",
+"title": "盗撮疑い地方公務員逮捕 広島県警、商業施設で",
+"nationality": "",
+"publisher": "信濃毎日新聞デジタル",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:21+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0b0JKclAtbVV0WEZBR2Y0UndxQ19GYUNscVh0VERXTng0b2d2VFZoQkhfamNwRVM1VFVkQm1nVEltY25ORHM4MnBSUDVMVDlvb3poRFlEeGhWZw?oc=5",
+"title": "盗撮疑い地方公務員逮捕",
+"nationality": "",
+"publisher": "中国新聞デジタル",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:21+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"source_url": "https://www.chugoku-np.co.jp/articles/-/947868",
+"image": "https://chugoku-np.ismcdn.jp/mwimgs/8/7/-/img_877437fb3c46f3dbebb2510a26e5749a26219.jpg",
+"description": "広島県警は１日、県内の商業施設で１０代女性の下半身を撮影したとして、性的姿態撮影処罰法違反（撮影）の疑いで、滋賀県栗東市小平井の地方公務員酒井英人容疑者（３２）を逮捕した。...",
+"thumb_checked": "2027-01-01T20:06:32+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SV2FQdlVSRWZidk5xT2tEZXdqYVJ2OGJtY0pPU0dkNUlIN2kwc2xwb0s3c0RGZVIzYVNhSlJCdllubUhmU3dleUhwQ3FaQVZxVlVrUFlfdGpTM1k5OG9aQ1JDV2wtS3c?oc=5",
+"title": "【写真】盗撮疑い地方公務員逮捕 広島県警、商業施設で",
+"nationality": "",
+"publisher": "南日本新聞",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:21+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KWWlYS2ZJMkE2bUphOTc0Sm9WenJHeVBaLVI2RlZIYTREOGRpRGh3YlJxa3R4ZXF5SHN3R2NJY3lLcUMtZmQ2RjVKcUZKemZLeXRvMjNZR2tBVHoyZElyWkduY3ZnTjA3a0JWVG5aRWJzZ3JIOUVVdHFNR1JxbzA?oc=5",
+"title": "盗撮疑い地方公務員逮捕 広島県警、商業施設で（共同通信）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:21+00:00",
+"collected_at": "2027-01-01T19:58:20+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTmdHWTEyX2k3VU10Z3NuVEZGeUhNQ3NqZk9udWoxVG0xa3VlZVd2SlV4d3pTcVRGRDYxcDhzMnhZeTBwbHZmdExiZlJaN2Z2UGR6X3VYb3liVndTQUJsc2dfU3pxZ2lhMU12UVQ0aF9LN0V4SFNhMWdCc21yeGU4TjNBRUlyRjZkcG9R?oc=5",
+"title": "盗撮疑い地方公務員逮捕／広島県警、商業施設で",
+"nationality": "",
+"publisher": "四国新聞",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:00+00:00",
+"collected_at": "2027-01-01T19:58:36+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfNGhlY2o0UlFEYTdpWHIzQThmd3JHNG0tSV9DSnhlLTU5MUhxVzRXV29NTVBCbnFBdGFWclBtbno1RXlpRXBJOTNoUl9OSEFrcXRPNGxfTFlqWEM4WjJWdHd1TGVTdlNwWFE?oc=5",
+"title": "盗撮疑い地方公務員逮捕 広島県警、商業施設で:社会",
+"nationality": "",
+"publisher": "福島民友新聞社",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:44:00+00:00",
+"collected_at": "2027-01-01T19:59:23+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://newsdig.tbs.co.jp/articles/-/3192428",
+"source_url": "https://newsdig.tbs.co.jp/articles/-/3192428",
+"image": "https://newsdig.ismcdn.jp/mwimgs/9/0/1200xm/img_901b6e28af4842128e43eb5d602407081176524.jpg",
+"title": "少女のショートパンツの下にスマホを差し入れ盗撮したか 滋賀県の公務員の男を盗撮で現行犯逮捕 広島県府中町のショッピングモール",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:33:59+00:00",
+"collected_at": "2027-01-01T19:56:43+00:00",
+"thumb_checked": "2027-01-01T20:04:29+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MFlNN1F6UmQyWHE3MmYtV0I1ZlRENjZETXU0elpoaGZiMEhwNkZUSGttSEdoeUd2VVJPS2FLbkQ2ZElRbGRZS1I2R01rZUJDd1RXSWpMeldRaUFpaWdqV3ZxTDNlUWdDbFV0UXRR?oc=5",
+"title": "広島市内の商業施設で盗撮行為 滋賀県教育委員会所属の男を現行犯逮捕",
+"nationality": "",
+"publisher": "Excite エキサイト",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:25:00+00:00",
+"collected_at": "2027-01-01T19:58:09+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX2puMk8zRnltSWM4SmQtTmZZOTFMTkRzNEl5MFVnSVd2WFFIakJnWWJwYWlJcFZUaEVySGxtenF2UVExeEdCTnhBT0xSb19jNmY3TjlMUEc3X1FhVUNiQXBDQnJVZ2Z1VTljdDJERER1NGswaVl0VlRmbmJKY1paNGVybnNMYUU?oc=5",
+"title": "広島市内の商業施設で盗撮行為 滋賀県教育委員会所属の男を現行犯逮捕（2027年1月1日掲載）",
+"nationality": "",
+"publisher": "日テレNEWS NNN",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:24:02+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE95QmNqdm5CcUVDQ0pOaEFsamZvSXFQVE9ZUUItZUFwNHE2NE1XaDNBVTJ3UFQ1NXd0ZFZyMGhwZUNKVGFMWVNreFNHanRaWmx6TmZOdm5wWXZCM1M5dGc?oc=5",
+"title": "滋賀県教育委員会所属の32歳男 広島の商業施設で盗撮疑い逮捕(2027年1月1日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T10:24:02+00:00",
+"collected_at": "2027-01-01T19:58:09+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DUFA3MEY5U2xhSXVVdy0zem1YdHVHalVrc01LSGEwLUJuT3o4dDJzYnJmcWlPcEFleTNqS3lkWm45VGhSN1BOMHRJeU5OUm5FQmkwSmU2X1R0WmdHcWJBb184a0M5S09VMUtQTDYwV1BWUVNYSlBTb3dWNNIBd0FVX3lxTFBWcl9xaEpLc181VnRRZGx2Sk4zMGdCMksyVnJmSElkQXRiUy1Kc05TdUlkTXlwTHFJbWlGLTVxNHZ1eVhLNFNKWnlOSWEwTWlYTlgxVXRrS0g1bjRCX2o2Y3R4NXI3LVhsUW9oazlxeTBHS244dGRB?oc=5",
+"title": "純愛か性的グルーミングか 40歳離れた同級生の父と不倫していた女が放火【裁判傍聴記・前編】",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "",
+"topic": "性犯罪",
+"detected_at": "2027-01-01T10:07:00+00:00",
+"collected_at": "2027-01-01T19:57:32+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YNWlmTlNFblV6NFQ2blBuQTlubUw3MDJkM1RLVGQzc09YMWtxTEo4SEJFRkEtUUQzODJ0cEExa1JHcjhzdUdGZXJoY1U3UFNoaUR3a2pZZUF3QW93c2c?oc=5",
+"title": "純愛か性的グルーミングか 40歳離れた同級生の父と不倫していた女が放火【裁判傍聴記・前編】(2027年1月1日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "",
+"topic": "性犯罪",
+"detected_at": "2027-01-01T10:07:00+00:00",
+"collected_at": "2027-01-01T19:57:32+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5UTZmOFFNUTZmbU9Oc2dKZ0NNWmxMY29uUnBFenpqOTlxUmpndVlzN1JJV1BIeEowcUpUcFNXb2ZVVVpSRmxlR09IZld6cVVpUjkxSHVQSVdxQQ?oc=5",
+"title": "【事件】盗撮の疑いで地方公務員を逮捕 広島県府中町の商業施設で",
+"nationality": "",
+"publisher": "中国新聞デジタル",
+"pref": "広島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T09:45:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS2tFMGo1cXIxWlVZN0h3Z29FN0ZZcklScnV5YmtyVjZoRXlETHNLQURoYnFrOGhMTGQ2U1QzQmpwaEdmRE52NTY0UmNoV0pqUUlyVk1rTGpDdHNXNUdURUZtQ3p0cGFpS0VhMG01X19rYkp4bFdBMHVGc21QV2dWUVdOWHI2bDRWVEV4bmlOcTRaVUNzNEpBbFBaaksybzN1?oc=5",
+"title": "1.2kgの金を国境を越えて輸送、5人が起訴",
+"nationality": "",
+"publisher": "Laodong.vn",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T09:29:43+00:00",
+"collected_at": "2027-01-01T19:56:55+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95N3dIeURhZE5VZ25QQzlPc3hBeG80eGRULVd4ZmxjTnhfYVB1Unc3cTF2QmFObmtlTXpMYTJ2SThkQTJXWlhwbjVPWmVMWlEwRXV6XzBSOE9JZkhrcEZOcjY5ZkRHTDlNMEF2aHl2Vm43TnFfc3VlbkJHeE15Rk0?oc=5",
+"title": "酒酔い運転の疑いで男逮捕 直前に当て逃げか（山陽新聞デジタル）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T09:28:27+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjJrSjdPRXY1eE5SX0lGOFExdmdHUHVxdHFJUUNTYnhOOXEyV1hFay1RbEFCSGtSVXhLb0NMMHlMc05GT3dsYlV0SEttU2lOSnMxWlp4UXR4cExCeXJwYnp1OUNKREdrWUhPVXltUU5XSUN6T1R3NDJCcXJvYzZrdmlRRlJyaXFSTWxNRjVR?oc=5",
+"title": "酒酔い運転の疑いで男逮捕 直前に当て逃げか(山陽新聞デジタル)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T09:28:27+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtMU1HVXkwUEN1cTRKTFlVQlIxWWU2enNnX1lnMjV3UW52UEE5N3dvdFMzczdLUnY0RWQ5U29MdGNoa0kxMmtJVzhDM2k0YXlFRDlKeWlDRXlKOEM0TVBMUk1WZ1hZd3Ft?oc=5",
+"title": "＜画像6 / 20＞ジョイポリスで殺人事件!?お台場で“逆転”を体験",
+"nationality": "",
+"publisher": "ウォーカープラス",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T09:13:42+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jdmhJQ2RTb2tobXFUQkViYzFObUptNGN5SVljOEtXVHdMNTRfa0Fyd3dsX0JVSWdDQW1ub1lYbWc5Z1Zoa3N0T1Jtc0FhdGdiS1VSeVlLT0VFc0hFVThxVGxLLXR4WmFiUG1sTDBpaGxRcW5KNFVnbVZHVnV5QkU?oc=5",
+"title": "自宅で２歳の娘殺害か 母親を逮捕・送検 自宅で実況見分（静岡県菊川市）（Daiichi-TV（静岡第一テレビ））",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "静岡県",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T09:02:01+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXdReXJxd19HVFBQM0huaUtaWDVia2hVNzBCTHQzRS04WVdxTGJpb0hTY013SDNscVRnQ3RoaXBsYV9CUVlLTDh1eE5fWTVSRndSemJMQVJydGRHTFZUQWV2bl9GUnFXWk9vMEpEX0Rqd3NlQ2dlMk9YcHZZQnBNdtIBhgFBVV95cUxNNXByTHdGQnhXWUp1bUpwWmFwcFRWaWlraTFkZzlhSjZxR3VzTVRkb1BmaUZoR1IxQm5SVlc1NnhRZ012TThsSXN6MHJKQXVyRTI3NENTSjRRRWtOREd3amh5bVoteG9aVDFhdnp6VUxpZncyQ1cxNFFyRjFUdWlHYl9tVDIyUQ?oc=5",
+"title": "自宅で２歳の娘殺害か 母親を逮捕・送検 自宅で実況見分（静岡県菊川市）",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "静岡県",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T09:02:00+00:00",
+"collected_at": "2027-01-01T19:57:16+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jaGF3YnZoaHNZSm9VX1hLMnQyNnZrdFFIbEhfbEI5RzZ3UmFnSW9rTHdVVGZzOWpoUGZSb3JkNUNUQ0dycU43UmV2N0RucFNfMTFldnJB0gFbQVVfeXFMT2F2Ymd6SUxXc0tNcFBHcEFGZVIwSTRxVEtZNVBpdnZHVFVheU1wZ0VpUzFtVHNabEpyZHppZnh1WFJHSHNLTWRRQlpueTZmeDVUeTBOSTY4MklqZw?oc=5",
+"title": "「こいつがやった」本当の犯人はどっち？殺人犯の正体を暴いた警察官に大どんでん返しの結末が突きつけられる",
+"nationality": "",
+"publisher": "ウォーカープラス",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T08:46:41+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iWXcwbHBCOXpDQkNkVmtsYjFjdnc1OUhsbTBYWWxtVVkyU3dMZDVPdmdaNlRGQW5mOFlkSUUtajRHREJMSTg2bWVsZ1o1N3M1X25adg?oc=5",
+"title": "【画像・写真2枚目】《地面にはおびただしい血が》歌舞伎町・刃物振り回し男 現行犯逮捕後に刃物が足に刺さり死亡…拡散する「緊迫の事件の瞬間」",
+"nationality": "",
+"publisher": "女性自身",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T08:45:09+00:00",
+"collected_at": "2027-01-01T19:57:21+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GeU10b3dRNDJoNEN4bDBEZG5UWm5jWnlreUJiNExpZXZNUG5OZ2hZcHJkMmItTU83aUd1UXpBdER6Q2VoNU1oamVjV000N1ZPcGVFblFkdw?oc=5",
+"title": "自宅で2歳の娘を殺害したか フィリピン国籍の42歳女を逮捕・送検 娘に目立った外傷なし＝静岡県警",
+"nationality": "フィリピン籍",
+"publisher": "TBS NEWS DIG",
+"pref": "静岡県",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T08:27:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.yahoo.co.jp/articles/2fb2736b6303027a9ae40f0f9f49240a388b3555?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/2fb2736b6303027a9ae40f0f9f49240a388b3555?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-23192368-cbcv-000-2-thumb.jpg?exp=10800",
+"title": "自転車の男性 車にはねられ意識不明の重体 国道の交差点で 車を運転していた会社員の男現行犯逮捕 愛知・春日井市(CBCテレビ)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "愛知県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T08:26:15+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "愛知県春日井市で車が自転車をはねる事故があり、自転車の男性が意識不明の重体です。きのう午後6時ごろ、春日井市瑞穂通の国道の交差点で乗用車が横断歩道を渡っていた25歳の男性会社員の自転車をはねました。",
+"thumb_checked": "2027-01-01T20:04:30+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yUm9BajhYNmFUTE5vY0FQSVgwS2FXV193RkZHZVhoTGNlaGwyUTdoeWdTZ0ktbDNZNXFtQzJ3cDdVejk1MjlTU2stOGhNd0VJY0lVOElLckZGemZPWkp6eXBfbHZJNDdLUnhLQlZHLWZFM1N4Z3BhcUZ6QnBuSHM?oc=5",
+"title": "自転車の男性 車にはねられ意識不明の重体 国道の交差点で 車を運転していた会社員の男現行犯逮捕 愛知・春日井市",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "愛知県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T08:26:15+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tdUxuN09pYVZETWJTazFUZ19XSXJZWlNtcm1KZUphSlNwdENkUVJBcFNxNXdrVWhVeWc1ejFYSldlOVhDSjI1QlB2TXU1bjdGWkRrdVk4MWtHQQ?oc=5",
+"title": "自転車の男性 車にはねられ意識不明の重体 国道の交差点で 車を運転していた会社員の男現行犯逮捕",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T08:23:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.yahoo.co.jp/articles/2c0ab26ec5c2be6276793153a126799d3e80efb9?source=rss",
+"source_url": "https://news.yahoo.co.jp/articles/2c0ab26ec5c2be6276793153a126799d3e80efb9?source=rss",
+"image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00095192-bunshun-000-1-view.jpg?exp=10800",
+"title": "「もう殺して」誘拐した少女を自宅で強姦→リンチ殺害していたのに…《コンクリ詰め事件》加害者家族はなぜ「息子の犯行」に気づけなかった（平成元年の事件）(文春オンライン)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T08:21:17+00:00",
+"collected_at": "2027-01-01T19:56:34+00:00",
+"description": "1989年（平成元年）3月、東京都江東区の埋立地にあったドラム缶から、女子高生の遺体が発見された。日本の少年犯罪史上最も残虐と言われる「綾瀬・女子高生コンクリート詰め殺人事件」である。被害者のJさん",
+"thumb_checked": "2027-01-01T20:04:32+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pSDZ5b2tiaXYzRFM2b0xZb2ZvN2J3SC13dzRqUE1NUkNEbHQ2TElUUTZJbXVKMzdpMXZkVGhSQ0tRTXlfZmwycURzYktLT1pIcHllUWo0YWNHQVoyV3ExaFJVRUIxMXN0TUp5NXRLX2VnQUs2dE9Zdmw4ZmJSQnc?oc=5",
+"title": "「事故を起こした記憶がない」飲酒して運転、中央線をはみ出し対向車に衝突 危険運転致傷疑いで28歳男逮捕 太良町",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T08:15:33+00:00",
+"collected_at": "2027-01-01T19:59:28+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKUTQwNHctQnlfX3RVSUFIM0hwdm1aNXI1Qms0b2hQV0xaTGw0OWlMY0l5Tm9ENC1DTzl6SkZPR3BPZS11YzZIdTExSERxR3E5WlVmMS1zc0xjaXBtbkl6Vm50N0o2X0RrV3JBbXc2OUZNX2pUcHJIbU1Lc2NwRjg?oc=5",
+"title": "「パンツから神サマが出てきたんだね」勝新太郎が明かした〈大麻逮捕〉の衝撃裏話「（氏名略）さんも『座頭市』の大ファン」――昭和101年の重大事件 当事者が文藝春秋に語った秘話（文春オンライン）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "",
+"topic": "薬物",
+"detected_at": "2027-01-01T08:12:16+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82NzNOMVIxc2hqUFBZeW0wSWxtbXQ2MnNDWEFuYWEwYk5sNWw3TExzRW1lX1hHSHo0SHFXZnJ1UGxJUldFQnRMY2w1UUJDNVFXNXc?oc=5",
+"title": "「滞納家賃を払えないなら部屋を出ていけ」と言われ激高…自宅に放火した20代女性、ついに…",
+"nationality": "",
+"publisher": "매일경제",
+"pref": "",
+"topic": "放火",
+"detected_at": "2027-01-01T08:06:21+00:00",
+"collected_at": "2027-01-01T19:57:32+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrRHJvcjNra01ZcHB4X2JNdklfYTNKcjVIbXV6Q2ZYam9TT0lfY09lR3dUaHQycGZ5eGFYSXlPcThXSUcyd0RKb2UyQndQMVpsU0VsSEhicG9mem55aUhBclNKMEp5dkNfMjJlQ0N2d3JpeGpYVVh2WVpmNHNKVFU?oc=5",
+"title": "きのう未明に米空軍兵が器物損壊の疑いで逮捕 リバティー制度に違反か 沖縄",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "沖縄県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T07:59:05+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81VXJCSUZPb1ZMTTZ3NDd1cEdWZUJVMGF3NTNHdzNHQmNBWUtUV1JNWlRpMGFpV0R5UTJMTkNHNndaUHZEWHlkS0lBcw?oc=5",
+"title": "酒酔い運転の疑いで男逮捕 直前に当て逃げか",
+"nationality": "",
+"publisher": "47NEWS",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T07:40:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NS2dlVE9hYnhhYnBVTEFrU3hIUEFWXzlYMkpqQnA3STluR2JYYzRNeVhzSGhjTFo3bURZZVBfVEg1SjgwbkZNVFo2U2puS01RQ3dvN05YMDVTYkRzSXFOMG1TNmVTNEp2RE9rMFdqek5XMWRTOVE?oc=5",
+"title": "酒気帯び運転で対向車に衝突し逃走 理学療法士の男を逮捕 滋賀・長浜",
+"nationality": "",
+"publisher": "産経ニュース",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T07:16:34+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02ejJhekdiWWttMEE0cC1KRmtDZlVKNDFNRjRuUlB6c0VzUmJBWE8tcnpjY0w0bC1YYlpRbVhEYmJFUi11aGFUMUhqeW01Y0VKcThfRS1JLUE4SkdET2c?oc=5",
 "title": "佐賀県太良町で“飲酒運転事故”危険運転致傷の疑い 28歳会社員の男逮捕(2027年1月1日掲載)",
 "nationality": "",
@@ -44,7 +940,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wc2xsSTlJY2o1LTFhdS1LVjY2VGEtZmFGcG4xR2ZBN3VpdWJQdG1oQUc4U2RobHlBMHBJZzU4aTJLU00tUmgzTTdaWUc4Q0VsS0FnZQ?oc=5",
-"title": "三重県四日市市でひき逃げ、軽乗用車の3人重軽傷 衝突した車は逃走",
+"title": "三重県四日市市でひき逃げ、軽乗用車の家族3人重軽傷 衝突した車は逃走",
 "nationality": "",
 "publisher": "中日新聞Web",
 "pref": "三重県",
@@ -57,8 +953,41 @@
 "thumb_checked": "2027-01-01T07:10:25+00:00"
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02Sk5raGtQV2FZX1hFLThJNEF3SWxDbzBjWGVMdGQxa2NUcE9Nd09XRXhaSFkzbV9OaDRNX1JYWGdfUHJvY2RoblJSdw?oc=5",
+"title": "三重県四日市市でひき逃げ、軽乗用車の家族3人重軽傷 衝突した車は逃走",
+"nationality": "",
+"publisher": "47NEWS",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T06:37:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFLXVuOEdnYTlUZ1pvQ3pac21sM1A4dmhUNE1SMnpKb1QtM3dOTzhjYlFyQzNORmhIM0puRTk0SEs4RmpBREtacHF5YnpFNDBWd2pnYy1OeVRRQndOYThZb3pUTm0?oc=5",
+"title": "【写真・画像】ビキニ被ばく訴訟、来年６月判決 国に損失補償請求、高知",
+"nationality": "",
+"publisher": "佐賀新聞",
+"pref": "高知県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T06:23:26+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX2wwX0JRZk5YelBlX2hhQk9pamFJUGhfdkZqUXZrNUcyM0x0Z0xZc1k5MWhwUGR5VzVrSFBFRXBMQ2N5dk0tWkcyRm5VZHdQUUZmUngwUmdtOWdELWNaaXllUkJlemt6cWZVWkJlMkJmcWtMVE1EeWh5bXF6RGE3MnVFdWo5YVhrb2JaVmdR?oc=5",
+"title": "【速報】大みそかに酒に酔った状態で車を運転 対向車に衝突し、逃げた疑い 62歳の理学療法士の男を逮捕(京都新聞)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "京都府",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T06:21:18+00:00",
+"collected_at": "2027-01-01T19:57:37+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CV1lhTE81OTJCOEp1dzlxS2xZMnh2RThPSUw1Wm0xVEtSai02NjNEMFFtZ284V0FnR0pnOUtiM3ZKVzRWNFN2S2taMUhIejh4Y2x1ejl2Y1I?oc=5",
-"title": "【速報】大みそかに酒に酔った状態で車を運転 対向車に衝突し、逃げた疑い 62歳の理学療法士の男を逮捕",
+"title": "大みそかに酒に酔った状態で車を運転 対向車に衝突し、逃げた疑い 62歳の理学療法士の男を逮捕",
 "nationality": "",
 "publisher": "京都新聞デジタル",
 "pref": "",
@@ -69,6 +998,50 @@
 "image": "https://kyoto-np.ismcdn.jp/mwimgs/3/b/1200wm/img_3b6bef20cb5f331cdfaecbc53d237138872475.jpg",
 "description": "滋賀県警長浜署は１日、自動車運転処罰法違反（危険運転致傷）と道交法違反（ひき逃げ）の疑いで、滋賀県長浜市の理学療法士の男（６２）を逮捕した…",
 "thumb_checked": "2027-01-01T07:10:29+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeUFBZGQ0bUxQcEJSN1pIakRfUzRRX0FNSXNtb0FqQjRoS3IzbXBqenpad2NhSTdLaU9QY3YwZ1hYdjZUOEpvOEtUaVAybXZmMTdMWWFTU2xtMEpSbHVMWUc1VU12R19ZMy1PS2NuVnFTd0NqT1NOdTdaSTJUc2NPVGU2Z21Rd9IBiwFBVV95cUxQY01SajAwVTN0NnJrd2ttZVFoa2d3VEhCNnU0WUdwTlJFRFp2U1dMVUZuWHFsb2NPYk9Ia1VYaXk5MGhTQzJ3VVdMbHVxQjU2N0dUR1dzRmpaSVE3bG1Mc1lZRkhYVzBqM0xBTVJUU2JTM096SWNILUFURG15aTlVbjlHa0NlRmZOTnM4?oc=5",
+"title": "大みそかに酒に酔った状態で車を運転 対向車に衝突し、逃げた疑い 62歳の理学療法士の男を逮捕",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T06:14:00+00:00",
+"collected_at": "2027-01-01T19:59:28+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lWmc0VHVnM09iVy1xYzFUZHJEaHZuejdrMjdWZm5HMUdBZHlDTGpueW1rbndyRHFza1FWaDJjNzBMTzllOWFMMmdldw?oc=5",
+"title": "「食べ物の恨みは嘘だった」有名歌舞伎俳優一家5人を殺害⋯22歳・作家見習いの男の『真の殺害動機』（昭和21年の事件）",
+"nationality": "",
+"publisher": "文春オンライン",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T06:10:00+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXOHVWTjJMQlQtbzFqejl1bmk4c2NuNjRwNDlNWTZHc0xwUXlMM0xFTjdORUZneGwxQ2FLTnVIZkdIVVhFVHJPX053Q0hMX3hhRnBhMGJGczRwOVF1QlFPZi1GTk5iV0V1aVBaM1hn?oc=5",
+"title": "佐賀県太良町で“飲酒運転事故”危険運転致傷の疑い 28歳会社員の男逮捕",
+"nationality": "",
+"publisher": "Excite エキサイト",
+"pref": "佐賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T06:00:00+00:00",
+"collected_at": "2027-01-01T19:59:28+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNEQ0Z1NWMmxQUU0xbW1kTkFabUc3cE9xc3BEc3h2emowYWF4UVQySnFFRTFpR2NkYmVnWllCS09NSjNUanNpM2lLclQ0OWRWV05vVmw3MEpGWTRVNHluNnJsVkNVcHpaNG5JZDItbjgzVW9feFRCVTRySFpWN0Fjb3VYejVZZU0?oc=5",
+"title": "佐賀県太良町で“飲酒運転事故”危険運転致傷の疑い 28歳会社員の男逮捕（2026年12月31日掲載）",
+"nationality": "",
+"publisher": "日テレNEWS NNN",
+"pref": "佐賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T05:59:01+00:00",
+"collected_at": "2027-01-01T19:59:28+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnYm81MGU3X1EwZGVmdkRVY0xWdHdpX05nN0R4Mk1lZ0J0Q25xUVdEOXFvUmpBMzdYeExwenRLSXZ6NlFBOThsNWpnLXotMnZxc3VKU0wtQ3JxblBNeUxScWtDRExQSFNOMzJhNkxxYXpKc3c4Z0Q2QkhVQjRocEk?oc=5",
@@ -100,7 +1073,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VU21iY1NKWTE0NEUwaTVPU0dsUXgtT3dmZGQ2cmIwSWN2Z25jVWU5UDhyMnlweUc4Snd6TjlqLWgyQnluLS1rOGtDbjFvUnlITG9oRWNKdmNub2VLcDMwOTNqUVpfZjZzVDVtelYwQQ?oc=5",
-"title": "元日未明に“ひき逃げ”家族3人重軽傷 車で初詣に向かう途中に…三重・四日市市",
+"title": "元日未明に“ひき逃げ”初詣に向かう途中の家族3人が重軽傷 三重・四日市市",
 "nationality": "",
 "publisher": "Excite エキサイト",
 "pref": "三重県",
@@ -108,7 +1081,7 @@
 "detected_at": "2027-01-01T05:57:00+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
 "source_url": "https://www.excite.co.jp/news/article/ctv_1511609706304160031/",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VM2lmU0hfRkJneE9wNEhvejlyNEdfX0hMV0F0Y293YkJlczRKY2xDRklIVEtpdVhBZGc3WU5lOXlLWktJZ3cxVEs5LWlnZjdDeUd6MXNwMk5Pd3dGVUhsb3NnRm9MRmFVaHBod2dWQm9nSVdmbTBJdHdGZkRXSlk?oc=5",
@@ -123,6 +1096,28 @@
 "image": "https://image.gallery.play.jp/ctv-news/articles/d425c637483444b89ebdce4edfe143ca/c07d9982-04d4-41fb-8fb7-76f643fcbc03.jpg?w=1200",
 "description": "元日の未明、三重県四日市市の交差点で、車同士の事故があり、初詣に向かう途中の家族3人がけがをしました。",
 "thumb_checked": "2027-01-01T07:10:44+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuenFORnFGTGhIa1lGRkUzNTFGNDU4SUtadlNaVVRMUTdrSFYzMnNnY1FfaUNTZnNiQU9CLUppNEhUTHhvWTlWOWJhR3VpdHQwNVA3RGJwenRyQm4yUk90YVhrTjR2ZmNKOFpKdmFidVRIR09aWGVGVzJrVkw5MjQ?oc=5",
+"title": "元日未明に“ひき逃げ”初詣に向かう途中の家族3人が重軽傷 三重・四日市市（中京テレビＮＥＷＳ）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T05:53:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcW84YW84MnFUZkh1MlYzeTk2QnZMOFlBbnhhUEp6WDVpYnUzZkpvWm5MeGVJNGFBMkI1QXJTc24za0o4LXJrVVhLdW5SVHppUThxdm00cjNvakVEa19JdVNiUkJLTGZrWl90NTNKTEt1U1htYW1yb09XQlZiNmpZUllGRDJYVVZJX3A1WjdB?oc=5",
+"title": "元日未明に“ひき逃げ”初詣に向かう途中の家族3人が重軽傷 三重・四日市市(中京テレビＮＥＷＳ)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "三重県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T05:53:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://newsdig.tbs.co.jp/articles/-/3192127",
@@ -150,6 +1145,28 @@
 "image": "https://fnn.ismcdn.jp/mwimgs/3/a/1200/img_3a63288239ceae5b8de0eb8fd1a0ce90160886.jpg",
 "description": "滋賀県長浜市で、酒を飲んで車を運転して対向車に正面衝突し、女性にケガをさせて逃走した疑いで、理学療法士の男が逮捕されました。危険運転致傷と道路交通法違反の疑いで逮捕されたのは、長浜市に住む理学療法士の男（62）です。警察によると、男は12月31日午後7時半ごろ、長浜市内の県道で、酒を飲んだ状態で普通乗用車を運転して対向…",
 "thumb_checked": "2027-01-01T07:10:48+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5SzJranA1M09rWnpQa0NLd2ZnSFJ0a0N0QjBnaEFjakhkUlNrTTgyaWRFb05LSjIzYTBxM1BrNnlaTlFCb0ZRd3cwVU1jajVUOVBVSU9mTVdkNWxMQ1RtY09NMUxxMkZ2TU1Nd3FXUmRpay1scllTeWFvWDk?oc=5",
+"title": "【画像】元日の未明に“ひき逃げ”…交差点で乗用車と軽自動車が衝突し軽に乗っていた男女3人が重軽傷 乗用車が現場から逃走",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T05:24:10+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONHVuaFZZVUJ6QkRMeHUzcW5XWlhDYm9tS2p4Skc1NzVyRlVEX0xGR0lnenowTjkwTUtfX18wbkttWGwxVmlCamp5SUpFTVVuNmdvalVvZ3FubXN2eXluVVJDX1BEVHhMYjBVcGY4d0tTQkhtdUNHSGQ5dS1HVWxHbG9jdEFwUzAwdmlpcV93?oc=5",
+"title": "酒気帯び運転の男逮捕 容疑で岡山西署(山陽新聞デジタル)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "岡山県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T05:20:18+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EYURTNDc4eTM3SWpDX1UwVEJQdUZHNW9idjRSY1l0elhaS1dWYzZQcXRaVWd4YVlHWHZMeC1FSndvVDNWblR4cjR0WkNFbmJyREtUMXJRR3pwRi1QRDRtdk1KOHBtX05LeTVCV3Vn?oc=5",
@@ -273,7 +1290,7 @@
 "detected_at": "2027-01-01T04:14:00+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
 "source_url": "http://www.excite.co.jp/news/article/tokaitv_1511583767360258915/",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.yahoo.co.jp/articles/f83c2d2bd1a00817433256d6d2dae959029e9c11?source=rss",
@@ -354,6 +1371,17 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T04:00:00+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DN1B3MVp0Uk1qOUJFd01ZOWFkWWFZdnp1b0w5V1VRU1dQSlRMaDY5UC1MTnRtT0FZaXpZc2FUUDFpbFNqRC04VkFzeWpfVEJtZGpWU1JlTFpqdw?oc=5",
+"title": "【写真・画像】「もう市橋受刑者の倍」八田與一容疑者（30）逃走4年半…防犯カメラ・スマホの時代に「情報ないのがあり得るのか」遺族父親の心痛 別府ひき逃げ殺人事件 1枚目",
+"nationality": "",
+"publisher": "ABEMA TIMES",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T04:00:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
 "thumb_fail": 1
 },
 {
@@ -366,7 +1394,7 @@
 "detected_at": "2027-01-01T03:51:00+00:00",
 "collected_at": "2027-01-01T07:04:26+00:00",
 "source_url": "https://www.bloomberg.com/jp/news/articles/2027-01-01/TQ85WUR24U8F00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWSTNFQ21kWXNpRlBDVDRNbTUyeThNaVBvdkEzX1BoNjdCYmdTcTVDQ1FzYzFDVlNTU2FlRkdYdU5LQUxuX3gtbno0TW5VelBPb3JNUU95aXJ2UHNqRnl2M1R0QUl4dDhad0hocHJnTlFFa1N5X3VaR1MzX0rSAYIBQVVfeXFMTWtRVlpqdWNjeFBwVXQ0UXFsaS1aRDBUV3JndmFfVEtMV3c4dVI3R3BxQ1FxNkMzcDh1S1hnY0tCbFotaFZUSk00VkFaY21kVHE0aXVuaEdhNWRzaC0xbTRDUWNyR1hMXzQ1UXdCem1FQmVPYkhZdkhhSXFpQ2c1M05UQQ?oc=5",
@@ -381,6 +1409,17 @@
 "image": "https://img.topics.smt.news.goo.ne.jp/picture/fujinkoron/m_fujinkoron-25499.jpg",
 "description": "『相棒season25』元日スぺシャルあらすじ。殺人事件と２年前の誘拐事件につながりが？独自に動き始める右京。AI捜査の責任者は…＜ネタばれあり＞（婦人公論.jp）（氏名略）さん主演の人気刑事ドラマ『相棒season25』（テレビ朝日系）の元日スペシャル第９話「終わりなき旅」が1月1日午後９時から…",
 "thumb_checked": "2027-01-01T07:11:40+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZzdnZkZ4c2VCUC1KS1VwTlNzT0J5NkJNZm1Qby1FcHoxZmxRNmFLTS01WHhNSi0xWl9CX0N2R2Vwd1JnZXc4eEthUXE4TTNhTTlnR2NrY056YTNuMmZxc1M5NG16Q1E1Yk5QNF9hWXlLcDhQX0xMRUJRTlBfaVJnUXk2VmNieXNL?oc=5",
+"title": "陸自3尉死亡、OBら5人逮捕 傷害容疑、私的訓練で長野県警",
+"nationality": "",
+"publisher": "北海道新聞デジタル",
+"pref": "長野県",
+"topic": "傷害・暴行",
+"detected_at": "2027-01-01T03:14:31+00:00",
+"collected_at": "2027-01-01T19:57:43+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcmc4MHhfQkt3U05yLU92Q01jQ2JqRWNTMHNhaHJMM3l1bUtPcThTQmRPc0pJdXMyMHZENUU1dlRGNktwLWk1dEJsSWYyUVlRSmkwYThlaU5UYXBwckxSdnRFZkdleV9GWmY3bFZ0bkhINmk0YUIxbXJfVmN4RmVac21telhFLUY4ZG9TOVJOdk9aeUpyczVycQ?oc=5",
@@ -405,7 +1444,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T02:48:40+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9TajdOUWtCN0kzNExuUGRsX0xTRUxpQ08weEI5czZJU0hPSjl4dXN0NG1iLTA4UU5Sbi1z?oc=5",
@@ -420,6 +1459,17 @@
 "image": "https://livedoor.blogimg.jp/vivi_sokuhou4122/imgs/6/f/6fe30ae9-s.jpg",
 "description": "◆ DAYLIGHT NEWS ◆ デイライトニュース ― 気になるニュースをわかりやすく ― 国内・社会・交通事故ニュース 2027年1月1日｜国内・社会ニュース 死亡事故 千葉市 飲酒運転 危険運転致死傷 千葉市で車4台絡む死亡事故 飲酒運転の疑いで37歳の女を",
 "thumb_checked": "2027-01-01T07:11:49+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzWnZDVDlwcG1jZjZIUzR5T3VIUUhTVWJ5YzJNTkEzTEptZDBYZEI5WmJyTXFlcHlGc2FSUkJRMFplUDEyMTVtMmM5ei1kUjRYQ09YVzFjYVdxeVdRUEdOV2lCZi1sbzRYbkpfRFNNUEw3MENtTWg4?oc=5",
+"title": "ゲストハウス連続暴行 ２４日判決 経営者の男 責任能力の有無争点",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "",
+"topic": "傷害・暴行",
+"detected_at": "2027-01-01T02:46:39+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1Mtc0J5RjBmaEVBbUhUVVA1NnBaUnhCQllIYnlkLVBMM2pOYlcxNWRKUmNLcHRyRk9haXRYWUZ2WVZIMXpIeWFKa19qbEFWSExvYTJIcEliTUZGbE4zR3R5V1g2VzA4SUtJMDZnYTdsOV93MTA1MnptWHdIajlLYXZLenpVdTV5MUxEdjRB?oc=5",
@@ -444,7 +1494,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T02:30:38+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5NlU5dG8tWTVwRGdrSmYzTU15UGdiNzAyamZCZDFZUVh4X0FkRE0xRHQ0MXBpcWgxZVdIUHc2Ri0xb3JjckNyWEJPRDNIMzZIcTRpb0FhcjQwTTRmVWVF?oc=5",
@@ -455,7 +1505,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T02:30:00+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNelNMV0VZWEVPM3ItZDluVmtpQ3ljMElGNDROS3NmaFlEV3dmVHhCUUxkTlpacFNneWtPRHpnVHg0SThXd1psdVhlQkJLcWlqOHZLbkxBSVh2TjNScUtvbEZxczROUE01cnZtbWdXSGRIc3NDWjFaUFYzZXBLOWVpUHRIV0dnZTA?oc=5",
@@ -466,7 +1516,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:27:01+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0REtkYXQ0WFNHNlJNUEo4VG9RQVhTc3oyWkNNT3hZUlpHVkExUUxxUjVrZVhvaTZoRk0wMWZLS0hsTElGNm01QjlIZjJHbXFaTFFlMi1heFFseEQtSWZUQVRTUjhxWFBk0gFuQVVfeXFMTUlKM3R1OVg2NDBzWkt2ZDVEdGtOSnExY2xEVGQ5ZEFXTXVHYVRtaUl0WkJXWjNfbThqNkd6azc4d0hsQXNlVGxvN3FWamY2VFVkcjRiQVVJWFJ6ek5NUXRtTy1xelhIUWJuLU9fT1E?oc=5",
@@ -477,7 +1527,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:27:01+00:00",
 "collected_at": "2027-01-01T07:05:03+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3VEY1ZVZPd2s5MEdnWUx2dkZlOGJKT0h1OGZDb0R1T2JpNjhoZUU4RGo5cGVWTFNDOUljV2wwV3BIWWtSWnNsTU5jN01xUQ?oc=5",
@@ -488,7 +1538,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:20:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzb0pfUmh4RlhjRW82NlYyZG9Sd0tSYTh3Z3FLZC1QZVp5S2VMVzAwNDRKUlVUM3JsLUNrT1hzYjJlS1U0RGo2VlRBaGNGNFV3VXd0aHM5OXdiM3oxS3QzTVdEbDJjSGw5cW1GU3VkS28xeUJsLTVjQk1UWmg?oc=5",
@@ -499,7 +1549,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:20:00+00:00",
 "collected_at": "2027-01-01T07:06:22+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNam42WlY5elVzbkV1TnpIRkwxaGNzWWNZbVFWLXB0ajlLaTFLM1RtSGgyZnZQazMzdzliaUNYRGxWcEVacWk1RVJ4bUJJY016T21YcHZHSjNNLXg5cWRCb05hdnFfeTEtb25CbXAwajBRTnVLcUR4VFczRVN6SDdTNmpFeUhqbVk?oc=5",
@@ -510,7 +1560,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:19:01+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5VTU0Mk1HMWVnS3E3VzlETjJPVDRReGxOemx4MzZEbDR5Y0p3bHdtbmNRalNLZXpER0JXc2NoeVotMUtXR1Bta3hsbVkxdGUwZ2Z3MFRpbnRyOEhHdXd0Rjl6cw?oc=5",
@@ -521,7 +1571,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T02:17:11+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAtOU41a1V5aWlsLXpXcDIzaERlaG8tRTdzLUVZelE1UFd2MThuM2pNczl4ckxWMllTaDdZUWJrR3lydm1IT0Zj?oc=5",
@@ -532,7 +1582,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2027-01-01T02:00:00+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpbTU3b2ZMX2xCN0kwNGhwbXVCNEt3RTJ5TGt5aHJuZzVld1Boc1FDZU5QbGRobnJPb29UdEgzOFhmTk9SZlR2dUFpLXFwTHk2T09nVFJiblRIYzh4Qm9CcVg5TVZGRTczRnkyYXFoTVVLajFySUVDcldnUQ?oc=5",
@@ -543,7 +1593,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2027-01-01T02:00:00+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HMnZGcDN6c0R6QmVxUUdndU9sZmxrMVRyc01tQWctSEY3dkpMX3ZRSXAzRWFpcUtIMFVJTFhickFtUzE4N0Fva2JhUFNwSE14QUhPTmpLQkpnMEwwakE?oc=5",
@@ -554,7 +1604,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:58:25+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRkZrTWgzOG5xU0NvTFFybGtpc2xINkFmWjZZTVRlQnZMZS1aNU82cHpNaERIU0NLNjV4VGxXZkY0bTNrQnhIRHRZOHNrUU1wb1NwRlJ6aEdjb01HRC0tYnRUUkVHczZMdzM5bmM3Q1czYTdRZ3c0ckQxOUtoZUE?oc=5",
@@ -565,6 +1615,17 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:52:01+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0VQbjlXQUVleEVUaTVQRzFZM09ER3pJVlJyYnNfeTVqNURCaWVDRy1hTlFxU2pFRmJPTnAwekl4aDZVYW1iMHMzLU1ZMWNfeEhBeDhURF9zUVNDU2NZRThXOFJVMWE1M0J0UklQNHNLa3FQd09yVXZNdUZocDhWOW1FeklkN2c?oc=5",
+"title": "知人男性の頭を殴るなどした疑い 52歳の男を現行犯逮捕 容疑を否認 福島（2026年12月31日掲載）",
+"nationality": "",
+"publisher": "日テレNEWS NNN",
+"pref": "福島県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T01:52:01+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
 "thumb_fail": 1
 },
 {
@@ -576,7 +1637,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:45:12+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2V1hMV3JSQno0bVM2TVV1MUlyTHlTQzFwYU01b3owbGNSWW05N2NJWG55cDlXdWRZMUV6ZUF2NGxrNmlpQTVnQnMyNnRKYzNUWGhSTS1MaDRfT0lSeVYxaTU5Mjhpbi1qNnNHZjhaMA?oc=5",
@@ -587,6 +1648,17 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:45:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FaUVyeENzQl8zaGkzQThZZDFnaXlBSFpMSm5UWXV0dzRhdkdqN0U2WHFmMG5MWG5IR3laQzNQMkxueUY3Q0RlMnVydVRTME9ldFgzVEJpT1FSVVFFWWJ6aWFNdlozMGlUSFE?oc=5",
+"title": "自宅で妻の首絞め殺害か 72歳男を殺人容疑で捜査",
+"nationality": "",
+"publisher": "SmartNews",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T01:42:00+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
 "thumb_fail": 1
 },
 {
@@ -598,7 +1670,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:38:30+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTWVPZldnTEdwUGI4T2dFTHd6QVZ2QWh1MEdIRUg1Uzh6MzNUT3c5Skh3ejc1RE5ZNnFkdGVSWmoyLVNMUy1nb3FNczI3NElkVGpZU2lMckNSZw?oc=5",
@@ -609,18 +1681,29 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T01:35:27+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZ1pPZkZFYkowa0JTdDVwMnlrR3gyRW9kcURJcFlFdjRWWExWeWMyN0tLNEZrYlJkcHRGTnpUUXBDcnhIR3BLR3ZzTkVfUF9VcmRyRTlQNXA1VHNxZ3JWQTVURXFlSVFyLThBWXBERWowSFk3ZGxrMGhkeEN6YlU?oc=5",
+"title": "大みそかの夜に親族の頭部を包丁で切りつけ殺そうとした疑い、会社員の男を逮捕 滋賀県甲賀市（京都新聞）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "滋賀県",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T01:30:37+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
 "thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XRS1mdWtoYVI4THdoTTEtOVZvMnpVWjBNVGtDOXFQX29wcFlJdm9sSE1WenVzbldKWmJKQ2VBalI3X215aGhnN2JpTVg2UHlIaldsSmx0RGY?oc=5",
-"title": "【速報】大みそかの夜に親族の頭部を包丁で切りつけ殺そうとした疑い、会社員の男を逮捕 滋賀県甲賀市",
+"title": "大みそかの夜に親族の頭部を包丁で切りつけ殺そうとした疑い、会社員の男を逮捕 滋賀県甲賀市",
 "nationality": "",
 "publisher": "京都新聞デジタル",
 "pref": "滋賀県",
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:26:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJMEdSa0xrVHExcHpyNlVGREpObnF4OHZ6MXhITkRsYTJLbWEtaXpKOE10akFaUnlJV0lfLTFGLXVIeVNkRmNaTllUWTJxaExBZEpqOUhHcHBBUQ?oc=5",
@@ -631,7 +1714,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2027-01-01T01:16:22+00:00",
 "collected_at": "2027-01-01T07:04:05+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EaXUzSUE0enA5ZFd2cEJwZzJIaDdnXzd4QzBzeDlVTzhsa2tYVmdKMVVCU3ZFb3pKTTQwZjllQmVCYy1CSHpQVHdvR1ZIY0w4QS1xb1FSVjlrR3V6WkRvcUdKbDM3TkY2NDY5b2x4TmRkSk5EZ3JOV2U2bkloQjQ?oc=5",
@@ -642,6 +1725,28 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T01:12:01+00:00",
 "collected_at": "2027-01-01T07:05:30+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU08wTHhmcG54TGNJSnFVN1NOYUMyQl8yV2dDVVFjU3hndjZoX3lUR1AxYm1VMmg5elp0R2VWN01MM1pSTnVMUFU1Q0NOWkZVOFJyaWdzRzRURS01Zm0xZS1tdVZac2UxRzVaeEFLN3A3dVd0SXYwblhoZUFfSXFoUG1zYUVoa1d0ZkJQY2F3?oc=5",
+"title": "父親をパイプ椅子で殴る 福山市の自営業男を殺人未遂の疑いで逮捕(テレビ新広島)",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "広島県",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T01:12:01+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DczM0cXYyejhBaWNkSHQ0cm1TVUZyRmRuOG0tNlZRSU9pZVBpNU5NZkpERjB3Slh1YzNiZzBhanNaTk9BSFRWMThXSnRDRWM?oc=5",
+"title": "第1話 時計館の殺人",
+"nationality": "",
+"publisher": "WEBザテレビジョン",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T01:06:25+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
 "thumb_fail": 1
 },
 {
@@ -653,6 +1758,17 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T01:03:20+00:00",
 "collected_at": "2027-01-01T07:05:40+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwWDhJQWtsZW1nYXhzbmZBSmRqWC1QREVTZzBVcmZuSmU1Y0hvTS1ZeHM1QVFCZXVsVThfZXFsTkR0U01xbHFYblVVWnVVcUlOLUI1YkUtb1VSSVR2cGRjSVljS3lPN3p4anpIc3otNWx5d1lFZWtLcDR3M3hlVHM?oc=5",
+"title": "遺棄された男児の遺体「人間味がない。ただ置かれているだけ」と捜査関係者 土もかけられず”隠そうとした形跡なし”京都・南丹市 小5男児殺害事件「親族は父親が『怪しい』と…」一家知る人物が初証言（FNNプライムオンライン）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "京都府",
+"topic": "殺人・重大暴力",
+"detected_at": "2027-01-01T01:01:21+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
 "thumb_fail": 1
 },
 {
@@ -664,7 +1780,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T01:00:04+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDeVJMakJaNzVXZU41UEZhWW9YUE1zMGpFSzNzb0s0N2MtQ3pOTjRwZWRiT2pHcWN1TW9ZUlZBTl9VMnJhaVltbDhwQVdWdw?oc=5",
@@ -675,6 +1791,17 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2027-01-01T01:00:00+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05SnZraURqZWxXVk5xaGt5bWJKUkV5TXlkVWs3aTlXdkhpZ2FQejg0Z202QmQxRUJtN1NQbFhOQmN5SVhHd0M3akhRbGFPTUR2SzN6SlJRYXBId2hyUW9JWWpyMXdFMko2ZVFCZjhkSWJHd0J2Qjkw?oc=5",
+"title": "【１票の格差訴訟判決】「膠着」と批判、判断転換 合区議論、見えぬ新制度",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2027-01-01T00:49:34+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
 "thumb_fail": 1
 },
 {
@@ -686,7 +1813,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T00:47:25+00:00",
 "collected_at": "2027-01-01T07:04:16+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEaHdkY0czbUtYS3g5QjJiczFHczV4bWNnUnZjUFlZQ3JaYXBKVlpJMmZneTBQVWQtWXZBQ2JiVXVpU3NnbURweVh6RUp5ZVotMDk2VWdjZzlSWnRHVjhrOEZpQ2hJWWhVN3pJQ2JiNi04R215cE9FNHBfeG9kX28?oc=5",
@@ -697,7 +1824,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T00:38:12+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55Q183LWNmUi1CdVJ4OWNjVDQxMm5GM1V5YnZLeXlpSncwUWF1V0pUOUV4bUx0MFVUN2VueFlIM09ZMUhfRzdQX2FISzFBVzZQSzkzOUJVcHROd05BdFN0ZU8tbjIwaXNjb3VXaFVSV2J5UQ?oc=5",
@@ -708,7 +1835,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T00:31:02+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vaXVsd1p2T1FoYVd5TlRjcU1DWFpKU2lCMGtsVUdCT3lMNWtzWTl6WVVIazBTWk5tTmNYTlJKcVEyV0l6QWJjRGdVNXFzWEtLal85WUNKY0FQbUdWR0E?oc=5",
@@ -719,18 +1846,18 @@
 "topic": "逮捕・起訴",
 "detected_at": "2027-01-01T00:19:00+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSm54djJXaTdmZi1NcmZMcDdzN3p2MjNvVTExTUY3Y2hudWJ1bUFLMEpwRnhUMS1ZMzBObWVZcUQ4M04xc1dFb3RRYndfRVdHTUhoSks0eTVPQXM?oc=5",
-"title": "危険運転致死傷の疑いで女逮捕「全く覚えていません」【アベマ厳選】注目の最新&独自ニュースをチェック!",
+"title": "危険運転致死傷の疑いで女逮捕「全く覚えていません」",
 "nationality": "",
 "publisher": "ABEMA",
 "pref": "",
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T23:53:47+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ORE9yckxyYUpRbUJwQTJoUmRub29JYVJyUXZMbFByWEM0Q1RnV2tZZm5HVFJ5Unp1NnZ0Ry13MUFiaDctQnNZcEFOcF9Ld3M?oc=5",
@@ -741,7 +1868,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-31T23:28:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUjM5MzR6ZEFEbm84ZUFhcE96M013cTd4OHJSSGtVU3Q3amQtcE04RHdpMXFKLU50bF9Nb0pMamRIWjhKNU5sY1lRX1owU25TTFE?oc=5",
@@ -752,7 +1879,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T23:13:17+00:00",
 "collected_at": "2027-01-01T07:04:26+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wQUgzbzNsVTB0QWZJTE5kS3FWcVBsT05xU3dHMWk3WkNtQkZjUHcyVVhwVnpTckRtMzJaV0VHQU8xSDFBNWk3OTBhaklpZw?oc=5",
@@ -763,7 +1890,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T22:44:03+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
@@ -788,7 +1915,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-31T22:35:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KRmpTRnlGQVljZFhhV0RHTnlIcHFSYXhpdXR2S20wVDltM0hIaGctbmFnc19DNUJxWW42RzlHNF9QaUhQM29WMFlkWHYtWmo0d2lkS0p5NEd6d0VzVGpwMm90NUxQN0k?oc=5",
@@ -799,7 +1926,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-31T22:32:15+00:00",
 "collected_at": "2027-01-01T07:04:11+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxMmlpdzJHV0JObjZmNk94SWlRNVcwSFdyQXFLTXBJWlh3aVZXV3BPam8tOTRJbVFWcGg0b01EOWRkNzdPYVZHLXdPUXZZT1BrNGVUeHEtRVZHWU5YdURxVm1mQzBGdl9USTJsYmR2cENXc0l0cWtj?oc=5",
@@ -810,7 +1937,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T22:00:00+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QbzJqMEhJWWxrVWxnOFNESTZwdkVXNFpMbC16UGxkWjdNa2pNdmxsV3g1QVBwM2ZYMHhJemExZWo2VFRCVGtVQ0ExNE5GQWVkZ2J0WHJlRXZSMi10cjdEd0R1elJETzNteUd1Mml2R2paalJQUWxIQ2txQl8?oc=5",
@@ -821,6 +1948,17 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T22:00:00+00:00",
 "collected_at": "2027-01-01T07:04:42+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vcm5DamhxYkJxQUNxNEVTeW1jTDVKa0s3VUsxWkcyQm0wMG9mUTZNR3o4eVZvUFliTzZmN09JdkpvemROc1JoemFRRkZSOFNvbm5IbWJLWDBIeFE5c0E?oc=5",
+"title": "「刑務所に入らず、普通に生活できるんだ」逆走車に“ひき逃げ”されて右脚切断→金髪姿の加害者の判決は…“義足の看護師”（25）が、裁判後にスッキリした理由――2026年読まれた記事(2027年1月1日掲載)",
+"nationality": "",
+"publisher": "ライブドアニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T22:00:00+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
 "thumb_fail": 1
 },
 {
@@ -832,7 +1970,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T21:26:24+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56NDY2ZnBjMkdhaFRaYmRndGprRmlCRjMyQ3pPUGhTWklGa2ZkQTd2OEFnZGtOT3FMMEhUaHMzYUtOWUZIQWtHNFZVeXQwZmdPZXNpNGRMTDFHb1pmSzBZRFZFUEdBVVJCdmYtLVducURTYkF1eVNB?oc=5",
@@ -843,7 +1981,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-31T21:26:05+00:00",
 "collected_at": "2027-01-01T07:04:05+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50d0Faa2N5c0lNSGY5RHdJcVZLZ0ZsWXBLTlpxTmNjWGZmZEZVU3RoeGdONkNyTTZzTmlHMGt5RkFSYWE1Ni1rWnQwMkN0SlMyRFc5Rlc1T0M?oc=5",
@@ -854,7 +1992,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T21:14:50+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4dmxpOGlFZ1ljdnZKSzhWZlI3Q1BuUlc4TlI1OGdmcklYbDdqVFZWVC05cERDUmpkcjhSbUFfX1oxLU95Sm5RZEJlT29YSzBXa0hiNVRVcjNjS0xRajFRLWRTOFZVeU1BMGcxdTRIeXNaQQ?oc=5",
@@ -865,7 +2003,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T20:55:22+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmlLLVV5R1VwcnlhOGpQVC1wWHNTNFYzVGFZYnZDV0QzV3NpSUFNVW9wSUFXZlhuam00aWlkMFQ1TnlPSDk5R2NzVXRrUW9wSDJpU1BEVXF6TVBKYzJqeXV3LUVHVlZ0RkdVWE9MLWxhSDVjRGJQZDhrMXhSREktRHBqUHgxcEhwYmVWWURzdlRFNjhUMVRfRDJsanpsUDlNYzhUS1NVU1ROM0lGZ2xWNzFyRlc?oc=5",
@@ -876,6 +2014,17 @@
 "topic": "放火",
 "detected_at": "2026-12-31T20:39:55+00:00",
 "collected_at": "2027-01-01T07:04:26+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMFZ3NS04aTJ4SUZtbC15cURQUG4zai1WbGhvZDUtcVN4eEs2WEF0VnBxd2x2bE9HMDVwUkpmMlBYTFZPZTQ0TDVxSGNqQVRORGFzTXJxMUFYdw?oc=5",
+"title": "ハムスター５５匹殺し実刑判決 岩手の県立高校職員、動画販売も",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "岩手県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T20:37:30+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
 "thumb_fail": 1
 },
 {
@@ -887,7 +2036,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T20:36:34+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6clNVT2NKY3lYSDBoNXlYVlNxdkEwdEVsRkoyRW5hQmFEZUgxakUwWFpzeXBmMEFHdHdvaHlRTzZUZTh4LTZBZWhzLVR3WEtrM3g1aTdfX1Z6QTBLSnN5UlJ2Mmtodzg?oc=5",
@@ -898,7 +2047,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T20:31:22+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uWVZndll3ckRwdzdiaEF2VGh6T3V2VnZuc25RbG54eldzcXZnbURQbDZ1NnlYd2RJbVdBdUgtR0ctTGw1Q01nck9QRFNfMmJDTE9HUVlJMmhJOGRVNXAxUS1wWnV2ejg?oc=5",
@@ -909,7 +2058,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T20:20:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUVBQ0hkVVpMbFl5NHNteWtsVC1WRkllTlprcHRmSFlhOWdGZEJvdUxVUTF3VU9wYnBKak5zNlpGc0dpRnRNdUw5RlVadUpVNjhybEJDd25RbXVVZWNOd3RuNDVtVXdXNWtkRnBKamZDTFJOLTA0V01HSFltUkt0bkJMZC1VeE1r?oc=5",
@@ -920,7 +2069,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T20:01:06+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWVBYamVoQXl1WTlUTkZsZjBuWHhMM2RNYXl4UGpEcHlXeHdic2NIRnVBUHhkNUtmOVNzUGNYM3dOVVl2bXJsZ3RETVV3YW1yN01nRTVoYWxZRHB2YkxDSUNOQUQ3S2owVkkxdjhMLWJhdEtodjZlczhWLXBibmNrSVRfM1RVUDFEMVJ4alJn?oc=5",
@@ -931,7 +2080,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T20:01:06+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYlF0bTM1SWNMNnotclkyV3FCWUNpaHBYUVZZbXFoRGtna0pUZDk1NzZvbzJTZXdNelI5Sm9YLTIwTmpWeWlISWNQU2hjQ3huYWlRYy1hTWo4QklWOVEyMk8wMFRZcmhLRktIbC1zYkNOQQ?oc=5",
@@ -942,7 +2091,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T20:00:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIWmNkVG5DeUJycHRPS3VGLTZfbFhxejVvUWxhMnhsS3kwdFVwYWJxNm1fOFd1TEM0RHZjYXd1cGxKdk1jWVEyOWh5QnB3djQ5ZGpkRG45Rm1Qdw?oc=5",
@@ -953,7 +2102,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-31T20:00:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kRFFNdEZrOFN4cWRya3NLWlVIOFExTnhrMmdCUlZwdmQwUmc2eGYxcHRlSmt3TElZNktLeFhYM3doTWVUQUI4M19sZmtPMXJqakNXbkNDQTY?oc=5",
@@ -964,7 +2113,7 @@
 "topic": "詐欺",
 "detected_at": "2026-12-31T20:00:00+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWjFXRFR6bXBNOEJaVEpaeERYU2JGVk5aUjg0QmlHUHFqeldzQUlMOWpfU0tOUWlWeXhtdHZUelJjajhRVWVDSXNzaGU2emFTRjlIR015UVZraTVDaXh5bndwT3RrMnhIeGxYLWhtZkVIclJ2SGJnLWdHX2JkZ1pvcjhJNkoxTFNXLWU3ck9R?oc=5",
@@ -975,7 +2124,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T19:36:19+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SS2IyUkpxa2ZYMnJ1RzVVX1hMNUpscngwVDVINnlualg5ZWxaZzR0eDdPRW9sWWR3NGJCRnEyMTRxX2t4UnZGb0M3NVJ0a1RhSGRwMDB6OTN4VmI2bDdiVkh0bUFEMU8zM2xxWFhfYlJiODRjLUxQNldKTnh2M00?oc=5",
@@ -986,7 +2135,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T19:13:02+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Sbm1FTHFoTFEzSmNWaFpVd2UtVDNTY2xFb05aelBuaU9WNjhWdmZGSmZtUFBoRVRQMGJycmh2YktldmpTVl9aaDExdVhzamlGRkNiNlA5ZjgzQQ?oc=5",
@@ -997,7 +2146,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T19:12:20+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hSjNSdEZHU21Cd3hJb2ZOeXRwcUZMbTdvN2R6aFVkTWUwT2wzWER6VkdfVnVCcTB3T0dDd05ZZFhLbmJoeWtCUmRrTlJVQQ?oc=5",
@@ -1012,6 +2161,17 @@
 "image": "https://fnn.ismcdn.jp/mwimgs/3/a/1200/img_3a63288239ceae5b8de0eb8fd1a0ce90160886.jpg",
 "description": "滋賀県甲賀市の住宅できのう＝31日夜、親族の男性を包丁とみられる刃物で切りつけ、殺害しようとした疑いで、20代の男が現行犯逮捕されました。男は切りつけたことを認めているものの、殺意については否認しています。殺人未遂の疑いで現行犯逮捕されたのは、甲賀市甲南町に住む20代の会社員の男です。男はきのう午後6時半ごろ、自宅で草…",
 "thumb_checked": "2026-12-31T20:03:29+00:00"
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84eXY5dEt4aHgwNHJlQUhtQ3VaRUFlVnhTNXhkUWE0cEVHYzBJM2RiQ0h0TjZ4TjZkeXlXMW9qRWxaT29NYTJrNVRtck5ZeW1LajRJZmVYY3c0STE3RkVCRk9YTQ?oc=5",
+"title": "工場放火で２ １ 億円賠償命令 逮捕男性に、保険支払い分",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "",
+"topic": "放火",
+"detected_at": "2026-12-31T19:07:43+00:00",
+"collected_at": "2027-01-01T19:57:32+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZllrWnN4Z3hab1RuRVJqOW92RGUta2pTQ3RsRkw4OUhPTXpMN24tbG9tQmFLQWNJMHpzZFVGcHhDbjVrS3poS29BV05GZEppckYtZ1pHajlDeVk?oc=5",
@@ -1049,6 +2209,17 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T17:37:35+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
+"thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oRGhkczBDRWc1ak5aSVlSZGRtb1NlSWNLVDhmNUxuTHdmVDNPV2hGaXhuYjRNWlBkRWlhQWhzXzdYN25Ud080aDNXMWNjMFBBSkHSAWRBVV95cUxQYm5OM29QZUdmRzlLbWdWRnZ0SURRUlNPZUVLVDFEN0pidFNLcXVVbFVtcDVCaFJkNVBoMHE3WDQ5NzhkSnFnV216M2Qxd19peUpYQU9XZ3hnbEdnQnV5dFdRa2t0?oc=5",
+"title": "自宅に遺体を遺棄した疑い 53歳の女逮捕 岐阜・各務原 遺体は女の母親か",
+"nationality": "",
+"publisher": "名古屋テレビ【メ～テレ】",
+"pref": "岐阜県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T17:36:00+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
 "thumb_fail": 1
 },
 {
@@ -1088,7 +2259,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T17:30:07+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzZUs4ckdma3pRcEpiTXdLRkRwWjZGdnZlZ3Q5bEx5SHhJbzZVNElzVjh6STNjMTN2RXhGMFUtVURiNUROd3lSTTRXWEdwRlJzVU5iMENlSGdiOXNYSWE4?oc=5",
@@ -1099,7 +2270,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T16:52:30+00:00",
 "collected_at": "2027-01-01T07:06:11+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPODJZZ0FWTGFIVzhtUElEVlZ1QzlKQlZZSjV1dWdMcldsd1ZmaVJwc2E5QW5rci1zYmlIT2liU0JfZDd2N3plYm9yUzFrVDluaVpxckNldnhZcHNiZC1Ra2dYa2lyaFowMnBuaVRTNjhWaGRXMnJTUFNaWDJjM0ttcmh3cVlwV1l6SEkzUzJvSmdaSGNFM2N1MjVoSXNhNzM0MGc?oc=5",
@@ -1138,7 +2309,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T16:29:39+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aWDh1SkNUSjNWT1htOXhRbFp6czI5UEROLVJDUDZXa0JqY1VhNFFVV3MwRkxKRVFFdEZQSE9fbW0yaUVjcTBDMG5pbUJ5ZWxfdllpVnd2T2dqaE9UMGRvNlNFNTdacG9iWkctTWZRM3lYRnBMdUVUb3pkUXVyQQ?oc=5",
@@ -1149,7 +2320,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T16:27:45+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxcDhIeGFRVHJpUTl1LWVhcFk5aDl2R0tvbnBub2NzMkpQQTcxV2ZuSFdLeUkzMF9rR2l2WUpwZVFZeUdMNmFyUkR5clVyWDB3cnN3TGNTcUZSZ1V0bjBiM213Z2ZMZVI2U1Q1aDln?oc=5",
@@ -1203,7 +2374,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T16:17:59+00:00",
 "collected_at": "2027-01-01T07:04:26+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtSUk0MmM5Yk5oZGlLZi1va2puczVha3J3UFhKX1FOMXpZLU1OLW9DaTd0NlJ5THhsQUt5X1ZXMVAyOGpRTGFpR21UZThmc1IzR0xyYXNwSmtvQQ?oc=5",
@@ -1214,7 +2385,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T16:15:58+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVHBYck56UFdBS1pUWnh4azUxTWVXM3A3ejc5Ui1pamFjSmFLQVZHaGIzdW1iX2pQVk1GSExoY0Z5cFd3aWhibDdtdno2TTNTNklGT0JHWEs2WEwyMjVyZHp1T0V6MzB1Z1NOeHE5bG9iaHJq?oc=5",
@@ -1253,7 +2424,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T16:14:31+00:00",
 "collected_at": "2027-01-01T07:04:32+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92Y0hmNmx5Ukp1MEQ2WVRXdGw0R0JNMkNHUFdSR3VNLVRhRUJwWVB5X0hGNk9iT0xOWGNRUldSbTY2U0NHcWV0U2JVM2tMdGVLX1E?oc=5",
@@ -1264,7 +2435,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T16:03:31+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wY05VVjRWbmt2VG82eUdCRWEzTkI1eWp3SGFQTks3WmVKRWlpeVFyeW93Sk9xM0RrcklCejVnX2tUVVZEaGN2V0pneEQ0TFpreXRodUc2REx3OHlVYkV5OW1PVmlWUQ?oc=5",
@@ -1308,6 +2479,28 @@
 "thumb_checked": "2026-12-31T20:03:05+00:00"
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnNW5fSUJTZ1ZkYzRrMzVmWnJQR1NsdkpHSlhzZ3lZSnFtTHVEcHFSdlhYWEVVcjdtNThVbFlVRHp4ODVkam9Wd3N0YXVyZTY1Z1E?oc=5",
+"title": "警察庁、４事件の懸賞金延長 大分・別府ひき逃げ殺傷など",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "大分県",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T15:50:07+00:00",
+"collected_at": "2027-01-01T19:57:48+00:00",
+"thumb_fail": 1
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91dDRXMWdzRF9MdVh6YWwyaVJXMS1MRHp4eHhuaGdaa1Z5VFhuNWt6YXZieFVQTmlFNGhOcUU1ZC1iTi1qZnVEdElBejM2bG5DZmc?oc=5",
+"title": "執行猶予付き有罪判決のDef Tech・Micro、コメント発表 個人事務所立ち上げ【全文】",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T15:49:50+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QeUNBLU9sS2trVXltdmgxZU8tM1BZclJVUE16VU10c1hHa05DSTk5VUJlaTNkMTY2V1IyUGQ2ajlPdW9OOGp2NDQxRjZ3V3diSFhtM0RQU1FfMWYyR2VGVW1hN2Y0QjlYTGFlNzJRSXZCd2M?oc=5",
 "title": "The BONEZ、JESSE逮捕報道受け謝罪「重く受け止めております」「現在、事実関係の確認を進めております」",
 "nationality": "",
@@ -1316,7 +2509,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T15:48:43+00:00",
 "collected_at": "2027-01-01T07:06:17+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PNGZfSF9YaWhTdWFVU1p0SlhNbGJMam1DRU5sTEdWeEdlbFRQVVY1UHNyR3hkbFdnZVcwWXBtRF92Y3FxZTRERU1Wdk5xTFNONkVBeE5B?oc=5",
@@ -1327,7 +2520,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T15:44:00+00:00",
 "collected_at": "2027-01-01T07:04:11+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://newsdig.tbs.co.jp/articles/-/3191537",
@@ -1351,7 +2544,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T15:33:36+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tcWtUNXN6NUV1UExNaDVWV0c4LTN4aXlkeHNGdV9zVWJfUHBPSERUeVFRWTFfNVJxUXVvZTRmUTNIcmkteDNfTnQ1Tjdvenl2amFjZThyeXVZUDlyS2c?oc=5",
@@ -1362,7 +2555,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-31T15:22:30+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaRVRvWmxJZTlJakFMWnpyWlU2aTRrZW1NelVZRl8yeTlvNjNtWFRlekY5dUExNjNXTTlwRHZPWTYxVGwtNDJCajhIMzVKei1Cb3hwTXVmZV9Rdw?oc=5",
@@ -1379,6 +2572,17 @@
 "thumb_checked": "2026-12-31T20:04:12+00:00"
 },
 {
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXTWM5bVcyakRhWjhsandScXNWQU00WURpUDFhSHpaWEhER2tPcnhMRTVpLVVMTGd5NE5jM0NlTXAyLWY4QVlacnNNaElVdXFCR2V2em9JNEkzRzVQeVFDVkNBRm5nLVEybWNORWxoTQ?oc=5",
+"title": "元ジャンポケ斉藤被告、職業は「芸人です」終始はっきりとした声で受け答え",
+"nationality": "",
+"publisher": "山陽新聞",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T15:11:25+00:00",
+"collected_at": "2027-01-01T19:57:27+00:00",
+"thumb_fail": 1
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UMVM2LXlMOEdBM3pYTERYR3hNclNLc19ZWEVKVlhsaHdzdlJ0eEloLXJnQWsyeVhsODM3emJpRWtTdHJVN3ZNdW1JYVRJdVRLSWpuUVZyS25QNjk2Vkxv?oc=5",
 "title": "自宅に遺体を遺棄した疑いで53歳の容疑者逮捕 岐阜・各務原",
 "nationality": "",
@@ -1387,7 +2591,18 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T15:07:08+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MTDNSMXk5d05hbzhXQkZ3cW5YU1g1NUFVdTBMYno0bFBSN0VSSWxYQWlVTmw4RXJKSFp2dzMzYXFxYUg4QnowWGs5X255ZWprYUM0NVRITFhMVVI1VHZz?oc=5",
+"title": "【巨額副業詐欺】謎多き組織の実態は？「LINEで連絡とる“説明員”」釈放された男性を独自取材 SNSでインフルエンサーになりすまし『情報商材』宣伝？約2300人・総額6億円超の被害か",
+"nationality": "",
+"publisher": "TBS NEWS DIG",
+"pref": "",
+"topic": "詐欺",
+"detected_at": "2026-12-31T15:04:18+00:00",
+"collected_at": "2027-01-01T19:59:07+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://newsdig.tbs.co.jp/articles/-/3191533",
@@ -1411,7 +2626,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:50:45+00:00",
 "collected_at": "2026-12-31T19:58:32+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4eGdMamhKWFkzbURkYTRsX1ItMHV1a3hNOTdUWUdhNUljdmJqbzc4NXZNUHlIc1UwY2FNZzRUeFA1TjRONUVFVHBCUFNaUDNBZm5RTmpJZnMxOWkyNGRiZ0hiYWJzSFRVSFhEZlVCVGRudTJCeTQ4WTRVZ0ptd1k?oc=5",
@@ -1422,7 +2637,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:47:50+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://newsdig.tbs.co.jp/articles/-/3191534",
@@ -1460,7 +2675,18 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:40:01+00:00",
 "collected_at": "2026-12-31T19:56:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00aHFJc2g0aXR6VWFqNUpuc2hBTXViQ0gyY2RLRUFnckRGZHNFcGN3U2lheTFGN0FSZ1NIOGV0UGFaYXZkRlo2cW41Rlc3bjhtZExyOGxNUXB3ZHBfWTNqTl9sQ0ZBcG5GZjNlVjAzNVgzLTJNNHU3T28za3YybGM?oc=5",
+"title": "「妻を殺しました」大みそかに72歳の夫が自ら110番通報 殺人容疑で現行犯逮捕も妻の心拍が再開 殺人未遂容疑で再逮捕後に71歳の妻が死亡 殺人容疑に切り替え捜査へ 京都・西京区（関西テレビ）",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "京都府",
+"topic": "殺人・重大暴力",
+"detected_at": "2026-12-31T14:40:01+00:00",
+"collected_at": "2027-01-01T19:56:49+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1OFUyVDR3ajBKWFFxUTFZc1dWdEJ6MVRFRGR2UVU1TUlJTjExdW5VMkNnTWlnRUwxc1dFbDRrV1dadWVLVkpUbURZTmZ5Zw?oc=5",
@@ -1471,7 +2697,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:39:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://www.asahi.com/articles/ASVD04SV8VD0PTJB002M.html?ref=rss",
@@ -1496,7 +2722,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T14:35:17+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMYnNEaHQ0djNBa21kNHVxeUgzVGs1YlFJb1dzeVA1NlVOc1otRXdCSE9PazJfci0wdjdyVmdwa21fVXlXTDdPYXVFclhHWlEzWmhIZWp0NThBWVBiN1Brb0dCeXE0UVNLNGl3NGEtQTdWWEsyRDZ6V09mc2VUaE0?oc=5",
@@ -1507,7 +2733,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T14:30:48+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/3b87ce1f0e044de42a6fd6da73d32a2321dfee08?source=rss",
@@ -1532,7 +2758,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:29:24+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZU9zRVZQOTNYSTZJOXl3YVk5SkJxaWZ1R1JVX0Q2eGJzTm5FbHo1UkZfLXNYdktpSVBHSVhXNXlCcmlaT1ozdFFhT1VKYlJKYnZpTnBENV9JU2tNYmZFTWNlbTlVMVhqdFNscDBldi1lTmVUQnE4M2ZWWlFDTWNsbGV3WHhEU1ZXMkxuXzNfM2ZURzlEOVNHVDJiMWF1bzRjTGc?oc=5",
@@ -1543,7 +2769,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T14:29:24+00:00",
 "collected_at": "2026-12-31T19:56:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UaUdDSkRfWnUzMmd5bzNsUnRNVU1uTVltOG10QzZYTkRoUkFKS0c4aDdIb0xTT0xtRVFKS2t4dF9ZQXVKQjlsaU5CNldhYkluTzQ0Rg?oc=5",
@@ -1554,7 +2780,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T14:28:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/bd4f2ffd5bc8ba48481c411445b1a3916fec30be?source=rss",
@@ -1579,7 +2805,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T14:07:29+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zT1dwZTBlcXFfeHJUUGlfaU41ckoweUhJVTN5RGt2UTRRTk9WLXU4TGlnRjhQbVNoQVpBYU91aTgxSFhha19raE9ZN0VreTVKR3ZSU0J3?oc=5",
@@ -1590,7 +2816,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T14:02:00+00:00",
 "collected_at": "2026-12-31T19:58:53+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92Ui00Wi15dHNqNHNmNjdXaWxKdUF2anEza2t2eFNBVW5RVENDR1piMHIxZjFNb194TGFSTXdHcW1xYW43dWp0Rlk3TV94ajdSaUdDaHN3?oc=5",
@@ -1601,7 +2827,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T13:46:54+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkxtSmlOQUljSFJheWtrcVVJclU1cDQ5R0o4N1dQOFdKMFBrbENsVjk5ZW95VFNtb21DdmFsaHl5T3F4VHA2S0FaU2dLODVKaV9RZnJTTi16X3ZCSXJfUldiVnlvVmptRm1ZVk5PUUZicUN1SWxYN3NxcGZDcG8yMEwzbWl3T0h4ZUNGdDJn?oc=5",
@@ -1612,7 +2838,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T13:42:17+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BR2RDbU5YYzE3WFM4d19FWHg2aWRDVmdBUEdPd0ZTTks2WEstMl95YkZnVUZhRG5vQzRCbUhSSTR5Y3J4Y21KV21MYXhDWWRZVU50X0JVX3E?oc=5",
@@ -1623,7 +2849,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T13:40:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiZ2Fib3RrMXMxYjZVSEZ0U3lmNmlrT21mcUR0SHNPOVBrR29wY1ZJTFFoSk11STkwUVlxRWZTYXFNT0hNMXlxcDBQR2l3OGxzU09qLQ?oc=5",
@@ -1634,7 +2860,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T13:24:07+00:00",
 "collected_at": "2027-01-01T07:05:19+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QWnlqcnBadXBLSjNabllfY2xZSjZfdFcySGNZQjZudGlWbjNGSjhKVUdPOE11Z3l5N3Jmem5fd1k1T29IMVl3aXRRcUg2b3J1ZUNUUjROYUd5aFdKakVEVDBpX0ZWTGxjd1dzQ1BJazN3QUtzbklzcEtEQWJsUkk?oc=5",
@@ -1645,7 +2871,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T13:07:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvRDU3UEFKcjVGdUJpczQ2UlhTaTJuWWRWR1FyaThKQmhyZ3FuSlk2WUN2bnZVdnBMLW5YbEQyMTZFMWxGSTgzclRQUXhOdFJUYkpmZG9vRk0zei1hanROcG9sWFpJRk5kNjJlUEY3d3U0YnFLSTJsQlk1cUo?oc=5",
@@ -1656,7 +2882,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T13:06:04+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmcXNEdjc2SU1DOHItakJsUFBTQU9CdE5ZekNoRHZHN19vemw3QTh6VmwxSGRrcndJQWNCRVh0cEdWcktJYlEtcTdtUzAtMjdVWUFjYzg0Zm0tLUN5X3c?oc=5",
@@ -1667,7 +2893,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T13:06:04+00:00",
 "collected_at": "2026-12-31T19:58:53+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EMFdjT3BoTHVTcVVNdXdGOUNUQlg0MTNNUHU1RXBtd3ZuR0Q0X3ZMTUE2SmJCMFFFZExqUTR1RkJYajdXdmRpNmlhSjZ1VG9UV1Y3OVVUZ2RrZDBhRlJCcHQwRjlla1BsZjZnd25PeUVaZFg0ZktoWTMzV0IwVmM?oc=5",
@@ -1678,7 +2904,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:50:09+00:00",
 "collected_at": "2026-12-31T19:57:29+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZTZfamZ1Y2hFd1AzM3VYbV9uYTdJZ1NfdG5LS0JqZlR1bzFzd3dMT0VLSTR0SVRwTldFV2NQa3RqREM4WUgtajFWclNIYllRbE9vVlFpMW5XdFo4Q210NUhydVN6c2g3NFptN0ZBNHVaNG8yV0tOblA0SHpRQWxLNllES2w4WDVzbTd5S1BR?oc=5",
@@ -1689,7 +2915,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:50:09+00:00",
 "collected_at": "2026-12-31T19:57:29+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zczdQU2lwTGlndnNFRW5sMEZBQ2luY1dHc3Fhckc1OFV6UkJEekhNTDE0Z21tZ0k5SC1TS1g1YUdGODlKWmV4ZGN6SEpnSnNxWE1RbE94WXlmcnF4V1FGam5mTnFQX0dhQVhF?oc=5",
@@ -1700,7 +2926,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:45:40+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGR204Z21XUHlKSjBBMlREOXdlN1VQZVRyZ0xZbmVSVXFOMTFzR0tfN2x6Y1NTeFFXSjlYcnZ4RllhWHlzMUNweUhfanhuMVM5VVJ3aGlGb0tRQ05aVkdLdE1wTjZlRkEzcXZGZWpsLTdXRWN3SEdGQ1FibC1kR00?oc=5",
@@ -1711,7 +2937,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T12:40:13+00:00",
 "collected_at": "2027-01-01T07:03:44+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://www.jiji.com/jc/article?k=2026123100501&g=soc&m=rss",
@@ -1736,7 +2962,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:34:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jTHpxaFRGSGJnNVNCOUxXWmVsTkJ0VlFlbmVacEFOdVNEMXVDeXN4WjZidFpYR0FKOExlbDRWeVdaOGxrUjJibklKd2UwSVRDR1owdl9sRE91Yk5uVmc?oc=5",
@@ -1747,7 +2973,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:34:00+00:00",
 "collected_at": "2026-12-31T19:58:53+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uM3l0Z2dhSWNCcEhRYnlVTlN3bkFiYjR6RnpoRS15SkdEdXlIa2VvbjRVelFpRmlUbFljU2hiVklpME5kcmNLXzFKV3RkLXZaendSdHBFalZDUWd4RjBoUFFzem4xRHZSZ0VUMA?oc=5",
@@ -1758,7 +2984,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T12:31:47+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLThFTkU1ejVMRUtfUlFwSUtFa0M4U1hvX2Vqa0NSbTVvcjlGdDJlT1BQWlNZVWRqQkY3TVQ1TzM3TUc5WUtNbVpzbmhidXE0SE01dHVHUWI1Q2t1ZjBWTHF5aklvVm5VX3p5aGdNb2VnUEVaV0k4bGlBM1Y1QVBQQkUxRFBjMWU0dnJlN0lSclBnT21rZDBSRDlrUGHSAaIBQVVfeXFMTlB1VXNqZzA4WUNuN2dJNFhpdkdfcTNiSk5HZ25PMXZkeGFBNzl2Z0w0S2JGc19Cd0dMOXl1cGlJaWx6T2YwQjFxdzFtNDJMZ3lEOEttM2NjRjZjazZsWV80dy0yMVRYTEtGYUktVWR0ZnN0SFd4WEp1OHMwLXd0a2RJVFN6Z05PRFlNMTRIZ2VXMVBpWHhKRUdrY2NnbGRqU2R3?oc=5",
@@ -1769,7 +2995,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-31T12:29:00+00:00",
 "collected_at": "2026-12-31T19:56:36+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/4ef7b1f3bbe1b3e8f850bdc12428ea17e3c64532?source=rss",
@@ -1794,7 +3020,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T12:20:07+00:00",
 "collected_at": "2026-12-31T19:56:20+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42aHZoQngtSW5vMmlfVTdsTENXaDBCRjhFS0tQdnVtdmVuNnBqOVhXVXlIZnFzRmp1b09RblBlRWRXbDJvWDdOdUt6ZEdhNWZ6LXZfNndYalVaS3ZhenFXSy12TlM?oc=5",
@@ -1805,7 +3031,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:19:18+00:00",
 "collected_at": "2026-12-31T19:56:20+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXSnhHbjRxLVF2ekFseHlETWczcFNKTjNPcm9YQnNmVGpVbEI1RnRYM3V6Q0Qtb1YzTnFvNGstVlFzbldzWGRDVUNQNTd4REZJZzFfMEkya1M5RjlzSXRyMDBVVQ?oc=5",
@@ -1816,7 +3042,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T12:15:06+00:00",
 "collected_at": "2026-12-31T19:56:20+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6NGxZOHNKajZzSm5pZHhaU2ZvYmk3eEZSZE5CVHhUYmV5S05GTE5jRXVXV3laalhpanRONHJIR0JJc1BUamxIVEN5Vmw2ZEZNZm9CeUJqUl9zaV81MVR2bUpzN0dJWm80eUlPbG9B?oc=5",
@@ -1827,7 +3053,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T12:11:13+00:00",
 "collected_at": "2027-01-01T07:04:00+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdHBaRk9WaDNqVm1GeUV0cWdwY2dXZERMQUR6WTk1Q2FzRmFWbnFic0h6M3NVR2JtUkVHVnp2Y1BDUHhCRmd4Vk4taEZuYm9iRmFobV9iUGhCMGZPR1BHQXZqTGsxUWc4TjFuUXp4ZFgyTExpQkRfd09LRGlnTlJyakl1NHoxb2oyalJsOFBFSUxIZWtIZndIWGk5TDFSOFd4RldCVXl0Q0pQZlhqdGlzYTh2OGktYlFLaWFITGFkeWN5eERRN2I1MFRkUjRFeW9pbElhdlVGRW81RGJEbjJFSmNITnFEVzBsbnVMUTZyRk9CVFZWcWc?oc=5",
@@ -1838,7 +3064,7 @@
 "topic": "性犯罪",
 "detected_at": "2026-12-31T12:05:00+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmZmdFeTdqV2s3QUNRalRBb1J3cVUyelNQTC1VOEZVVWJ0ZWNBZEpQb0xsYk5wVUFfT1ptU09iclhReG1RTTljaWs5d0dva3RjcExhd2c5SnlYUnFleGVV?oc=5",
@@ -1849,7 +3075,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:54:18+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RLXpMcDVNZ2d6SmFyaHhkR3RhNEwzVTAwczdNanp2dWNnclZ4QkpZT2Zna2hHMjUzOFZ2T1ZlM1JlbXB5aGhOVVIwa1ZDdXh4QkQ0U0FvcHBNNHlNNTY4T1lSZnlDdw?oc=5",
@@ -1860,7 +3086,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:48:55+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PSmlWbmdvWUdFWUxwOFJSSV9OM3BnNXl3aGMxVDgyaGdZRXYtSHBJT3V6QUFoenhMdTVz?oc=5",
@@ -1871,7 +3097,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:43:19+00:00",
 "collected_at": "2026-12-31T19:57:18+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZZlZybzdkTGZ2MHFnNHdfNEM4Yk9PV2xlUFB6bmRIR05fbXJQSkRQaTV3MkpieWtIMlBhcThrUzdFdl84OFpxcE43d0VoNzJoRUwyZDN3V0ZsZGpZNU4zUVRDS0I3STZUWjRoRHlrVGdSTlduLWZHN2d1RVowdWM?oc=5",
@@ -1882,7 +3108,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:42:57+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0RoajAxOWF0U3NRUjNDR2txVEU3aGFyTzN2VmxGc21QQ3VoS1BXeERpTV9wOVR4TnpGTWx6UXFoY1haVUNlZmpHMWEyblFrNVFWcUFhTG12eEZUUXp2ZF9KZVNOTFhzdm9ROWNza2ViRWVUWG44aktEOHFjU29OdGtpN3ZQdkhHb1kxd0hR?oc=5",
@@ -1893,7 +3119,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:42:57+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtQ3lpT2pWXzdEalVZZG1ja3hHZEgtUUZYdU1wVXE0UGpzWlZwN3R3dmxmQjZFZFF3Z2xNNFB4LXVVZHFUd0xsWGZBVQ?oc=5",
@@ -1904,7 +3130,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:33:26+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOVM5MFJMMVFyMnNMeW9oU3gyUkQ4YjBDa2FEcWJKNFYzaGFiNXVzOTZ6Q3hiY0dlYU43bDZnbXRvUm9saHk0WEpQMUhhSi1LUklyQ2htMGRLbFNkMkctVWd3cHEybEJfcERsQlJuZU9FZXNpTDBwbk5OTzA2Nm8?oc=5",
@@ -1915,7 +3141,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T11:16:58+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53N0pFT3ZCeE9BeFZVUFlmQlFxZ2pIcTBVTFBmZXlxb1pJSVl2Z3V4U09LSWJmQXMzZ0V3NkN5c2RBTGVHVGFxUUJ4UEFaa1ZGWHJNdWxvd2pEYlJNbzVCSDJ0c2xJNzNaLXVuSDEtdW4wdw?oc=5",
@@ -1926,7 +3152,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T11:16:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SUGo1T1VmNk1iWGhremxKTDVyZk9vUXBwdlpXc0VJVW9JUFBVVnFCNnpJYjhaOWVCcVYxNEpDMDNLQzU3UWR4bExUMTdfNVhxLUw0c0xqel9FTEZMWURiLXB3REtyNG56d3Nmc05ybXNGYWY3dlE?oc=5",
@@ -1937,7 +3163,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:13:39+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUZRY1d3bWNLSEhSbmxCUEZTY1RuQVlnbng5Q3J2VTllaDJWcUR3YVoxWnpVOHRBSmdoMVd3UGo3VWpGa1VNOFNlRHBodXI1RlQ1eXRZTFdxU1hQRkQyR3hydTVaZU5hSUJsVzBKUnlfVG04UHB1U3ZqdHFPODdseTZLSGFHZF91TXk1SFFn?oc=5",
@@ -1948,7 +3174,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:10:32+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44WUc4S3ZpbmoyS2RLYVVGa2dyOGdpNGNsZ2V5SGZqYXplY2Q5WkNjd1NzY21kRTl4TkpoR1NRcHZPRG5kLTEtVVFMclphUQ?oc=5",
@@ -1959,7 +3185,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:09:00+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84SFdlaDM3NFo3T1JnTGxfMUlhZEQ0UjlSMHFoRTI1STNlV090ZHFUN2NLQXpDZmhqM2hUSEhwRklmMGFidUUzOEEwOW1HbUFydzBveTFkdGFGTkZSbnc?oc=5",
@@ -1970,7 +3196,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:09:00+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80QkV4M0NFdU5wNkJEMlVaNWRaZjg3Q0twSHlaOThUZ1Z0UUZHTWVWVGRTZDU4WTIxR243X0pyYWNGVWRfSjllTXRZa1JCUllwWnFoZWk1TlNlWThlOXVVVnMzTVpaNmZMMnNnLTV0SFYtN3ZFUHZJUFQ1Q1E?oc=5",
@@ -1981,7 +3207,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:09:00+00:00",
 "collected_at": "2027-01-01T07:03:54+00:00",
-"thumb_fail": 1
+"thumb_fail": 2
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbVFiMklxQVpWamhrNjNPYmNVaTRDeDR4NVZqRmJoZFU5OWhQeDZpUjBYVkpaTlduSm84R0dKQ0xJXzcxOVJQQVprcTMxd1hsQklCTjVSbTZWUG83ak5wdkJkcHpoQlRsV1JZcTRvTUVpVTRVcndOZW9zOG1YSjg?oc=5",
@@ -1992,7 +3218,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:08:01+00:00",
 "collected_at": "2026-12-31T19:58:00+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtVThYQ2R2TTJ1dWRpSy1PZjg4STJjM24zdzlGQzBrRXh3ZG5VVmZ3ZDdFaHI4QjNBbV9vWlZreGl1SkVCMTZVcDlBenEzUQ?oc=5",
@@ -2003,7 +3229,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:07:00+00:00",
 "collected_at": "2026-12-31T19:57:13+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNU9LRzdYYi0tS3pSRFM0UWdFSWU2bVJmSUVXX3dPWUQ3YWMwXzdVT3lVRVpWbGtNYWFjQmxYNGhRTkZJV3pYZEhrcUhpcElneEYyYzNTZTlyNWRwM01UUXdRVzVzV0NoNnlnNTlqc3NIeG4xQVotRURlUjFWQVFaTVFxTVZPdGlYZWxPZ2hB?oc=5",
@@ -2014,7 +3240,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T11:00:06+00:00",
 "collected_at": "2026-12-31T19:56:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIZnh4SUZ4U1A2TW85NzRxdHRqR002eGRRdmkwbWhQd2tXbk1penNoZGJxUHl0NUMyTXV1My1FWTQwQ1hoN0NPaXo5cw?oc=5",
@@ -2025,7 +3251,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T11:00:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tOUxxakJ5ZXpCV0hsZVIzbVc3V2dBa1NpaDhsTlUyQ3FIU2NTdVJ1RjFpTld3cUk3SmFrZFVpTTBxaGZGV2VGUjQxOXk5YWtJQWRPMUw0a2FRX3VGN3BSemZJSktmY3ZqX21CVjJjUjNUZw?oc=5",
@@ -2036,18 +3262,18 @@
 "topic": "詐欺",
 "detected_at": "2026-12-31T10:59:00+00:00",
 "collected_at": "2026-12-31T19:58:37+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YYloxZTJaVkUxZ2hSeTBlOWFrdkJJejhRWFo3amxydFJwRWVJeVVtRVBhT3VrZHVERTRwXzlSY2hKUm9FbnZxRF9tbl9NWnRZ?oc=5",
-"title": "3人死傷事故 車運転の女を逮捕",
+"title": "千葉市美浜区の3人死傷事故 飲酒して追突した車を運転していた37歳の女を逮捕",
 "nationality": "",
 "publisher": "Yahoo!ニュース",
-"pref": "",
+"pref": "千葉県",
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T10:44:35+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaV1I1NjZ2UjV1aEdnSXZreWRxSHVSazkwR1BXdzhHUXZXcFk2SFJWUkNWSE9uVjJMdlk2ZlhmZjhJWGNZZzJsZkNPSUkyWDlfOE1Zbjh3eXU1Q1VHUTMzbm1fMllpdw?oc=5",
@@ -2058,7 +3284,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T10:44:29+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudF9CelUzOEVFb2FPUjdaVm5OUm10aVJCdkQ0UUZFSVhDdW50WFhPVk5ROExHNTRLWVFMeDQ0OXJyX2UzNFdxU1dzR1VDQ2NMbzFxeUM2VnBUUQ?oc=5",
@@ -2069,7 +3295,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T10:23:03+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tN2NzR041LUxGbWNpYmdWbVlRNFotZkpzcFBBLThsWGhKOHhOMVd4UXE0T1g4WndRaVR2TTJBSms2enRhMl9vczlaemlOV05aOUxEU2UwRWs?oc=5",
@@ -2080,7 +3306,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T10:15:10+00:00",
 "collected_at": "2026-12-31T19:58:53+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yN1NfTVByd0RBb1AyX0hZR0ZvR2V1ODZ2aDR0LTllb3BUTEZ2d0VjU20zbTFqOU4zZVBUTnhqRm53T3VmTGkxQXJ4UlRTNS1i?oc=5",
@@ -2091,7 +3317,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T10:14:24+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/cb9be051a542d692df712a5fb4fe53005a0e0eb0?source=rss",
@@ -2116,7 +3342,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T10:14:22+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPMXNQVFN4ZVoxeUZyTUNCYjFjNzdaTnFLamt5Mks2NFRTd0hGRmVnaHhOeWlLVTVnXzRJYVVEcFF4TnVXSGlxYjNMZW11S3FYRDNoTjREaTdTdw?oc=5",
@@ -2127,7 +3353,7 @@
 "topic": "傷害・暴行",
 "detected_at": "2026-12-31T10:14:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wY1FQNXpxcWQ5SFl4V1dzcERJWnM1QXFRWXFKR3hXaFpIMXNlOWVkdEpMT3RvRllKVDRJenlrallQNWo5dGFaeWlFQkRYcHMyU0dFVWY4d2VUeVAzOUdnLTl0X3pXa0Zvc0E?oc=5",
@@ -2138,7 +3364,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T10:14:00+00:00",
 "collected_at": "2026-12-31T19:58:48+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Wb0VlTGZ1SmF0ejQ5emwxZXZvaTdLX1lnSHZyVS1NSkRkSk1EQUFpVFFQNjc5Rlg2aElpUkdXalFUaWI1SGM2NmZrLUN2clVOQzFMMDBfbmFLT3pNLWl0N0YybTJpQTA?oc=5",
@@ -2149,7 +3375,7 @@
 "topic": "強盗・窃盗",
 "detected_at": "2026-12-31T10:03:01+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWm0wR1Y0YXMtTWtJWXdqd2V2NUJCeF9IbXNTWUkxcVJzM1dDM1NkQ0xpRG5rRzgwZHhBaEVXQ0dqbTVBTUN3SnNESDQ5QzBDM2JYMVFTWndlSEN6enB5aGNlUVNORmZEcExzcGZodURSMVNlZTVZdUw5WFVIdU9CXzdZYjF0QXM?oc=5",
@@ -2160,7 +3386,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T10:00:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80bERWeTJzNmxmUVZldEhoOTExS3RJUXNzdUhvUEtVR3MtZFJCLU81RmUyQmFQelpSZEhTMnFtSkRXeFJfb0d4QjRCaGhtQmdSZTJHRmh1QU9HUQ?oc=5",
@@ -2171,7 +3397,18 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:58:49+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZVmw5Q3hzdjQ2QS14aDkyUG1DS01IczlPNTFWOW1wSFNiZUY1bnFRclpnR0t6LWJyMGJCMUlWNjdRbkVlQmxEbUxxbw?oc=5",
+"title": "弟子屈強盗殺人容疑の女、逮捕時に複数刃物所持",
+"nationality": "",
+"publisher": "47NEWS",
+"pref": "",
+"topic": "殺人・重大暴力",
+"detected_at": "2026-12-31T09:58:49+00:00",
+"collected_at": "2027-01-01T19:57:05+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://www.asahi.com/articles/ASVD033WHVD0UTPB003M.html?ref=rss",
@@ -2196,7 +3433,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:56:18+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/67795f912846e9ef7576b9a274e26911686861be?source=rss",
@@ -2221,7 +3458,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:51:17+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTFlDaHczX1NvTmppVl9OZWtXRVdBaS1KdlNHTXZOQWs0WTlBTjFCcFJ4dDNNeG0wa3ZESjI4LUdOaUd0SERkZDM5ZGJ5eWFEV0stT0E4YklRYUVGS3BtSQ?oc=5",
@@ -2232,7 +3469,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:50:05+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMdWYta0dmOVhsVGx4c01pc1hMNkRCSHZwcE42WWRYYW84VUIxRDVlckMzaXY4WDVBbEs0enpzcjBFZUt6SXJkVGJMdlFyeW84blFOMV8taV95X1U5d2c?oc=5",
@@ -2243,7 +3480,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:50:00+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kb0dSZV8tUFplOEQyOXNTT2dqSlFSMl9uT1JrRGFOR01YSDFFVTNLY1ZGdVpPRkcwV09pa1lhbWFJRkxiWmNhaHROcGR6eF9QTkFhQXk3QXVxQQ?oc=5",
@@ -2254,7 +3491,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:50:00+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfU2FYaVlxU2FQNFd4ZW1sQTVkYXlFb2VaM3dmbnlKdndiYjlDM0tSRm5kTmp4WjdhdzRiLTFyQnJHVlVVU3ZKeUtWcHpSdDZ1algtUjFKZ0Q2QTNWamRWakVPcFBzYW5Wak40RDBn?oc=5",
@@ -2265,7 +3502,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:50:00+00:00",
 "collected_at": "2026-12-31T19:57:18+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGR2FUbjhwREZLSUNyaHBaUHJEMnk5VVg0cHVMMzcwRHV3N2JaS3ZUeE05bVpKWWs2QzF0VUNwUVhrOXNyU2JrR0N4bWJUMmIwUElnWXZlR1hlSS1uaHpHQjVoYWxwVWZETzI1ZG1R?oc=5",
@@ -2276,7 +3513,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T09:48:00+00:00",
 "collected_at": "2026-12-31T19:58:53+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.yahoo.co.jp/articles/adbf367c564d1a39dd6f29dc86172d85f902aee4?source=rss",
@@ -2301,7 +3538,18 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:36:51+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTdGejFmNEZpZXl2bTRFdmtBY1gwYUtVVDFZVndtMWUtZHQ4N2xnSE0zZlZNRTYxSml6MmN0SV90Q09RN1JoNkNuakZ4REZJVUxPdWtoU1dFYWRrWk9ESFhncVdFb0ZIM3A2ZlNsVG5TOEZLN0lpVHFfMU9zRWk5azh6RTJ1Smd1VlFDVWc5bjjSAZABQVVfeXFMTnU3RnoxZjRGaWV5dm00RXZrQWNYMGFLVVQxWVZ3bTFlLWR0ODdsZ0hNM2ZWTUU2MUppejJjdElfdENPUTdSaDZDbmpGeERGSVVMT3VraFNXRWFka1pPREhYZ3FXRW9GSDNwNmZTbFRuUzhGSzdJaVRxXzFPc0VpOWs4ekUydUpndVZRQ1VnOW44?oc=5",
+"title": "2歳娘を殺害疑いで母逮捕、静岡",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "静岡県",
+"topic": "殺人・重大暴力",
+"detected_at": "2026-12-31T09:36:00+00:00",
+"collected_at": "2027-01-01T19:57:53+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82OURrZ2oycV8yczJxQlV3RlI5ZGk0SEhVLVlJOVYwbXcyUU5STTJ0ZzRZQmdXd1NNRWNYdXJQU0s2bngxcHpFLU1oeHlnZVJuNDE0TG9YRjBNQ1ZzMk51VkpZUmV5dnc?oc=5",
@@ -2312,7 +3560,7 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T09:29:53+00:00",
 "collected_at": "2026-12-31T19:56:25+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcndyenpUSzJZdU1hbS1CQ1llU3d3aU9VcUJNSV95UG1VSUJjYmRYbHFCYURrMVY1ZnU2UzBxMFBDM0gzSGVRODJ2a0hfTE11WWRMMGpUVm1lZFk?oc=5",
@@ -2323,7 +3571,7 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:23:59+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYzF2QzF5RXZwTDM2NkV2Z2Fiek1KTXJwRm1oZl9EelRPZ181QVRWT3JYSXBtUDg2Tzdkb0stTks3dXRmN0FUbVlwY1V0N3dCc3pGeVhLd2JNUjJIOFpEb1hwT0Mzc2M?oc=5",
@@ -2334,7 +3582,7 @@
 "topic": "性犯罪",
 "detected_at": "2026-12-31T09:23:19+00:00",
 "collected_at": "2026-12-31T19:56:52+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3b2tZQ0E1Slp4emdjc005c0M2SGtGRndXMktTM0hvN2hjUUp4QzNXX0dJeXlNVTV4U3JaTm8weXMxa3MwVHlRSmFlRVh2QTlJS3Vqd1ZEcTJreHN5ZDRZ?oc=5",
@@ -2345,7 +3593,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:21:00+00:00",
 "collected_at": "2026-12-31T19:56:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aVk9FdVcwbDB4S0FsY1o3NG1kM3RaVktjSWZTaldWeUsyaXdKRWxOYUpyVFhSaGN0ZUJZZnR6Tzk2ZkIzcGpQRFZVS215cVBZSnQ5QksxNEdjNmszaVBheEcyR1UtQ1o3LXplcnQ4czhKbmpnVUJDNU9mcGpyXzA?oc=5",
@@ -2356,7 +3604,7 @@
 "topic": "殺人・重大暴力",
 "detected_at": "2026-12-31T09:15:01+00:00",
 "collected_at": "2026-12-31T19:56:31+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFFxUUNoRklEWTJ1NjFkTnJSVXpzUmxCSmFrSTJXMURuN1VLWkhXaVlmYjI3OUctdGtzMDgwa1VON2NweXhYejAyRUFZdGFhdWs1eDFFLV90RlNTMy1CNnFkWnpMc0pQYlNkYUJUUERVWm9XTWdLSEJxazdOT2pJUUxmRnNWNWlKNmJ1Tnh4Qkh3WmhEZi1qdmF3djAwdXY2VUFRSjEzU0E0SVcyRFZBN3VuVWNrREpjTzdpT1MwcG4zOXRzY0ZpYzNaQlpDQ1BodWE0ejRteFFCZlBIWGRMaWVwOA?oc=5",
@@ -2367,7 +3615,7 @@
 "topic": "性犯罪",
 "detected_at": "2026-12-31T09:10:58+00:00",
 "collected_at": "2026-12-31T19:56:47+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWS0NUWFc0dWxmV1BoRjRKX1FXSzRTRWlIdnlmRWVzTlV2UXA4bVJ0NU9FWlBsT2hiRWljakprdU9oUnJJQWtJWXN3Vk5tQ2hp?oc=5",
@@ -2378,7 +3626,18 @@
 "topic": "放火",
 "detected_at": "2026-12-31T09:08:23+00:00",
 "collected_at": "2026-12-31T19:56:57+00:00",
-"thumb_fail": 2
+"thumb_fail": 3
+},
+{
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGOU9RY3NlcndleERuamNteFZjanliejYyQ2c0QXBsb0RzUFdzSWlfSDJnN2RVTTA3NV9mU2NDRHY5eGpSNUU3b2NRLTNzRUZJTl8zS2xFc0VxRmpVdkdRNmd6NkMtLWI4RmtJWHcyN0UxRnUxcy1EUmF3?oc=5",
+"title": "強盗殺人容疑で再逮捕の女、逮捕時「なた」以外に複数の刃物携帯 北海道弟子屈町",
+"nationality": "",
+"publisher": "Excite エキサイト",
+"pref": "北海道",
+"topic": "殺人・重大暴力",
+"detected_at": "2026-12-31T09:07:00+00:00",
+"collected_at": "2027-01-01T19:57:59+00:00",
+"thumb_fail": 1
 },
 {
 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qa1FYdFRSRlR4Q1ZleG5xYkpmQnp6N1BzaW5aOEV3aUNIRVV4dEY5WmdPNWd0OW9MODFpZjM0T0FHRGdxUE5HazJJOWtkdjRoUTlibDF1bnZJdWlmLWRtSmRXU3FIRTh6cktzeE1ZUUR5aE1nMi1FamF5NjM?oc=5",
@@ -2447,6 +3706,16 @@
 "thumb_fail": 2
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxQeGhoRGJpTmtiX20yZjRSY3p6NkxSVEQyQ3h0cHJjalk3VVJhQktkNDRyZEp6NUF3NTJ6Ty02WE85cmg4dkQ5ZlJjQ0xKWkhqZFBnMjhTQUJoZjgwMGpDZHBYdlp3MXliZmdOYWFDRDRIQ3QwRklkbnNYV29RVTZsQVBPb0FFbTNTR1B5SDlZTDBxNFJjUUpHM3pYalAyTHQxUzFYdXlVS2N3eG1OaExtZl9VMm9WamFDV1Z1TTg2bE55c2VORUZ5Y0dTT3A4VlAza1BtcktKVkNrb1ZRUTlEUWpvcTM5SnJjaG5HMmMtd0RBOTdWMlc1dUQ3X1AxeERtdkNvNnA2U3FQN1pNRW8wakNlTE45OEN3MHJWeGtxaTliZHRObTZJRy1HazZQcl91azNwZWZkc2RCQmw1QzAxZHptNUtuX0c1SHFYOU9obHdsWHVlSmY2UlVtMkRlckNhemZ2TGY5VGNEVF9qakRYWG1rN0U3Z1JkRXdNaDlZVnV2djFJY05aNmNYcE1mdVRyOV9pNGRCdzNmeFlSVjlhdVZLQ25QcjFQbGVMczBQVlFLQ3ZuWnB2SFNFZU1reHV5R01kd3RaRTNaTlNnQ184UW5OeXRXWE5oeFM4MmZlU0t0Sk8tSTJBd1RWT2Q5cGxQX1JYZE13UkdZd1V0NjRaU0Z2a0JBX04xLVprZDR3MWdHY1pOdm9aZnFiMXRULW9ZZ3hiUzFrWTJXSl96cXZkdFJNcV9Pd3JOSHRBYV9HbWxhTzhpV0tYblkzVmhCZDJLYlljVVA2NTZneGVMalk1STd2Q1FmVVMwM3JsZlFRZjhGcVFKaWNaZVFJUW53Y3RKZUZYbFZOSHBwZGJUc1VKSkgzTjM2ckpwVUJINU8xTFVVUjliaTNrbUNrYTdURDlsTlJV?oc=5",
+"title": "「本当に反省してない」無罪主張＆謝罪なし→懲役4年判決 元ジャンポケ・斉藤慎二、有馬記念の観戦動画を公開し批判の声",
+"nationality": "",
+"publisher": "MSN",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T08:45:22+00:00",
+"collected_at": "2027-01-01T19:57:00+00:00"
+},
+{
 "url": "https://news.yahoo.co.jp/articles/1ad167dbc55c731f176d666a850cda465d707d56?source=rss",
 "source_url": "https://news.yahoo.co.jp/articles/1ad167dbc55c731f176d666a850cda465d707d56?source=rss",
 "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000037-ann-000-3-thumb.jpg?exp=10800",
@@ -2506,7 +3775,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fQkg2QWVJVmRSd2tLbjljcmJIYlNvSzlNUG1uQWJpeHBJM3ZWYTgtUWktRzlJMlR4bjM3SFg2OUNWWTE1OVRvQkFMN0dUaWF4N3NhdW9KQ1NBVDg?oc=5",
-"title": "連続放火か 景品交換所と倉庫全焼 神奈川 【アベマ厳選】注目の最新&独自ニュースをチェック!",
+"title": "連続放火か 景品交換所と倉庫全焼 神奈川",
 "nationality": "",
 "publisher": "ABEMA",
 "pref": "神奈川県",
@@ -2615,6 +3884,16 @@
 "thumb_fail": 2
 },
 {
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kR21uYmtSd1JZVmI4Qk0xeWpvaFdCS3JYaGlzWWpzZkxZWU8xN3daRHMzUi1HWTh3TjdVRWVGbjNFZWc5WG5ZbUJ5cHNXTDBJeDNHMTh5WGFLeGVNWlhMU2dwemJ3c29acmEyRVJFamtPb1FIRlZacER2eEQ1bTQ?oc=5",
+"title": "火事相次ぐ連続放火か 神奈川 景品交換所と倉庫が全焼（テレビ朝日系（ANN））",
+"nationality": "",
+"publisher": "Yahoo!ニュース",
+"pref": "神奈川県",
+"topic": "放火",
+"detected_at": "2026-12-31T08:03:01+00:00",
+"collected_at": "2027-01-01T19:57:32+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rZldTaUVTeWlTRGFzNjNXQUNCQlk1UXdFSkZoZUNGcjhkMDlaRGFOYUFVVHBtVlF3ZVRGRHRVYk1FVm50WjVGTzdtWHBZYU1pZ2NuOVBxTkhGZw?oc=5",
 "title": "酒気帯び運転の疑いで男子大学生を逮捕 群馬県警高崎北署",
 "nationality": "",
@@ -2660,10 +3939,10 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93Q1ZpbjFJWDRpWUhPWk1OZ01UWVdFc1VMOHBMYXNJWnJ1bW5DQ0lUWV9PSGFhcWJKSWtiTGx5WV96SG5FTXJWb1RmdVRwQ1laX2pSMVRHeE9nU1hTOFA2SzF4Q3RFNWpN?oc=5",
-"title": "60代の男性を殴ったか、傷害の疑いで32歳男逮捕:速報",
+"title": "60代男性を殴ったか、傷害疑いで32歳男逮捕 白河:福島ニュース",
 "nationality": "",
 "publisher": "福島民友新聞社",
-"pref": "",
+"pref": "福島県",
 "topic": "傷害・暴行",
 "detected_at": "2026-12-31T07:55:00+00:00",
 "collected_at": "2027-01-01T07:04:37+00:00",
@@ -2767,6 +4046,16 @@
 "detected_at": "2026-12-31T06:50:00+00:00",
 "collected_at": "2026-12-31T19:56:14+00:00",
 "thumb_fail": 2
+},
+{
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdmtiZjh5cGs1SW9pbFFUR1NZRGtnb3g2Vmx3dTd1bGZvQ3hidEV5TzA0cF9iS3NBdi1DNHRLU2Q1aGRvMk9HZDZsRkVvQ1NFcVlUSnlxTHgxeUF5QThZNWJXUS1tTTItUnV5etIBckFVX3lxTFByTTdlcktoYmtJclVmTGF5TDFHY1R6Z2o3Q0FvWnFPemFoSXMxNVRob2NiOGM4RHFpZF9zc2VnNVloc1JyeS1qelpqV0lsQVRuVE1INXRYR1JRVzlKWkxZN0ZIME40SHotVG5rV29FZmNrUQ?oc=5",
+"title": "「まじおまえいくぞ ころされてーならそれでいいけど」知人に脅迫メッセージ 男（20）逮捕",
+"nationality": "",
+"publisher": "Infoseek",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T06:37:26+00:00",
+"collected_at": "2027-01-01T19:57:27+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yQ0FuVXpyWENkN2hRMTBRcHM2T0FodUhBWWZDNlNTeXp6ZXQwOW5vLWU2aVV3ZWhPckRta1MzOW9ldWstOG02UGEybDVpQQ?oc=5",
@@ -2906,7 +4195,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkhaUlNmY3BmZGJ1Q3dCOXJpNlFfWFNJTWlvZmszdjlHTXBZX0ZkZldYNm5mOTZhX1VBM1ZiYlNLSnROamx5WFlQVFp4QlB3NE5qNjIxeXlVc2ZDV2hLU2hxUUJyTUctN29jR2ZCR3E2RGZJamNEUHg2aUV5dGZpNThHSm9xdEloSzBrWDl3?oc=5",
-"title": "国民の力、ペ・ヒョンジン議員の懲戒無効判決に控訴",
+"title": "国民の力、ペ・ヒョンジン氏懲戒無効判決に控訴…ペ氏「ヒルのような政治、代表延命ショー」",
 "nationality": "",
 "publisher": "조선일보",
 "pref": "",
@@ -3407,6 +4696,16 @@
 "thumb_fail": 1
 },
 {
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmRmX0cyZ21UOE9wVzBpTVR2b2JmUk1pZnQzbC0zTDZQeUN6cHVsSVp1WERCTXE4VVZBVllZakU1RGF2SXpEYTNQeDdsUDMxVlF6X0oyQWVhZzZMNGFHSTJ0eUw2a1ZmdXBfNFdmTG9nQi1zRGp0YXFWMGpBOGxKVDFuYklFdmJE0gGIAUFVX3lxTE5SZGZfRzJnbVQ4T3BXMGlNVHZvYmZSTWlmdDNsLTNMNlB5Q3pwdWxJWnVYREJNcThVVkFWWVlqRTVEYXZJekRhM1B4N2xQMzFWUXpfSjJBZWFnNkw0YUdJMnR5TDZrVmZ1cF80V2ZMb2dCLXNEanRhcVYwakE4bEpUMW5iSUV2YkQ?oc=5",
+"title": "贈収賄事件に奈良市長「市民に申し訳ない限り」随意契約3年分点検、再発防止策とりまとめ",
+"nationality": "",
+"publisher": "イザ！",
+"pref": "奈良県",
+"topic": "横領・汚職",
+"detected_at": "2026-12-31T04:00:00+00:00",
+"collected_at": "2027-01-01T19:56:55+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1o1bE5SZ0xfZXcwOC1FeDMtVHY5eUVEdzZ5WWx1b0IyZFZrdHNuX1dPWVRtdXdFNW81Sy1abWo4WVk2MmV5S2hUeWxDY1FXMU5zWEotOWs2eVZZNGdBMm14LXpHN21waUtZWllqVi0xVWpiNkxYTzZkLVNVRFlRMEVSXy0ya2RHVnFGMUxR?oc=5",
 "title": "元市議（７７）を傷害疑いで逮捕…６０代男性が持ってきた鉄の棒で殴打、トラブルか 長崎・対馬(長崎新聞)",
 "nationality": "",
@@ -3648,7 +4947,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRTkNHbThtUDRqdHhNQl9TZ2hsNUFEYnNxcGhyR0IyeGN6V2xsTFN2UF96LTR2S3hDT3ppVGxUdjE2REdVb2hpR0NKNUhjOHRlX2k5TnM1MA?oc=5",
-"title": "「盗んだことは間違いないが、ケガはさせていない」強盗傷害の疑いで少年逮捕 広島市のコンビニ",
+"title": "焼酎を盗んだ際にコンビニオーナーにけがをさせたか 強盗傷害の疑いで19歳の男を逮捕「盗んだことは間違いないが、ケガはさせていない」と供述 広島",
 "nationality": "",
 "publisher": "TBS NEWS DIG",
 "pref": "広島県",
@@ -4141,6 +5440,16 @@
 "thumb_fail": 2
 },
 {
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeEZob2w4Y0JueHRpT0JhOEJsaHJ4OVhpY0xpZmJ0ckhVN25ISTFnbzA5V1RNdmJ0WWNWNzhESnRBdl9wSmhTcDFPZzZtNDVwdjVpcjNQQjl6bUdJVzctQkNxS0VOZGRTOHVpaWFaSi1yS19SMS16OUJ3TXVnMWpyTmZmTdIBiAFBVV95cUxNVVVwVjFJZlQ2cnlYcXdaQk5TcE1fV1FZdHVpbVZyUlFfM1NXUjE4d05VUmMyZ0NfT2VXblhmS1I5WTNsQ0tsTl9QZTA1dFlCY012SXA2alFmYlEyamJCUUhJWWstQUZHeXhhTFB4VlJZYS1rWGNuX0FaMmtlOVlKa2lNSkxCS3Bi?oc=5",
+"title": "女子中学生を誘拐…「泊まりに来ていいよ」と誘った男逮捕、夜から10時間一緒にいた疑い 母が通報「仕事中に娘が家を出て帰らない」女子中学生から家出の相談を受けていた男は21歳",
+"nationality": "",
+"publisher": "ｄメニューニュース",
+"pref": "",
+"topic": "逮捕・起訴",
+"detected_at": "2026-12-31T00:36:00+00:00",
+"collected_at": "2027-01-01T19:59:07+00:00"
+},
+{
 "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54c0xDdGxwYVliQU5CTTFvTnFwOWppMnQwWVo1cWNtSllSTjJjc2Vqbk9YVmlmVmFYdlFxaldPS2M3QVlpYWNiaHRLVWZUZXBjY3lueG5VMmFjVU5nOVlEeU5oal9hQQ?oc=5",
 "title": "八田與一容疑者の動画公開 県警、大分ひき逃げ事件",
 "nationality": "",
@@ -4291,6 +5600,19 @@
 "topic": "逮捕・起訴",
 "detected_at": "2026-12-31T00:00:00+00:00",
 "collected_at": "2027-01-01T07:03:49+00:00"
+},
+{
+"url": "https://www.jiji.com/jc/article?k=2026123000567&g=soc",
+"source_url": "https://www.jiji.com/jc/article?k=2026123000567&g=soc",
+"image": "https://www.jiji.com/news2/kiji_photos/202612/20261230ax02S_o.jpg",
+"title": "空き家窃盗、６年で４倍超 全国で急増、防犯対策急務 ― 専門家「できることから」：時事ドットコム",
+"nationality": "",
+"publisher": "www.jiji.com",
+"pref": "",
+"topic": "強盗・窃盗",
+"detected_at": "2026-12-31T00:00:00+00:00",
+"collected_at": "2027-01-01T20:00:36+00:00",
+"thumb_checked": "2027-01-01T20:04:33+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGV1NDTzcxUG03RHlvRlhCaHlFOVlSbEhXTlZjSjE3Ml9ST0JmWEV3cU1fN0phak9YUWlhNG9TUjlwaUVPSGp5WXdXRFZXbVZPcEpkcFVZSQ?oc=5",
@@ -4692,7 +6014,7 @@
 },
 {
 "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40VFB3MVpHS3BySC1FdnlDN2p5cjg0M0NMX1c4ZHp6cnUtLWc3Sk5Wak5scnJnQkctbk4zSkRmNi1IYnhUZUk3emNXd29GRElHX0hDWjhfRDFUQVlaNWN5bkJKTVZPNEVhTXUwOVVhSkRfOUQyaXNacTJIaWt5anc?oc=5",
-"title": "「初歩的なミスを言うことが恥ずかしかった」49歳職員が契約書紛失でSIMカード代6万3800円を“自費で負担”_妻への暴行で逮捕の管理職も…道職員2人を戒告処分〈北海道〉（北海道ニュースUHB）",
+"title": "「初歩的なミスを言うことが恥ずかしかった」49歳職員が契約書紛失でSIMカード代6万3800円を“自費で負担”_妻への暴行で逮捕の管理職も…道職員2人を戒告処分〈北海道〉",
 "nationality": "",
 "publisher": "Yahoo!ニュース",
 "pref": "北海道",
@@ -11045,6 +12367,19 @@
 "detected_at": "2026-12-29T03:15:00+00:00",
 "collected_at": "2026-12-29T07:16:57+00:00",
 "thumb_fail": 2
+},
+{
+"url": "https://www.sankei.com/article/20261229-UDHWBH6KZNODBMKQDSAUK2WZZU/",
+"source_url": "https://www.sankei.com/article/20261229-UDHWBH6KZNODBMKQDSAUK2WZZU/",
+"image": "https://www.sankei.com/resizer/v2/5J4SM6COCFMFVCY7ERU7JCWRZU.jpg?auth=0e24f29fcce15a83fbcb6545963da58b60976e7550c2d9159cc2c3e6dace18fa&quality=50&focal=1126%2C698",
+"title": "大阪、神戸の繁華街で強盗3件相次ぐ いずれも複数人の男が逃走",
+"nationality": "",
+"publisher": "www.sankei.com",
+"pref": "大阪府",
+"topic": "強盗・窃盗",
+"detected_at": "2026-12-29T03:15:00+00:00",
+"collected_at": "2027-01-01T20:00:36+00:00",
+"thumb_checked": "2027-01-01T20:04:33+00:00"
 },
 {
 "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ1pQaURLcUZlUXhoTHZNb2VTN2U1Sl92RlNzV1BIbUljMTJrZTdWSVJKcjBlaDhOTzVweGtkYkI3ekNrekRDN3hDVVk3RkxMSkhnRzhrSmVUY2sxVWpCNlF1NWUwd1pBeHd3SV8zV1VNODlOWDAwVTB1UmNRY0lmUk9KV2xaWUE?oc=5",
@@ -56346,1226 +57681,12 @@
 "detected_at": "2026-12-21T10:21:04+00:00",
 "collected_at": "2026-12-21T15:36:27+00:00",
 "thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZOFJSS0MxWDdpQ1RnTDUwZGw1cXB5UUlnWTB3QV9ybGR2bWhwcDAtV2hhbHVjZWExek9QTGJWV3VETXBoVy1NcTRoMTBNWldCYmVhN0hCY1FUYWptb0xPRzBZdG40TjBLczhQYTNn?oc=5",
-"title": "高松市主催の研修会の申し込みシステムに不正アクセス 個人情報が漏えいか",
-"nationality": "",
-"publisher": "au Webポータル",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:21:00+00:00",
-"collected_at": "2026-12-22T23:15:34+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYZ2pGdmFraFdPYm5tUFA3MzU0dkw5ZEJJQ2VFcmE4czJXYy1kZEFaSTRpbWU1ZmhSOFlIc1hnYm1neThhODgwdkxLa0ZEVVl0?oc=5",
-"title": "福岡地検が不起訴理由公表 ＨＰに掲載、全国初運用",
-"nationality": "",
-"publisher": "日本海新聞",
-"pref": "福岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:20:19+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aRVprM2FqY3BQY3NIZF9wQXUtSzhNam13NHRLa0Y0eUN5cVZwRndPTTcyUVBQaVhCLTBvRV9GTXYwVzVzUUNDazljTDl3T3ZIcVR2dVp0TVF0VGVIcDBYeTBrcjh0RzY0M253V0tNV3NnT1Q1Zm1kVHc5RFJwd2c?oc=5",
-"title": "福岡地検が不起訴理由公表 HPに掲載、全国初運用（共同通信）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "福岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:20:17+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2hzTm05WXBmU28zWnJLRkNoczBWQWQ2bnpoeFBqbnhTWVdvXzhGNzN6dDAtSEpDMkpsREhjNzlDbU1uaTdzSFpGelpyOUdFUU0xa0p6RVVQZkdaS2l1UFFrMUtveXlBMWFod3lIZ216dlN1d3NKSFR0Z1A3eVhlMDJ2TznSAYoBQVVfeXFMTWZDekdxSXdNam95M2gyZGYybjhfUWRwZ0MwbzNpTldWVTNtWGU0ZFlZQXNDUEd1WXhDZnJKRW9UWW5va3ByalpuWC05ZE42SlVCSlBwc3ZibWZDcHJZclBKNDNXSWJZVkM0dExuM3lqWEk5bHhYdXpoZzJoS1V4Y19aa2tvREp6ZWx3?oc=5",
-"title": "Ｊ１町田が不同意わいせつの疑いで逮捕の４２歳ＧＫコーチとの契約を解除「再発防止と信頼回復に全力で努めてまいります」",
-"nationality": "",
-"publisher": "ｄメニューニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:17:00+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54blV6a3JXTVd4aldHRUROeHF0aEpEZzRGODJsR3Ewanc4NXhuWDRFRVJXZTFTLVVSOVIxTE9LQkhlSGZJdTNfSEhvME9laVhHQTRHc1I0dHhmQThMMmN0Z1FZVHZjTmxEcnE0MFZ3eFI1NEVBTDFOdVJJQWM?oc=5",
-"title": "【画像】Ｊ１町田が不同意わいせつの疑いで逮捕の４２歳ＧＫコーチとの契約を解除「再発防止と信頼回復に全力で努めてまいります」",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:17:00+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCblFoRUZvUG1Rb3JnQ2JrX3Q4TGw1Ymc5Sjl3UXVFYzQweDR5T0hBMGFrbkcxOWJQYnItZFRXaTBhbS1vVE5YekMtOURYMmdlUXZWTlNiUnhKQUJGX2VQbmFrMVV0YXBPV1hsU2ZfclN1WFN2TUhpVTY4MXp4RDA?oc=5",
-"title": "盗撮の疑いで逮捕・送検された私立高校の男性教師を不起訴処分 熊本地検（熊本ニュース KAB ONLINE）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "熊本県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:14:28+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52QWYyMDBlbVpJNTEwUlpLSzRJRDJnQnBhVWpCNnVCYmxkcWJDUVZGYWV5V1JtVlpWY0hXaFk3WjJKekFkb0hsZFlxXzN3NVUyS2pqZmVJLXJBLUdLZlBv?oc=5",
-"title": "包丁で同僚を刺した疑いで逮捕の男性 傷害について不起訴 今治",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "",
-"topic": "傷害・暴行",
-"detected_at": "2026-12-21T10:12:00+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UbVdsa0FGOEZMenVfb042OTVnZ1dXSG5hNzBva3NkaXcwUy1nR3pVU0Nldk9sOUNDQzVZUmVjOWEzU1d2eno4eUdoZ0s3VTR0RTRXVTlld0h6bHhRdnlhUGdRbGRSQ3paWjhqa3F3?oc=5",
-"title": "J1町田、阿部伸行コーチの契約解除を発表 不同意わいせつ容疑で逮捕…COO謝罪「深くお詫び」",
-"nationality": "",
-"publisher": "au Webポータル",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:11:22+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SNE1KRFcxNEVlMTdSVWpWSlhyV205bWtsRF9FMXc1c0RnUW9UQ1I0WkZaWUl3LUw1b0JfZ2dydU1DcXhVdm1Rc2tKR213RHVCaG44Nlc5Y2FUSkl5UU9sQzF4T0x4cW1sN0w5dGdWUlRQZWNLZ3Vj0gF8QVVfeXFMTkdSMjM4N3JsOEI1RzI5cF9mbUhOalY0VHE1SHVrLXk1eU5pblFTREcyeFlBaFhkV01mbTVhbF9KM3pTRTg1aFZ2VnhQY0JLRnlaSV9nRkoyZDZraS1pNFByZER3VHdkcUt2SlpGSkhES2Q1Qzhrb0xXcURBcQ?oc=5",
-"title": "英王室の斬首計画した男に禁錮20年 放火重ね凶行準備、「外交への報復」主張",
-"nationality": "",
-"publisher": "Infoseek",
-"pref": "",
-"topic": "放火",
-"detected_at": "2026-12-21T10:09:00+00:00",
-"collected_at": "2026-12-21T15:37:05+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWNXpINHBoWlg3RE5GRUVELWV6Rjh0NFpldjllZzZ0WV9DTFRBRTF6SUhDTUV1b09wdnp0aHVaYlQ1b2Q5MUluN2pLcEZILVFVWVJTZmloNUVzUXZjZkFrSlRuT21QNlA2MFVUeWp2TEVGQndNUndxbU41TFNSbjA?oc=5",
-"title": "Ｊ１町田が謝罪 不同意わいせつの疑いで逮捕の阿部伸行アシスタントＧＫコーチと契約解除発表「本件を厳粛に受け止め」２０代女性の胸を触る（デイリースポーツ）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:08:01+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Ya05ORE5ZeEJidjl4cEtWdlVxajcwNUxndGpGUkJlelZoWkhzRlVVd0JsU0RFSThyN1BqdmxQcG1UZV9ybWlIeDh3dVRYVGJ0dExZemVLa2M5TmlyR0E?oc=5",
-"title": "Ｊ１町田が謝罪 不同意わいせつの疑いで逮捕の阿部伸行アシスタントＧＫコーチと契約解除発表「本件を厳粛に受け止め」２０代女性の胸を触る(2026年12月21日掲載)",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:08:01+00:00",
-"collected_at": "2026-12-21T15:38:08+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEFhMktKWUVXU3ZUczJVTDZ0eFVPeGpQRVU5Tm5IZFAxbXdheXlCMW9jR3Z2Mm44ZXc5cHIwX0lOb1JfY3JyMmkxWXdPa0tXRjFneHljUkhRUDRHN3g0SXpWMDdpdjdnNUVlNEp4SXFJbkFlcGNhamFKR0pCeGxrUExwd2luQmFxeGJoOEJB?oc=5",
-"title": "Ｊ１町田が謝罪 不同意わいせつの疑いで逮捕の阿部伸行アシスタントＧＫコーチと契約解除発表「本件を厳粛に受け止め」２０代女性の胸を触る(デイリースポーツ)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:08:01+00:00",
-"collected_at": "2026-12-22T00:44:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43ZzE2Z043c0dTWmpyU1dsYnZjWjlFZlZyUWM3OGRvMGtva0RGWlVmLW13MFozMkh6MFp0azg2dzRlT1oxX3M5OEVya2lXdnI0T0dlOU83eWNiNmJuQXEzd3hCY0x1VUw2NHIteXpibkhpeUtqc0pwR3UyaHQ?oc=5",
-"title": "【画像】Ｊ１町田が謝罪 不同意わいせつの疑いで逮捕の阿部伸行アシスタントＧＫコーチと契約解除発表「本件を厳粛に受け止め」２０代女性の胸を触る",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:08:01+00:00",
-"collected_at": "2026-12-22T00:44:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ETVVwRkZhWGg5bmxiWUFId2hsRDVxM2xGTDRDemxNLWlOYkxsNncwUlh5TE10cjdhWE9IdXBuOE81aW5VSTg4cFJXcFlUSWN2czFxSVc1TDFUcE5kM09OUmMwZk1KMFJfX19oUDNLc2N6c3FHbngydGdn0gF_QVVfeXFMT1FVa2dyOVhWRFFadXJnUlZ3cGhyQlBuRVd0dGx1TGpvU3BWb0FnS2NNcERyN3JjUG5JcUtHejZISnJ2V0NNX0EzTzV4OTRKek85ZE41UktrUUVUaGkzUnVtdTAxbHJVcXIzcE9DQ0lfTF95Z2w3Q2RoRk1IWXVHbw?oc=5",
-"title": "Ｊ１町田が謝罪 不同意わいせつの疑いで逮捕の阿部伸行アシスタントＧＫコーチと契約解除発表「本件を厳粛に受け止め」２０代女性の胸を触る",
-"nationality": "",
-"publisher": "ｄメニューニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:08:00+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWcU9DQW1ZeHFReWF5R3NfUmR6YXQyZW50MklZN2ZQN21vVVRzelN5R3hQN0o4VW5zRkdQUmtnaXVFcFlTNFZNaW9GSWRLaDI2aUVoRWFUNzNWeDA0TDUw?oc=5",
-"title": "太田 包丁刺さり死亡の女性は失血死か 殺人事件として捜査",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T10:07:38+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RFlrVWlzaXhJeHg0azZZTDk1UlFqQ2M5cDByNzRnQ3lfQ0ZxRzRtM25OaFRTNGlwOFI1UEFHZEd5Wk9IRnlTUnF0Snh3M2JleVBUR0RKWTdoTUFBaU5uRkJybGR4NGhRcHhHVWFxQmZlNHhCalBqb0lsTC00eEk?oc=5",
-"title": "J1町田 阿部伸行コーチとの契約解除 不同意わいせつ疑いで逮捕 不起訴も「心よりお詫び申し上げます」（スポニチアネックス）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:07:23+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1pGNXloTUJ3UW5rN09zR1kzYUZrcml6M2xmTk15X3l2UVExb2FMZkxEbWF6S3R5eWZTSnFLeEdlOGdFX21GbEgwazdiYlRzdmlMYjZJbWNTQ0U4dE9TS1ZhM2NEeTJ5NWRXZThBUVFrcVI1MmVBZkJ5MVFhaEpaa1FmdGstRDR2QlVXVEZ3?oc=5",
-"title": "J1町田 阿部伸行コーチとの契約解除 不同意わいせつ疑いで逮捕 不起訴も「心よりお詫び申し上げます」(スポニチアネックス)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:07:23+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PTGRBYndpUWhxbW1vTHdQLTl5RTY4SzJ3ZEdOMTljVEo1ci1lYk9uYktBRWpWTkhhaFpxY09CdW5qeFFYZ0JKdWRkUlZfcHh1aUNiNHZvUjVqT3dPTEpJ?oc=5",
-"title": "J1町田 阿部伸行コーチとの契約解除 不同意わいせつ疑いで逮捕 不起訴も「心よりお詫び申し上げます」",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:07:23+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLV3pCRzJtM0dmUlVoaFdVQmI0NFJFQ2JLV0lMTnUzOVQ3c2hzQ055TFJGM19CY1ZTVjhKR2tvSVZ0ZFdSaXZ1X1J1V1hDQzBpSExuTVI1Mm1Pd0lrX3BLcW1Rc2ZRZEpJekZwbmRnS181SHVJWWxfa284OHM?oc=5",
-"title": "【画像】J1町田 阿部伸行コーチとの契約解除 不同意わいせつ疑いで逮捕 不起訴も「心よりお詫び申し上げます」",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:07:23+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMjVVejRnTWZXVnEzVEF5NzNQXzNfNS1hcXk5WFhnNmVZQk4tU2huUXpaYkQ0T0VubnA4cll0MU5KZEJwRmNCY2tFampzUl82LVIwc1FRSGpjSUdKRXQyX0tQMFlnQ2s5OGJuWUhoY3g5amx0T3VEX1JpZGxXLWo0TERQZUd3SHBNRzNoZFRZdHVmRHfSAZMBQVVfeXFMTzI1VXo0Z01mV1ZxM1RBeTczUF8zXzUtYXF5OVhYZzZlWUJOLVNoblF6WmJENE9Fbm5wOHJZdDFOSmRCcEZjQmNrRWpqc1JfNi1SMHNRUUhqY0lHSkV0Ml9LUDBZZ0NrOThibllIaGN4OWpsdE91RF9SaWRsVy1qNExEUGVHd0hwTUczaGRUWXR1ZkR3?oc=5",
-"title": "J1町田 阿部伸行コーチとの契約を解除 不同意わいせつの疑いで逮捕",
-"nationality": "",
-"publisher": "ｄメニューニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:07:00+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LR211V19HMnFKUVdfVl9UeURnV3JmZlQ4UjBLSER6cHF6T0xmaEYzZFFPQjIzX0dfNUJwdUc2NkRmY0JKYUpYMVBQNE1yeHdPNWRrWW1Hdw?oc=5",
-"title": "福岡地検 起訴・不起訴の処分結果をＨＰに掲載開始 報道機関への広報事案が対象",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "福岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:06:00+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sakt6WFgxaWNoWVl4VlZfZU9KTlZuamROSmFRWGJod2dxRjJnZU44ckhtOWk1WFpYLXIxNzdCeGRWZ2Zzb09Tb3poeElLZ0w2TmFFS1F3dU9jUUd1WXpzbWlJM0U4U29ma212TEtpNENGUGZFdlRrd1V2aGNEams?oc=5",
-"title": "福岡地検が不起訴理由をHP掲載、全国初（共同通信）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "福岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:05:58+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92YjI3UzdSSzVXbk82ZUZTazFEbGJGa3h5ai01VmRGdmk3UnI0RVY1U0lUczdkbHhRZnFzZTlZMkR2bHRNU1Y5VFRCQ21USXFmMFpiMkpWOEI?oc=5",
-"title": "福岡地検が不起訴理由をＨＰ掲載、全国初",
-"nationality": "",
-"publisher": "京都新聞デジタル",
-"pref": "福岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:05:58+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xOWxaTENCQ08xMzU0UkNIZDJjUEJzX0l6Rk5mNTlTYWRwcWxIOFZqVXNwZzkxSkhlZVY2Tk9QZDJtVE5oNkZWTHpFYV9hc2x4aEtfdS1BZw?oc=5",
-"title": "「教員としての自覚や責任を欠いていた」と反省の言葉も 県立高校20代男性教諭が懲戒免職処分 2026年度で8件目、うち6件わいせつ事案 面識ある10代女性への不同意性交容疑で逮捕 その後不起訴処分 岩手・花巻市",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "岩手県",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:05:00+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zUjRYczdqQlJBWW5CUW5JTWdKNHdYR1dUZl9HbjRsc3ktYWJtZkhJaE8tUVJlemh1STd3SDd4ZFprRXhERm90ZWZvb3RxOHBGVDVNek9mWDlrZ3Z6aENTMQ?oc=5",
-"title": "「教員としての自覚や責任を欠いていた」と反省の言葉も 県立高校20代男性教諭が懲戒免職処分 2026年度で8件目、うち6件わいせつ事案 面識ある10代女性への不同意性交容疑で逮捕 その後不起訴処分 岩手・花巻市",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "岩手県",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:05:00+00:00",
-"collected_at": "2026-12-22T14:13:29+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPR2dPMnl2N1pyQ3ZtRHNfbzZKbHRQdWJfWUxoT2N4bHpHYUloNV82VnZsNEVPbjQwNEFJNjVpME1KQ2Foa2hNWGMzOTNrdFRaWXRxSHFfRnFwM0hodUh3RkNNR3Q?oc=5",
-"title": "「教員としての自覚や責任を欠いていた」と反省の言葉も 県立高校20代男性教諭が懲戒免職処分 県内今年度8件目 うち6件わいせつ事案 面識ある10代女性への不同意性交で逮捕 その後不起訴処分 岩手・花巻市",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "岩手県",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:05:00+00:00",
-"collected_at": "2026-12-23T06:09:42+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94SDBWbDE3M2N2YWo5cE9WcEFnS2VNVW54VzBmVlpTWG10MkFjTVlid2FkS195WU5VblBRdzRhWmNxb1VuRHUwYXBzOWdKZ0ZYUFFubmZZWktNQTNEVDNv?oc=5",
-"title": "淡路 生徒のスカートの中を盗撮しようとした疑い 教諭逮捕",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:04:47+00:00",
-"collected_at": "2026-12-21T15:37:42+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rQXFBdWFwV1lyaE9aeWI4aG9GcUdUZG8wX3JLS2Flc1RnYTl4clI3cndDbHdIbHEzS2NEaHZwY1V0LUZoRVRQUkJxblB1MFppU1JkR0VaUUJOZw?oc=5",
-"title": "不同意わいせつ疑いの室蘭市職員、不起訴 札幌地検",
-"nationality": "",
-"publisher": "北海道新聞デジタル",
-"pref": "北海道",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:04:42+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10aWYyLXRCZG9HQ0xneUh2TVJ1aUQ4SGtJTVV4aUtHVHo1VFQ5RDVLa2NZeGZyUU14aVRjQzdoR09OVjZLUlo0a1Q5N0J2Zw?oc=5",
-"title": "グレーチングを盗んだ疑い 焼津署と掛川署、男を逮捕 静岡県中西部の複数事案の関連捜査",
-"nationality": "",
-"publisher": "静岡新聞DIGITAL",
-"pref": "静岡県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:04:00+00:00",
-"collected_at": "2026-12-22T00:44:32+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdG81WXJldF9wMTFTWHdBLUVTUHdJeDU0cnZmYmxiX2M5N0lLZ3lhT0JiQ3IwSmdXNWdJS002YXQ3anRpSk1veG5NWVo4Mk9XenZHdWF0Vm9IeHFYNkVaUzRqaXdHeUNXaFRBR3FqdjY3RDVDQVg5aGVoMmpkOGtOTnczc09FYks2ckhubThB?oc=5",
-"title": "「駐車場内で当て逃げ、車が出て行った」流山で酒気帯び運転の疑い、自称配送業の男逮捕(千葉日報オンライン)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "千葉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:03:05+00:00",
-"collected_at": "2026-12-21T15:39:00+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BSXRFa3I1ajF2ZkJnLU5tdXNDSWlMbVI1VGZrbE5xbHZfN0ZzZFpJdlZYYUc1c2w2Y2E5dWJCWEZqb2ZTZmZzNzdwLW9uVXFiZ3VpbC1SRnMtOS1MWGxXRjRvMnJGLXNUc3lPQnJkOUt5NWtpRlpWbXlnVHhoaEU?oc=5",
-"title": "「駐車場内で当て逃げ、車が出て行った」流山で酒気帯び運転の疑い、自称配送業の男逮捕（千葉日報オンライン）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "千葉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T10:03:05+00:00",
-"collected_at": "2026-12-21T15:39:00+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVV6T3FLU1JNMkMxOXhaalpuOHNHU2o1M0VtWnJCVmJibVpvRlZmR3BxT2VXWjI2UFI3VFpYUlNaSEtIbDdJZjBMMWhrQWc3Q1ZDV0RLaVp1bzVNcmtEWnRydFlybURVZVpObFBJR3lGbjdkWnkzWElET09WUzRuZXhCQktUUk5WZEtKamVn?oc=5",
-"title": "J1町田、阿部伸行コーチの契約解除を発表 不同意わいせつ容疑で逮捕…COO謝罪「深くお詫び」(FOOTBALL ZONE)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:03:02+00:00",
-"collected_at": "2026-12-22T00:44:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tREhoTGk4MGpIbUFlX0RwQlVUMC1WTExsWTR0NG5ieWUyXzdDaUZ2WGlFbnB6MnJHQ3pxMFpLZWY3UTlhamNRQTFMUXdma1NNb2RhMXBYc3pIdnU4TmJPLWRoME8yOTlpVG1zcEN0YWR0YWpKU1lNUXAxUkw?oc=5",
-"title": "【画像】J1町田、阿部伸行コーチの契約解除を発表 不同意わいせつ容疑で逮捕…COO謝罪「深くお詫び」",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:03:02+00:00",
-"collected_at": "2026-12-22T00:44:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTMmZoakhRTmxsS0dzWWdjbGZhX3gtaEZ0RHk5V1ZTSWN3cTN5R3FEallOVWFyNk84amI1V3diMDY0ODBsOWtzNDlOdjJYdmRwMWZScG1uRVNpU2dpSzFsS01FZXdZOUE0ZkpWaDlDRkJqTExBNWpTSVpHbEU3RWs?oc=5",
-"title": "J1町田 阿部伸行コーチとの契約を解除 不同意わいせつの疑いで逮捕（スポニチアネックス）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T10:02:14+00:00",
-"collected_at": "2026-12-21T15:37:37+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJdVd6VkZkd0dLVXZTRVdXOEFJUUJKRUhCWXc2SklnU3hoS0lZZEM4WmIxUzhDNFhnZGhaZF95cnJFUXpKYzBKNVRGLVVPQnNDUHJ5bkQ2XzFsZXpIRzBFbGNQVGlNS05CSGRnNUpqXy1KZDhNSGJJcHJ4QTNFUWc?oc=5",
-"title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区（中京テレビＮＥＷＳ）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "愛知県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T10:00:01+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNjFKeDNTNGg3VXB6cm12bEljUHlydEZ0RGVwNmh2cEYwN2daMUk2bmN2R1QwY1BTcU9GZ245SE1SQWNydTdUZ3kxRlhNR05qTG0yTnczWnlSdGZ0SVU5TnNwajd0Q1NWRkpwLU50YU8zeUNxNkdUdnBrbE1ZNUhzZHJtaWZCTWs?oc=5",
-"title": "「包丁で頭を…」名鉄鳴海駅で男性を切り付けか 女を殺人未遂の疑いで現行犯逮捕 名古屋・緑区",
-"nationality": "",
-"publisher": "日テレNEWS NNN",
-"pref": "愛知県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T10:00:01+00:00",
-"collected_at": "2026-12-22T14:13:08+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsMjFkMEVXSE9vM3dPZ214amh4eEpTbHZNQkFFdkQ3UWg3LTdGZU5IajhBdktudWotMC1UVk9kQWEyM01jQ005NzY3WEtxUlExdldJSV93V2dWeXg1?oc=5",
-"title": "航空自衛隊、令和8年10月の逮捕・送致実績を公開 窃盗・横領で書類送致2件（12月18日）",
-"nationality": "",
-"publisher": "J ディフェンス ニュース",
-"pref": "",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T10:00:00+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtWk9EQnFiWDhINEQwbFhPUFB1ZW5tVG1ndno1LW1qdHBxcm5ldGZzVGNnWWY5V0t6WnRPcU5fbUJRNk9qUTdtak82WmdfTDh2c3p5bA?oc=5",
-"title": "【画像・写真2枚目】《暴露連発に騒然》逮捕騒動の美しすぎる元格闘家“馬乗り暴行の真相”を顔出し告白…「もう何もなくなった」と止まらぬ“爆弾発言”",
-"nationality": "",
-"publisher": "女性自身",
-"pref": "",
-"topic": "傷害・暴行",
-"detected_at": "2026-12-21T10:00:00+00:00",
-"collected_at": "2026-12-21T15:37:15+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5raXlJWkVmbGxKaWo5cVJIX3JWNjRkQ2lvTW1ma0Zhd0tlRTB3MGdZdl8yWGxDR0ZPNmxhRGlTSDBRenZVWjhxMW9MOWxnNmZ0TU9zYUc4NkNWa3ZWOERpZUZfZGUzTi15QW1ORGkwNng4Mk9pMGtidUZMTlI?oc=5",
-"title": "ハムスター55匹殺した職員に実刑「残虐な犯行」拘禁刑1年6か月 盛岡地裁（2026年12月21日掲載）",
-"nationality": "",
-"publisher": "日テレNEWS NNN",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:59:01+00:00",
-"collected_at": "2026-12-22T00:43:34+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UThTRDY2cnJ3Z1dKbEJZODBEaDY0UmhCV1FYeWN2S3BGVHZZLXFoeFZRV2U2NjBGYVVRU0tZbDRmWXJKUklVeWtiVjFFZnhhX3pjN0FlR3RSZw?oc=5",
-"title": "発生から20年、延べ15万人投入も未解決 函館・タクシー運転手強盗殺人で情報呼びかけ",
-"nationality": "",
-"publisher": "HTB 北海道テレビ",
-"pref": "北海道",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:59:00+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83WWtNMk4yRlBVbHVMRnpQNUhWdjMwMFJDMmQ5M01tRHF0eGt0UlBOZTNXWmpEa3ZmYVVmQnN2a3JPRnJKamZ2cmNYRXczLU1KWEFTN0RKQzRwUjZ1RDJj?oc=5",
-"title": "【実習船・りあす丸】船内で一体何が起きた？不同意わいせつ容疑で逮捕の高校生3人のうち2人を強要の疑いに切り替えて家裁に送致 1人は不起訴 盛岡地検宮古支部",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T09:57:00+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbkxFXzBNSnlvU25EN01LVk9GT2IzQmFGLU5BV3BuWVlEU1lCcHZzM0tKS2tENkFPOU5UYVlLM3NpV1hTUkxyc2pBVXpmTGYyY08tWENFckM0NnN3d0tuVlRoTjNCSmNEVlZCbDhBd0VVZTJfbmkyX2ZheG9rMlA3eUNnR0t0UWM?oc=5",
-"title": "県立高校男性教諭 懲戒免職処分に 性的暴行疑いで逮捕後不起訴に（2026年12月21日掲載）",
-"nationality": "",
-"publisher": "日テレNEWS NNN",
-"pref": "",
-"topic": "性犯罪",
-"detected_at": "2026-12-21T09:56:00+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxd0lsMllCNktPTmQwNmhmaVp4d2pmdGVLS1Axc2NnNktDMEFHNDlNWXdVRjl2c01uaW00ODFBSDZSTW1LVUpRaWdtSkZWR1RVbWNpRUxlNWJhNWJyWGlReHhPYThKdndqNlVSRmpVT25Hc3NWYlc2UW1hUmN1ekk?oc=5",
-"title": "「男性を殺しに来た」10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋（メ〜テレ（名古屋テレビ））",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "愛知県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:53:01+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 2
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRVmpjZXBJV2JoX3c3dkVXZFQ5S2FFTFl1VmI3bW9ObXJQUldwTkU0ZHI4MmFfWHBVVUR5NjVCWU5kdGU4N2dRalZ3UXVFeGlDcDBFMg?oc=5",
-"title": "「なに俺の友達の妹に手出しとん」16歳少女含む4人が強盗致傷の疑いで逮捕・送検 SNSで知り合った少女とホテルで合流した29歳男性に暴行“美人局”か「グリ下で知り合ったメンバー」との供述も",
-"nationality": "",
-"publisher": "ktv.jp",
-"pref": "",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T09:51:09+00:00",
-"collected_at": "2026-12-21T15:36:44+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51a0ZzaWRJVmtKQk9MOTc5TnNSSnVSOXdmOUNnTzdQQmxTNkNJdlIyc0FqbTZNX1BBMzJVRGtYSS1jQUcwU3Jfa2VwU3hadk5IZXpQMC1mZEswVVE?oc=5",
-"title": "運転の車から“血の付いた”ナタ 40歳女逮捕 共同住宅で男性遺体発見 最新の社会ニュース【随時更新】",
-"nationality": "",
-"publisher": "ABEMA",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:48:15+00:00",
-"collected_at": "2026-12-21T15:39:00+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.web.nhk/newsweb/na/nd-20261221de95255",
-"source_url": "https://news.web.nhk/newsweb/na/nd-20261221de95255",
-"image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95255/20261221de95255_E0000296249_1_l.jpg",
-"title": "渋谷暴動事件 大坂正明被告に2審も懲役20年 東京高裁",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "東京都",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:48:00+00:00",
-"collected_at": "2026-12-21T15:36:10+00:00",
-"description": "【NHK】1971年に東京・渋谷で起きた「渋谷暴動事件」で、警察官を殺害した罪などに問われた過激派「中核派」の活動家、大坂正明被告に対し、2審の東京高等裁判所は1審に続いて懲役20年を言い渡しました。 「中",
-"thumb_checked": "2026-12-21T15:43:18+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zRkk2XzZMTVdkVWN4RkphTUdxczRaajFQVWFiUjdiWUZ0Q2VDdDlSUmpMdzRyYVMyVms5YXRyUWtLSUFSM19xMm45WmRhTGdyRHFjZDVaTWswZw?oc=5",
-"title": "函館・タクシー強盗殺人事件から20年 函館西署などが情報提供呼びかけ",
-"nationality": "",
-"publisher": "北海道新聞デジタル",
-"pref": "北海道",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:47:32+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlYlFnUXlCQXBjamRsR2ZDSm5XUEpST1pGaFpMUjNqcG9jQlhnUGhoY2NVdmNFZThWLUJJTFFISEUwbEFzOEVDdXM5Q2dJRmJNRUZLRVVWcTNuUFk?oc=5",
-"title": "新潟県警の警察官が死亡「渋谷暴動事件」被告の男 2審も懲役20年判決【新潟】",
-"nationality": "",
-"publisher": "UX新潟テレビ21",
-"pref": "新潟県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:44:49+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWi1EeG05aTFhQzV2djRvQTE1RW02NHVLMTJRQWVLQV9RMTI0eVZvME1fbkdGZWwxN3BiSFJKa19rNFFldzFwTGd4TFVSX3Jpci1OczVBel9weE5SdzZfa1drazFhWVk4NHVUdHdiYjQ1TS1tbXZna1pMNWRhcUxFUEZITFktWEk?oc=5",
-"title": "無免許運転で八戸の51歳男を起訴 死亡ひき逃げ事件の押収車と同じ車種、関連を捜査",
-"nationality": "",
-"publisher": "日テレNEWS NNN",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:41:01+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZSjhOd1JlalpxVjg3aEZPM2o1R2M2b1h2bDh1emU0cFZSSElSRXdwbkg4SmRQT09hVF93MmdDUEp0VXVCVmt6V0NHekpSaE8xRWxoRjhqRU5OZzNQ?oc=5",
-"title": "陸上自衛隊、令和8年10月の逮捕・送致実績を公開 書類送致22件（12月18日）",
-"nationality": "",
-"publisher": "J ディフェンス ニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:40:00+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNENNdWdrV3lXUnJJeUw4ejlRMHR6ZVdxVXZUampTXzNlSWE2RVFQcThvRS15MHdGRlBkZGxadUMzWWVqVEhXNWhRQVdJZUZXQzhpYlBTX3ZNRml1cmxCdTE3UzA2eVhJRnNyd2NTSVZRdm5Lam81bjFtdFNFU3QxR9IBgAFBVV95cUxQNENNdWdrV3lXUnJJeUw4ejlRMHR6ZVdxVXZUampTXzNlSWE2RVFQcThvRS15MHdGRlBkZGxadUMzWWVqVEhXNWhRQVdJZUZXQzhpYlBTX3ZNRml1cmxCdTE3UzA2eVhJRnNyd2NTSVZRdm5Lam81bjFtdFNFU3QxRw?oc=5",
-"title": "「事故を起こして怖くなった」階上町のひき逃げ事件で83歳男を起訴",
-"nationality": "",
-"publisher": "ｄメニューニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:39:00+00:00",
-"collected_at": "2026-12-21T15:37:21+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FZUtQMDRpRTA1dnk2X2xYOUFMUl9zX3pBYnZQY1BFNWxNSHdJOTdTSVh3a25kalI5NlFZR05tbTN6Ri1qZ3JCLUw1ckJZRTdjNURiTVBfMkRJY1MzY1Jv?oc=5",
-"title": "知人女性を盗撮疑いで逮捕の高校教員を不起訴 熊本地検",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "熊本県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:37:22+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10UUdFQ3hBYmlkTEc2aDB1V2lHd25WN2NpRXlrTGl4aHAxRXR2WXhRTjBmZ3lUNEhFR2VRYUY5OTJ6TExjTi1BblRFMVpVaVpC?oc=5",
-"title": "駅で男性を切りつけたか 少女逮捕",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:35:24+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kQno5c1ZHajd0MmZJRXJ2OFNmazZ6cXFYUXQ2UDBZb2JKSThFS1Zqd2VhZEYzbWRXdUFmaHZzMzFHVWl2c1RCY1NHal9WRjhtMHFKUk5hcmRTelRxUVHSAWNBVV95cUxQNWhxUHNCTXlZVnh4M3R3TTUzbHJKYXVTUnNnd2VWUEZ6M3FiRmNVSVExenM3aW1mNzZYa3o3NEh3OHRmQ25tVzFjMzBPcHNKRkhMVkF2X1pBcTZpRXVUOF9kZDA?oc=5",
-"title": "受刑者の選挙権を巡る裁判 最高裁が原告の訴えを却下 高松地裁の1審判決を破棄",
-"nationality": "",
-"publisher": "Infoseek",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:34:00+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sYVVXQ3ZVZ0phNnE3VmJBWlNEZGROdXpDbG1ZQ0RBU01FalNGX2M1c29qaFJUNElIN1ZGREotRzlURFpRclZkeGxyS2hnck5Zcng4Ym0zTHJoa0N0YmJiUGdKOWYxVXhwcm1XQnEyT1Fwdw?oc=5",
-"title": "運転の車から“血の付いた”ナタ 40歳女逮捕 共同住宅で男性遺体発見",
-"nationality": "",
-"publisher": "テレ朝NEWS",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:33:21+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIcUV4MTNJLXI2ZlVsRUZibGRYQldSSFJEcUh5ZVJwVkxTQlh6YW1kNkl4MWR3YXg3ejBjRXM3Q3ZFSTNpeEYxWEVPUFpCaWRCRXFtaHU3VkJ5SjF6SDN3?oc=5",
-"title": "八戸隣人放火・殺人事件で初公判 検察「無差別的で危険」青森",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "青森県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:32:48+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWmhPQ3F6Xy0yd0d6blBNM3dRWmItNkpCVDg4b0ktOW9VTU5iQVJ5cGJDbUdkSE42TUdHb0Rlek10b3NRdmZlV0w1ZHUxWU1FVE9KbFZNQkNSRGlIaGV0QW5xLXhOdGJXQVlCaU41SnNXaWdaanMzRmRESVM?oc=5",
-"title": "FC町田ゼルビアのコーチだった男性を不起訴 面識ない女性の胸を触ったなどとして逮捕",
-"nationality": "",
-"publisher": "日テレNEWS NNN",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:31:01+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZHZobkloWm9Hcmxtb0lvaEwzeklPcms3aTlVVF9sTWtwZ3dua3RXeTdCQi1EWGFqcEd2MTZBQ3hvZDBqSlVWQk5CUk9DNkhGZzVYeXVVZUtIbkkxN0FvOUhLZlJTb2U1R2hIa2trR1pHYXFqTWZGWXRoWWdkNms?oc=5",
-"title": "50代男性が3人組の男らに暴行され現金奪われたか 前日にも同様の事件 水戸市（テレビ朝日系（ANN））",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "傷害・暴行",
-"detected_at": "2026-12-21T09:28:21+00:00",
-"collected_at": "2026-12-21T15:36:44+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCck9WalJlRWxCY1VHOGd0WlpuU2xETC04dVZ4T0liNndOOUtVZXpVUUctb1lZdDhTcDRjcDBla0szeG8wNmlpbW50RFUzeWFVcG5hYnJvaVRrODc4Yy04VnFPaUxLZHIzMllIOU1oTGpHUQ?oc=5",
-"title": "50代男性が3人組の男らに暴行され現金奪われたか 前日にも同様の事件 水戸市",
-"nationality": "",
-"publisher": "テレ朝NEWS",
-"pref": "",
-"topic": "傷害・暴行",
-"detected_at": "2026-12-21T09:28:21+00:00",
-"collected_at": "2026-12-21T15:36:44+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoWDluNk80ZVg0Z1laem5zS2plVTZGQjI0Z1R4VHFiTzRpVjdUVVdHR0dPNTFVQ2JCWTN3ckxFemJ3b2FwTzhMZ2pSbmFkY3dhcUlJVTkxT0ZxUQ?oc=5",
-"title": "「ニセ同窓会長詐欺」320万円だまし取られる“わずか2時間で被害”メールとSNS駆使した巧妙な手口",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "",
-"topic": "詐欺",
-"detected_at": "2026-12-21T09:25:00+00:00",
-"collected_at": "2026-12-21T15:38:39+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.web.nhk/newsweb/na/nd-20261221de95269",
-"source_url": "https://news.web.nhk/newsweb/na/nd-20261221de95269",
-"image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95269/20261221de95269_E0000296280_1_l.jpg",
-"title": "「ハムスター殺した罪」問われた高校職員に実刑判決 盛岡地裁",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:21:24+00:00",
-"collected_at": "2026-12-21T15:36:10+00:00",
-"description": "【NHK】50匹余りのハムスターを殺したとして動物愛護法違反の罪に問われた岩手県の高校の職員に盛岡地方裁判所は「残虐な犯行で常習性もうかがわれ、実刑が相当だ」として拘禁刑1年6か月を言い渡しました。 岩手県",
-"thumb_checked": "2026-12-21T15:43:20+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iQnpZNVIzOUtWUWkxdVVzOFdlSHdiRnhLaE5ucVk1dWZfU0I4SHAxY1ZIN2RIWlVxSmk2eDF1RnVweWw3amNRMUxqUUV6azBKa1p0UjY5aF9uSk1G?oc=5",
-"title": "海上自衛隊、令和8年10月の逮捕・送致実績を公開 身柄付送致1件・書類送致5件（12月18日）",
-"nationality": "",
-"publisher": "J ディフェンス ニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:20:00+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2X051MkpUakhLY0h2LVdWYjd5SGhScy16aDJOSy11UFJ0UHYtQWJxVEw0YjFzdkNIal9YdXNQNEFOeklGOWlidFo5dkRIYW1yZGoydmcwSQ?oc=5",
-"title": "「めちゃくちゃぼこぼこにさせてもらうけど大丈夫」10代男性を脅迫か 19歳の男を再逮捕、容疑認める 富山・砺波署",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "富山県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:20:00+00:00",
-"collected_at": "2026-12-21T15:37:31+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX0RXUk5ieWtXYWtJUlZiUGJmMHBTUUFJemFMT2JrQWk1cTJZeVBycnJ5bUFpcGM2UDBEdW1PZ3Axd25aLWVZMlpTOXJsY2w0U2RpZno3b1NtMXlZS1Z4dWpLTkNEd2xKRlhQcWpZbkhLaU9TQkY2T0tLNS1OVDZHbXJNVnYxRUQ2QUFnZFN2MNIBlAFBVV95cUxNVFI3QnFWNXRBV3R4bEk3SF9Tb2NhWVZoNS1hSFRDMGM2YkdWN3c3QkNCSUNYYmRUektpYmpra2hqRS1qS2lqeDdFRklzc0JQaGw5bjZ4dk1FdGVscmVaZm02THJDd2l2SFlzdU5waVdGLXZrS0J2Mk1IbUJrT0JoQjBlYVY4MGswbXBFVGJOVklWcE9S?oc=5",
-"title": "「君がいるところに絶対現れる」元交際女性に68回メッセージ ストーカー疑い韓国籍男逮捕",
-"nationality": "韓国籍",
-"publisher": "Infoseek",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:19:40+00:00",
-"collected_at": "2026-12-21T15:37:31+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYlBfbmZUX1FubnlPeFJRTmJLTnBIdFZJSHZlbGtHbHVROFBmTHR0YnRWQklpMk1hQzF4aTdUX3hhM1g2eFhzVzRBcmpqdnBJd3FRLURVQTdRUjJwNWU4S1J0OXd0bjNkY1FwZ0pnZHRDdmxDaTlBX0I0ZWcwdVhKUHRYYUZWTzUz?oc=5",
-"title": "【更新中】駐屯地の衛生自衛官が私的訓練現場に呼び出される メール報告内容に｢全身に無数のあざ｣“私的な訓練”後に陸自隊員死亡 陸自OBと現役隊員の計5人を傷害容疑で逮捕（テレビ朝日系（ANN））",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "傷害・暴行",
-"detected_at": "2026-12-21T09:18:15+00:00",
-"collected_at": "2026-12-21T15:37:15+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IVUNqNnNGTUk1OGZDeWdlRXRRU0VZVjNyUnZwamhySVdWNkRjYXJuME1pZjM1eWl0RDVLN3otMnUxdV9Ta1lsWW1tcHBBc0xLS3dYQU51U3pFcU0?oc=5",
-"title": "ハムスター55匹を女性に踏ませ殺した岩手県立高職員の男に拘禁刑1年6月 盛岡地裁判決",
-"nationality": "",
-"publisher": "河北新報オンライン",
-"pref": "岩手県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:15:00+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nUDB3WXpDbG5DaEN3QlFnNUpmX3NiQ19uWEUwZTVTQVVwT0RjZ1hpZUkxSXFoakduLTdLS1BONUlVODR5dVRKWE4yZjl5SmZXTGI3UmtzV3dxZWUtZ1VUa3RkcWR6Xy1ZbVgyNkNrT3c?oc=5",
-"title": "ハッカー集団の給料事情が判明。逮捕された25歳の年収は約2900万円",
-"nationality": "",
-"publisher": "Gizmodo",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:15:00+00:00",
-"collected_at": "2026-12-21T15:38:13+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4SkFOY0NnbllWZVFPeXdXMHFQdXNOS3hreTdQTHNSMFZSUUNoZEpNUFVEakpOemVtZm00QzFZXzdaMmNvYVJrVXdzbGMyXzBPWWxHY1VZcw?oc=5",
-"title": "タクシー運転手強盗殺人事件 延べ15万人の捜査員を投入 未解決のまま20年 警察が情報提供呼びかけ 北海道函館市",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "北海道",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:12:00+00:00",
-"collected_at": "2026-12-22T14:13:08+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tekVfbUFmUzZBZ2duT21nSHF2OFd6SGNoWmVyQW96eTRZUXNneU9pUE1qOExUQ3QzbzF6eDUxY25NbUNSRUlJbHFCeU5DVm1wYVBr?oc=5",
-"title": "「これ以上家族を苦しめるな」…（氏名略）さん判決、国に控訴断念求め2万1097筆の署名を提出",
-"nationality": "",
-"publisher": "東京新聞",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:10:28+00:00",
-"collected_at": "2026-12-22T00:43:34+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SSS1hRHNrRHFSbHRraDFLMmRMZDhTb1NZYlI2U0pHaFpXWERaa1F2bnRsTm50Z09zbS16Mk1zblZkSEZEcVpwUlg0YXNIdTIwdnU5RmYzalRwbXZFMlZqRkdEOUM2cW85V2pBUmJ1UlcybVpqQ0ItSGdDTDYyNUU?oc=5",
-"title": "山崎製パンの死亡事故、不起訴に 女性従業員、落下した菓子取り除こうとベルトコンベアーに巻き込まれ…安全確保違反疑いで書類送検 千葉地検「一切の事情を考慮した」（千葉日報オンライン）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "千葉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:09:13+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMENlTWdwMEM0WHZ0SlhQNTVRSXVXOUZkQlhQZmVvSUFsMTRxYlRQeXdrNkpkei1FMVVNQkJXU1MzTmFyckNFaXBHc3FnS0d6QS11YUxRNm5OTEdJbkcyeC1XNWVLc2FpdXpmY3lJMzE1aGxobFdWdnFQa3BpTHk4MDc0aVNGT2FRWTF1ZmR3?oc=5",
-"title": "山崎製パンの死亡事故、不起訴に 女性従業員、落下した菓子取り除こうとベルトコンベアーに巻き込まれ…安全確保違反疑いで書類送検 千葉地検「一切の事情を考慮した」(千葉日報オンライン)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "千葉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:09:13+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SYUI3d1NrQ010LWVhcjgzMENTMENNa0Fuc0ZpZXNyREJZcld3SGJVaGZWNnFEQmpVcVJfeHVad012WVF0eXhCZXd0VDA2Y1BsbzF6bGpTRkhWbDZVX3BPQzlqSVVOX1M4UXdqMFE1QVFITGJlc29NQ0g3TjRHTEk?oc=5",
-"title": "岩手県八幡平市の20代男性がSNS型投資詐欺の被害に 約100万円だまし取られる",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "岩手県",
-"topic": "詐欺",
-"detected_at": "2026-12-21T09:09:01+00:00",
-"collected_at": "2026-12-21T15:38:39+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BVkxqellMX25NXy1jNFI2V1IxT0ZPV3QxUG05S2U2dTZ1Z3dCV0RYc3Z0U1NxUUlfcTg5NGJVQWRFRDJ1RWVlSWQ3RUsyZjVNQWZjTnRIelVZdGl3b3c?oc=5",
-"title": "「男性を殺しに来た」10代少女を殺人未遂容疑で逮捕 名鉄鳴海駅の刃物切り付け事件 名古屋(2026年12月21日掲載)",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "愛知県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:07:00+00:00",
-"collected_at": "2026-12-21T15:38:08+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://newsdig.tbs.co.jp/articles/-/3172779",
-"source_url": "https://newsdig.tbs.co.jp/articles/-/3172779",
-"image": "https://newsdig.ismcdn.jp/mwimgs/2/d/1200xm/img_2d7ee7fc5afebf1fa5ec8c0b7067a186944054.jpg",
-"title": "強盗の準備をした疑いで高校生3人が逮捕された事件 新たに20歳の男ら4人逮捕 4人は容疑を否認 山梨",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "山梨県",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T09:06:33+00:00",
-"collected_at": "2026-12-21T15:36:17+00:00",
-"thumb_checked": "2026-12-21T15:43:21+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uRm0xc1Nsc2xobWN6ODBVRzB1TVJ0VnpuQWo3WmIyTjBvOFNYZldqNWF5QjI1ZWExZUhYczZraTM2cUZYaUUwWllrbDBCQW1WdDh6OUc3ZGczdw?oc=5",
-"title": "米軍岩国基地へ綱紀保持と再発防止を要請 海兵隊員の強盗致傷事件受け関係自治体",
-"nationality": "",
-"publisher": "中国新聞デジタル",
-"pref": "",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T09:04:00+00:00",
-"collected_at": "2026-12-22T00:43:44+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qSThRM1FGVHBONTdoZkRlNFlqUGU4b0hWR2EteTk2NG4zaFRyNWJVTWlUcUlldkZZakJpVlRVa1U4REJaM19xcmI5OTkwU01kcjJHWHdfMDZabVhFaGc?oc=5",
-"title": "SNS勧誘の投資詐欺で47歳男性が現金2365万円をだまし取られる(2026年12月21日掲載)",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "詐欺",
-"detected_at": "2026-12-21T09:00:52+00:00",
-"collected_at": "2026-12-21T15:38:39+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TYlFfV3YzRFNxdnAtSXJmREJFQUt3QTZHM3lHc2NrdU13UnlzX3NPaWRHZ194Z3YwR2lNNDNKRXFuTzBlS3VISE45Y3pYeDdwVVJFQ2hVbGZ2dEVJWXl3?oc=5",
-"title": "林芳正前総務相 当時の出納責任者らを不起訴 山口地検",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "山口県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:36+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVT1FIX25oZnhuVkViMEZVcm5lblRxMk1vcDJkRUxmNC1zMkZZd3pZX0htbXhLam9wOV84bzltN1VQdFdlYVJnLTVpMUQtQzVnd1hYellFTlFScFdpWXA3cTRBb3NNd0Q1cnI2VENhVFM2UjhWSktxUk5veUsxRkE?oc=5",
-"title": "林前総務相秘書を起訴猶予 選挙報告書に虚偽記入疑い（共同通信）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:23+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfakpSVFd3YV9EcktsaTBORnZZVWZBVS1wSEJJUlM0QWxiMDNNekR2QzF2QUs3OGp3b1hwSjhzOG5ESWM0Z1Y2Y3BUWTNLRUNIYUwwR2tyN05idw?oc=5",
-"title": "林前総務相秘書を起訴猶予",
-"nationality": "",
-"publisher": "中国新聞デジタル",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:23+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KREZLSGR0NGlJWHZENGUwUlhTT3Z3enUyMl8tbnBKd2lFcFR1U19MMUtic2lxQzB2Rk9BZEZIZk5pNmlURzc3d0dmT0VfTm41?oc=5",
-"title": "林前総務相秘書を起訴猶予 選挙報告書に虚偽記入疑い",
-"nationality": "",
-"publisher": "日本海新聞",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:20+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55ZU1uLXhfeGdJYU1WREhGUnFnM3lSdnFwUjY1WFNvZTBreWdLQWp5MnFPMkppOHR2cS1KTTNhSkYzZXdzUmtUcFRaeXh3OUpUazdiczZydFltMkwzVjA3R3JmaFlBWFdGdkk0dVl6eWl5TXMyeHlNM2NLNldVYlE?oc=5",
-"title": "【未解決】港に放置されたタクシー車内に男性運転手の遺体、売上金約2万円奪われる『函館タクシー強盗殺人』発生から20年…犯人は今どこに？警察が改めて情報提供を呼びかけ…延べ15万人投入、情報は約190件（北海道ニュースUHB）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "北海道",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:00:01+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tZVNsVGFIMFlJZVlISVVXTW5LMHZ1R0VuSVRVM3BLeWY1dklmWk5sbkQ1SndzNjd6WmF5aU9RTU1xdG9lSzBJUmpKZzU4aFlmRzd4eHVOanN4eC1adGww?oc=5",
-"title": "岐阜の12人搬送アパート火事 トルコ国籍住人を不起訴",
-"nationality": "トルコ籍",
-"publisher": "NHKニュース",
-"pref": "岐阜県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:00+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmWmxlNncwbWI3ODNEdWl3MkNiRnVYaVNTSGt6UnJQZ3lTTV96eGh2M3VodkhSRTQ5cC1FXzZZbXBVRlJsWmROMC1iMjgyQQ?oc=5",
-"title": "【未解決】港に放置されたタクシー車内に男性運転手の遺体、売上金約2万円奪われる『函館タクシー強盗殺人』発生から20年…犯人は今どこに？警察が改めて情報提供を呼びかけ…延べ15万人投入、情報は約190件",
-"nationality": "",
-"publisher": "FNNプライムオンライン",
-"pref": "北海道",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T09:00:00+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0VElTbkVKaDBZVXB3QTl2S2h1ODViMEpST0dSbWxKNWR2YlQzR1dpNlIyWmN0Sjd5VlVqUGFiSGFkNFFWa1dKWG5ReVU2cHF1UjZWWWJnbkhnbURkMTFNLUFkVjdMRlE2VXUtZE1NSmk3TGJp0gF0QVVfeXFMUHRUSVNuRUpoMFlVcHdBOXZLaHU4NWIwSlJPR1JtbEo1ZHZiVDNHV2k2UjJaY3RKN3lWVWpQYWJIYWQ0UVZrV0pYblF5VTZwcXVSNlZZYmduSGdtRGQxMU0tQWRWN0xGUTZVdS1kTU1KaTdMYmk?oc=5",
-"title": "SNS勧誘の投資詐欺で47歳男性が現金2365万円をだまし取られる",
-"nationality": "",
-"publisher": "ｄメニューニュース",
-"pref": "",
-"topic": "詐欺",
-"detected_at": "2026-12-21T09:00:00+00:00",
-"collected_at": "2026-12-21T15:38:39+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mLXpxU0pxc0ozQVZxeEQyRWpVYUIxT09na2NiVGtiT1d5emtFYURRMjhBNWZqSnpLbzlFXzY1c2JfLTdtVnRrYXNfazdXZlc1VXRjYUxpQlY?oc=5",
-"title": "山崎製パンの死亡事故、不起訴に 女性従業員、落下した菓子取り除こうとベルトコンベアーに巻き込まれ…安全確保違反疑いで書類送検 千葉地検「一切の事情を考慮した」",
-"nationality": "",
-"publisher": "千葉日報オンライン",
-"pref": "千葉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T09:00:00+00:00",
-"collected_at": "2026-12-22T00:43:28+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVTFSWmprZGc1bExjUkxVSmplUk9CV0M1MThKc0puNHhucjNVVFozM3hHcFhic0JvWUI2V1NRREltV0Q0TFpqUllXSVpFSmVHMGN5endnbFhHeWRid3AxZFdId05BalpjNUIzZUY1TWF3LVluUUF6eXpueEdldVk?oc=5",
-"title": "腹に包丁刺さり死亡の78歳女性は失血死と判明 警察が殺人事件と断定 同居の孫は車窃盗容疑で逮捕 群馬・太田市",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "群馬県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T08:59:19+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldzF0b2cwdTRxNlJFTDhiTWl0SzdrUWVTTGxxS0YzZ20zRUFsTklJZVBoWGVQZ1RlZGJuZ3NBbFlmcWZOTmNPTC1rT2ZZZFdMX0I4am9iQlRQZGpBYkJsdTBrQ1Z4T3dNRmZpUGpibzg4Zw?oc=5",
-"title": "駅で男性を切りつけたか 交際相手とみられる10代少女を現行犯逮捕 名古屋",
-"nationality": "",
-"publisher": "テレ朝NEWS",
-"pref": "愛知県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:57:18+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40Q09aLVdzMmZQUkZZQ0VoNFZVdVhlYjBHSjA4T2NhV3lPaHcyQkg0RG16MjdhcnFwMmVOVUlzUEVHSEdOTE1SdHFCQ2UtVjNTNDNNM2Z6SXdVNms4SlVrMXlVWHNNMUhIZkxJSmNnM2w4Q0dWOXkwakdaaFB6WWc?oc=5",
-"title": "埼玉全裸男、不服で控訴 懲役28年の地裁判決（共同通信）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "埼玉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:55:03+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sVlp3bnZKUWpCOU9GdjZ1MHZkVDd3UEtxTVBYQVpLWFVzdmFYNDNVbU1UbnRtcWFJb2RqZVBtQ1ZfYk03eE1ieHpJYkdtbjNjWjIxWm02QTVPT0ZPd0NEWXBSc2hmZ3RmdHFGUEQ2Y2tJUVlTLUQtMQ?oc=5",
-"title": "埼玉全裸男、不服で控訴 懲役28年の地裁判決",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "埼玉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:55:03+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KSHhJbmhkRFN2Vm5zTmd5d18yNW11dE5TUmZkclptU3VQN3hBZDdyTDMteHp6ZGVxRHE3aUNhSTZnOGRTa2h1bE93dmxyalNnSkVTcmtB?oc=5",
-"title": "埼玉全裸男、不服で控訴 懲役２８年の地裁判決",
-"nationality": "",
-"publisher": "佐賀新聞",
-"pref": "埼玉県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:55:00+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YM3NOdkxEaWFmSXZqYzhjcVlEWnZ6TTFOQ0pqbWtGQzlQYThfZlFLSldqT18xdG1oNW5zWUF3VVlHUnhsaWZoVWxmRVFQelFhSi1Mc1lxRWhoZzdWVG9hMVhNUVZHUUV0WUUyWnlxMXBPSmNPZzE1ZFg0N0JoMlE?oc=5",
-"title": "駅で男性頭部切られけが、名古屋 18歳女子高生逮捕（共同通信）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "愛知県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:53:25+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PbmZuUWJSZDV5Skw2dl9SMTRmUXJYRUlHMjJ4cWhQU0ZCQnJtMDFKUVUzMGVVa1l5Vk5MdTNZdUVZXzNKbTNFYjR3c0cyRjAxRGZNd3FqeFZqMHowZ21JSk1JSUU5MTNYWHpR?oc=5",
-"title": "駅で男性頭部切られけが、名古屋 18歳女子高生逮捕",
-"nationality": "",
-"publisher": "信濃毎日新聞デジタル",
-"pref": "愛知県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:53:25+00:00",
-"collected_at": "2026-12-21T15:38:08+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pOUJUM1V2ckRnN0RlcWY4d0s3c09uNEJfazVrZE9pS0l0YVpfVy1fMzdHRVpxdDA1TVJIdE5jR2dEZk1PeVJ3LUM1LV9hVDBQS01GRUpCWm9uNHJDZl93QTgyT2c3MlRxaGE0NmdMWjJBOEc2SS1YcWRQeEFuMUE?oc=5",
-"title": "渋谷暴動事件 大坂正明被告に2審も懲役20年 東京高裁、無罪主張の被告側控訴退ける（産経新聞）",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "東京都",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:50:42+00:00",
-"collected_at": "2026-12-22T00:43:34+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NRlhPNkRoaW91VmNmX0VjNTBuTkFUN2NSUGlXbGQwOGpWYlhKclFNdmdfMWFHVVl3RzBoWW5hUTh4ZUgwbEw4WWRtaURTWGlLZ2hsemNzMzZrOHZBcWtXcmFwUQ?oc=5",
-"title": "大坂被告、二審も懲役２０年 渋谷暴動事件、弁護側控訴棄却―東京高裁",
-"nationality": "",
-"publisher": "時事ドットコム",
-"pref": "東京都",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:49:00+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1STRRRnB2VnpYZVNoMzU2c2Q3T2o0NWQ1eXkta1QwZjNDTFlnU1I3Z1FGNXg1TEFZYnEyelluSjhOdUhBZzZfY3Q5ZGRydzR5S3NOcHUtcUJ6Ym9oMkpz?oc=5",
-"title": "大坂被告、二審も懲役２０年＝渋谷暴動事件、弁護側控訴棄却―東京高裁",
-"nationality": "",
-"publisher": "Excite エキサイト",
-"pref": "東京都",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:49:00+00:00",
-"collected_at": "2026-12-21T15:37:26+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yOWlwWHJGRnpzUXRoemR0OW5LeFhZSFJqeXlVb21FRHZlLUJhcjk0VjgtQVp0TFh0eUxLTkFGTkYwMGxVQUFEVkVYR09ValVhQWtBb3cxUU9MemUwbU1HYm5vNFhwYThvamp4R3FPUkJCdUc4MGRSejd3TEw?oc=5",
-"title": "【画像】腹部に包丁刺さった78歳女性死亡 窃盗容疑で逮捕の孫が盗んだ車で現場近くまで移動 群馬・太田市",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "群馬県",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T08:45:00+00:00",
-"collected_at": "2026-12-22T00:45:09+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aMUlUM29RUjlrVFI1UGVLSElZUkVUbV9pb0NDcnlxUERCb0xEcGN1bDN0RUNhR1g3TFpJYk1GMFdlaUNiOGtMNlJON2ZaZGQxZWpaWDN6ZkZGdFJWVU93?oc=5",
-"title": "渋谷暴動事件 大坂正明被告に2審も懲役20年の判決",
-"nationality": "",
-"publisher": "NHKニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:43:18+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kM3RaMGNNSEZSWGZHc2s4eGR0UzBVcU0waE5SYzh2Qy1DVUdmZDJDWm9NckxIWE50VWp4dUdzV2RzVXlYRGsyZmxzZWlnNlRpdGfSAWRBVV95cUxNRS1oZ0N6RnFEWlk2Y2xRREE4NzhObjZtd1lUcjZSc0VjdEY2eWJSS3NHYjFVeklFOGoxU0F0NGF4aXhxejZFOGpfZUU3N0EtM2taNnJuUHZIRnkxQTdWUW1CLUd5?oc=5",
-"title": "不良グループ同士の抗争 コンクリートブロック投げつけた疑いで逮捕の2人不起訴処分に 名地検",
-"nationality": "",
-"publisher": "名古屋テレビ【メ～テレ】",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:43:00+00:00",
-"collected_at": "2026-12-22T00:43:23+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lSVF3WDZtX2tTWV9YbXNKUkRhNVpjc0dkSFYxaDRLTHFueHI2XzdjdkZ1b0xTOWNVbTFIc2d1UGhtUUswUGhkdGg2Z1RyVUY2cUVub3Nzb0xjcFVidDVHc3RoUWV2cjFsV1BhZzl3?oc=5",
-"title": "「ぼーっとした状態で運転。ポールに衝突しアクセルとブレーキを間違えた」岸和田市の公園での“暴走”死傷事故 逮捕の運転手は園内を20メートル以上“走行”か 女性1人が死亡し4歳女児が重傷",
-"nationality": "",
-"publisher": "au Webポータル",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:42:26+00:00",
-"collected_at": "2026-12-21T15:38:08+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6NTFyYjdfRXRMYk5kSVl1c0Vfb2hXd1R5NFlhUS1acURWVllyNkJyd2ZQbWZaTXhPOVFsOUpoWHBlMWNUS25vNDZoVk5oZWNwdXc2S04tdHhvUFdQT3g0NHdMNHBsbUcxQlAyaFJFT0xkQXpCWFgxVnd6TWhvVE0?oc=5",
-"title": "不良グループ同士の抗争 コンクリートブロック投げつけた疑いで逮捕の2人不起訴処分に 名地検（メ〜テレ（名古屋テレビ））",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "愛知県",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:42:01+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tVnZJUVBvLS03aWtaVUh3RWJ1VmxRa1dqeUQzQ01ZSm5qbEpZZG9Bak5jU0cwZ1N0bjdUelNIS0xaRVp4RHl1dVlncmE5dGtuLUY0RUhkeEpWSHhSTGlmYQ?oc=5",
-"title": "「殺人の門」ビジュアル ©2027「殺人の門」製作委員会 [画像ギャラリー 11/43]",
-"nationality": "",
-"publisher": "ナタリー",
-"pref": "",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T08:33:37+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jZlNvemFsVnp0RzM2U1U1RlkxcU1sY0NsNjVQVm5ia2ZtRmJ3TmJBSklkOUNuQjAtdXV0VnVKbFV0QldrWWdSb3REWVVld3Q2SGJHQm1WbE5NUWYyVnc?oc=5",
-"title": "不良グループ同士の抗争 コンクリートブロック投げつけた疑いで逮捕の2人不起訴処分に 名地検(2026年12月21日掲載)",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:33:00+00:00",
-"collected_at": "2026-12-21T15:38:08+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEZG1zeEZGRFNDcXhXQ2hjMTFRdV9pMUE2QnUyOTI4d21Ca0lDbnhzTlBsSXhDZ2cxSFNCMlZsdHpiOXJJOWlRZktiMGlHZTB2VnpwRHRoSG9fZWxRSmpucGN3eWI4bkh0MHgxTGl2TGdLa2tOU2c?oc=5",
-"title": "渋谷暴動事件 大坂正明被告に2審も懲役20年 東京高裁、無罪主張の被告側控訴退ける",
-"nationality": "",
-"publisher": "産経ニュース",
-"pref": "東京都",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:29:30+00:00",
-"collected_at": "2026-12-21T15:36:33+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NZWVobmJMcTZIUUdOdEN5MUI1UHBoYXlPX251SDdKWkR0MFFhYlk4VnZ0OTFsMFNld3UxdWFaNFZJSFpXZ1VtdHp4VDRyZ2FLcnB5NFNVaw?oc=5",
-"title": "隣人を切りつけて殺害しようとした疑いで逮捕の男性（50）不起訴「犯行時の精神状態を考慮」千葉地検",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "千葉県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T08:28:21+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00",
-"thumb_fail": 1
-},
-{
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rM2RUQmN4dkxJLVZYbUU5TzVQUGpmOFUyR2poNWVoMUVjaHdKRHd3S2ZPOFNuZEw5Zjg0dUVOU01oMWZPS0F3MEFKSEd4WWs1UGZKQ2gwLS1mSmROOGU3OWdIMkJRbG5SbkRfeVhRWHpJdw?oc=5",
-"title": "群馬・太田市の住宅で女性死亡 警察が殺人事件と断定して捜査",
-"nationality": "",
-"publisher": "テレ朝NEWS",
-"pref": "群馬県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T08:27:30+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS1A0UDM0bGFNcVE3dXFfZG1QdWVYcDh5cVRYRmJHY1VrNk1fenpuWFZkTnN3eDdjSTlHTWFQdVY4cGpiZjhDbnpwc1JzNE9heU9uZjI3RXdmcE5IQ2VlclVhN2ZtSVh3eGE0QnZla3RwUVU4OG9SaExqWnNnSzB6MWQ2MTVmMlRkQ1ktdzFB?oc=5",
-"title": "群馬・太田市の住宅で女性死亡 警察が殺人事件と断定して捜査(テレビ朝日系（ANN）)",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "群馬県",
-"topic": "殺人・重大暴力",
-"detected_at": "2026-12-21T08:27:30+00:00",
-"collected_at": "2026-12-21T15:36:38+00:00"
-},
-{
-"url": "https://newsdig.tbs.co.jp/articles/-/3172509",
-"source_url": "https://newsdig.tbs.co.jp/articles/-/3172509",
-"image": "https://newsdig.ismcdn.jp/mwimgs/5/a/1200xm/img_5a033d2fe022ce680c9899afc8ec6a89311268.jpg",
-"title": "【交際あっせん詐欺】認証手続きが完了すれば女性に会えると信じた60代男性 680万円だまし取られる 山梨",
-"nationality": "",
-"publisher": "TBS NEWS DIG",
-"pref": "山梨県",
-"topic": "詐欺",
-"detected_at": "2026-12-21T08:25:42+00:00",
-"collected_at": "2026-12-21T15:36:17+00:00",
-"thumb_checked": "2026-12-21T15:43:21+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hd1BrOE81TXJOTDdlb3Zoa2NSeGVoU1gxSHhySjMwcXBqRUFjMkZMdDIxMElNLWNQZE9jWmI2dENlT21icG9xTnlSdWVkcTRhYUhwTmhYcnltRXdPdC1VODRhVGdFMk14dFVmMXZnek55VGpubE90MWV4OHZEckU?oc=5",
-"title": "強盗致傷事件か 路上で男性襲われる 男ら3人逃走中、警察が行方追う 茨城・水戸市（FNNプライムオンライン（フジテレビ系））",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "茨城県",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T08:22:20+00:00",
-"collected_at": "2026-12-21T15:36:44+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wUE1Rb2ZESDZPb3BMcGNjOEM4eTI0QUJsREhuOGFPSW5UdkdNdEM1ZDhoX1ZCQTJxSGoyUnBlemJZbjI3aHFrcWlpTUt1LUgwT3RubnFncjlSaEdsZzg1TzRxUXd0WVU?oc=5",
-"title": "無免許運転の罪で起訴 八戸ひき逃げ重要参考人の男",
-"nationality": "",
-"publisher": "デーリー東北",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:22:04+00:00",
-"collected_at": "2026-12-21T15:36:27+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sUGRxY1NaaU55b19LMW1zVW54aFFpUl8zN0Y3dFlYZ213MmQtTkV1bERSOGEySGptZVdXRm5WTFNCSXJZelhHM0c5dHoxa0FrRTZILWMwNDlJU0IyWGZMcjNrMFJCNDBJaHlGd1U4cnRJdGJqcDdJeDF3ajQ?oc=5",
-"title": "【画像】強盗致傷事件か 路上で男性襲われる 男ら3人逃走中、警察が行方追う 茨城・水戸市",
-"nationality": "",
-"publisher": "ライブドアニュース",
-"pref": "茨城県",
-"topic": "強盗・窃盗",
-"detected_at": "2026-12-21T08:21:00+00:00",
-"collected_at": "2026-12-22T00:43:44+00:00"
-},
-{
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSUzktYW53QmNuaW9NT2NkZzNtcGRlYXJfYnFkMlY4aklCUmltWkxvTVBqN0E0NXBudWt4RWdIbXk1UTE5ZEhqb2JvTF8weDRmV2Z1Q3BWR19sbE5xbEVJaXFPMzZMZkhvaTFCbXZDLVdFUURTNDZrbE1jVXVEdmc?oc=5",
-"title": "10代半ばとみられる少女を現行犯逮捕…駅構内で「男性が包丁で頭を切りつけられた」20代位の男性を搬送も意識あり",
-"nationality": "",
-"publisher": "Yahoo!ニュース",
-"pref": "",
-"topic": "逮捕・起訴",
-"detected_at": "2026-12-21T08:18:42+00:00",
-"collected_at": "2026-12-21T15:36:22+00:00"
 }
 ],
 "status": {
-"last_attempt": "2027-01-01T07:13:15+00:00",
-"successful_queries": "39",
-"error": "殺人・重大暴力: HTTPError / 詐欺: HTTPError / 強盗・窃盗: HTTPError / 放火: HTTPError / サイバー犯罪: HTTPError / 横領・汚職: HTTPError / 薬物: HTTPError / 傷害・暴行: HTTPError / 逮捕・起訴: HTTPError",
-"last_success": "2027-01-01T07:13:15+00:00"
+"last_attempt": "2027-01-01T20:07:50+00:00",
+"successful_queries": "42",
+"error": "殺人・重大暴力: HTTPError / 詐欺: HTTPError / 放火: HTTPError / 横領・汚職: HTTPError / 傷害・暴行: HTTPError / 逮捕・起訴: HTTPError",
+"last_success": "2027-01-01T20:07:50+00:00"
 }
 }
